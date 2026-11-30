@@ -1,0 +1,13 @@
+# game files and decompiled code belong to Pou's developer
+apk/
+work/
+notes/
+# signing keys live in work/ too; never publish them
+*.jks
+*.p12
+*.pw
+*.keystore
+# build output and downloaded libraries
+build/
+libs/
+__pycache__/

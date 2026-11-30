@@ -1,0 +1,497 @@
+package pouaccess;
+
+import android.graphics.Bitmap;
+import android.graphics.RectF;
+import android.view.View;
+
+import java.lang.reflect.Field;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Locale;
+import java.util.Set;
+
+/**
+ * Turns the game's current screen into a list of items a screen reader can walk through.
+ * All positions are in the game's virtual coordinates.
+ *
+ * Names below are Pou 1.4.141's obfuscated class and field names:
+ * v54 screen, fz2 home rooms, q51 mini-game, vh0/vv3 panel, of2 menu, xh0 menu item,
+ * h04 picture button, f04 text button, g04 text, xm3 Pou's stats, um2 Pou's body.
+ */
+final class Screens {
+    static final class Item {
+        final String key;
+        String label;
+        String state;
+        final RectF r;
+        Runnable action;
+        boolean heading;
+        Item(String key, String label, RectF r) { this.key = key; this.label = label; this.r = r; }
+        int id() { int h = key.hashCode() & 0x3fffffff; return h == 0 ? 1 : h; }
+    }
+
+    static final String[] ROOM_NAMES = {"", "Kitchen", "Bathroom", "Lab", "Game Room", "Bedroom", "Hall"};
+
+    private final View view;
+    final List<Item> items = new ArrayList<>();
+    /** One line describing what is on screen, for announcing changes. */
+    String title = "";
+    /** Changes whenever the set of items changes in a way worth announcing. */
+    String signature = "";
+    Object screen, panel;
+    int room;
+
+    Screens(View view) { this.view = view; }
+
+    static Object current() { return Ref.sget("me.pou.app.view.AppView", "s"); }
+    static float vw() { return Ref.sf("me.pou.app.view.AppView", "j", 1080); }
+    static float vh() { return Ref.sf("me.pou.app.view.AppView", "k", 1920); }
+
+    // ---------------------------------------------------------------------------------------------
+    void rebuild() {
+        items.clear();
+        screen = current();
+        panel = Ref.get(screen, "b0");
+        room = 0;
+        title = "";
+        if (screen == null) { signature = "none"; return; }
+        if (panel != null) {
+            buildPanel(panel);
+            signature = "panel:" + System.identityHashCode(panel) + ":" + title;
+            return;
+        }
+        if (Ref.is(screen, "fz2")) {
+            buildRoom(screen);
+        } else if (Ref.is(screen, "q51")) {
+            buildGame(screen);
+        } else {
+            buildGeneric(screen);
+        }
+        addTopBar(screen);
+        signature = "screen:" + System.identityHashCode(screen) + ":" + room + ":" + title;
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Widgets
+    // ---------------------------------------------------------------------------------------------
+    static RectF rectOf(Object w) {
+        if (w == null) return null;
+        if (Ref.is(w, "h04")) {
+            float x = Ref.f(w, "k", 0), y = Ref.f(w, "l", 0), ww = Ref.f(w, "e", 0), hh = Ref.f(w, "f", 0);
+            return new RectF(x, y, x + ww, y + hh);
+        }
+        if (Ref.is(w, "f04")) {
+            Object r = Ref.get(w, "h");
+            return r instanceof RectF ? new RectF((RectF) r) : null;
+        }
+        return null;
+    }
+
+    static String text(Object g04) {
+        Object s = Ref.get(g04, "a");
+        if (!(s instanceof String)) return null;
+        String t = ((String) s).trim();
+        return t.isEmpty() ? null : t;
+    }
+
+    private static boolean usable(RectF r) {
+        return r != null && r.width() > 2 && r.height() > 2 && r.right > 0 && r.bottom > 0 && r.left < vw() && r.top < vh();
+    }
+
+    private void tapItem(Item it) {
+        final RectF r = it.r;
+        it.action = () -> Touch.tap(view, r.centerX(), r.centerY());
+    }
+
+    private Item button(String key, String label, Object w) {
+        RectF r = rectOf(w);
+        if (!usable(r)) return null;
+        if (Ref.is(w, "f04") && Ref.b(w, "q")) return null; // disabled
+        Item it = new Item(key, label, r);
+        tapItem(it);
+        items.add(it);
+        return it;
+    }
+
+    private Item textItem(String key, String label, RectF r) {
+        if (label == null) return null;
+        Item it = new Item(key, label, r);
+        items.add(it);
+        return it;
+    }
+
+    /** Caption text drawn on or just below a button. */
+    private static Object captionFor(RectF r, List<Object> texts) {
+        Object best = null;
+        float bestD = Float.MAX_VALUE;
+        for (Object g : texts) {
+            float gx = Ref.f(g, "b", -1e9f), gy = Ref.f(g, "c", -1e9f);
+            if (gx < r.left - r.width() * 0.15f || gx > r.right + r.width() * 0.15f) continue;
+            if (gy < r.top || gy > r.bottom + Math.max(r.height() * 0.8f, 90)) continue;
+            float d = Math.abs(gx - r.centerX()) + Math.abs(gy - r.bottom) * 0.5f;
+            if (d < bestD) { bestD = d; best = g; }
+        }
+        return best;
+    }
+
+    /**
+     * Every picture/text button and every text held in fields of obj's class, down to (not including)
+     * stopClass. Buttons are named by known labels, their caption, or their picture.
+     */
+    private void scanWidgets(Object obj, String stopClass, String keyPrefix, java.util.Map<String, String> known, Set<String> skip) {
+        Class<?> stop = Ref.cls(stopClass);
+        Class<?> h04 = Ref.cls("h04"), f04 = Ref.cls("f04"), g04 = Ref.cls("g04");
+        List<Object> texts = new ArrayList<>();
+        List<String> textNames = new ArrayList<>();
+        for (Field f : Ref.fieldsOfType(obj.getClass(), g04, stop)) {
+            try {
+                Object g = f.get(obj);
+                if (g != null && text(g) != null && !skip.contains(f.getName())) { texts.add(g); textNames.add(f.getName()); }
+            } catch (Throwable ignored) {}
+        }
+        Set<Object> usedTexts = new HashSet<>();
+        float area = vw() * vh();
+        for (Class<?> type : new Class<?>[]{f04, h04}) {
+            for (Field f : Ref.fieldsOfType(obj.getClass(), type, stop)) {
+                if (skip.contains(f.getName())) continue;
+                Object w;
+                try { w = f.get(obj); } catch (Throwable e) { continue; }
+                if (w == null) continue;
+                RectF r = rectOf(w);
+                if (!usable(r)) continue;
+                String label = known == null ? null : known.get(f.getName());
+                if (type == f04) {
+                    if (Ref.b(w, "q")) continue;
+                    String t = text(Ref.get(w, "k"));
+                    if (label == null) label = t;
+                } else {
+                    Bitmap bm = (Bitmap) Ref.get(w, "a");
+                    if (bm == null && label == null) continue;
+                    if (Ref.i(w, "C", 255) == 0) continue; // invisible
+                    if (label == null && r.width() * r.height() > area * 0.35f) continue; // background picture
+                    Object cap = captionFor(r, texts);
+                    if (cap != null) { usedTexts.add(cap); if (label == null) label = text(cap); }
+                    if (label == null) label = Icons.label(bm);
+                }
+                if (label == null) label = "Button";
+                Item it = new Item(keyPrefix + f.getName(), label, r);
+                tapItem(it);
+                items.add(it);
+            }
+        }
+        for (int i = 0; i < texts.size(); i++) {
+            Object g = texts.get(i);
+            if (usedTexts.contains(g)) continue;
+            float gx = Ref.f(g, "b", 0), gy = Ref.f(g, "c", 0);
+            textItem(keyPrefix + "t:" + textNames.get(i), text(g), new RectF(gx - 200, gy - 60, gx + 200, gy + 10));
+        }
+    }
+
+    private static java.util.Map<String, String> map(String... kv) {
+        java.util.Map<String, String> m = new java.util.HashMap<>();
+        for (int i = 0; i + 1 < kv.length; i += 2) m.put(kv[i], kv[i + 1]);
+        return m;
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Panels: menus, dialogs, shops
+    // ---------------------------------------------------------------------------------------------
+    private void buildPanel(Object p) {
+        String t = text(Ref.get(p, "x"));
+        title = t != null ? t : "";
+        if (t != null) {
+            Item h = textItem("ptitle", t, new RectF(Ref.f(p, "n", 0), Ref.f(p, "o", 0), Ref.f(p, "p", vw()), Ref.f(p, "o", 0) + 120));
+            if (h != null) h.heading = true;
+        }
+        if (Ref.is(p, "of2")) menuItems(p);
+        Set<String> skip = new HashSet<>();
+        skip.add("x");
+        java.util.Map<String, String> known = map("z", "Close", "A", "Back", "B", "Get coins", "G", "Next", "H", "Previous", "K", "Help");
+        if (Ref.is(p, "vu3")) { known.put("l0", "Confirm move"); known.put("k0", "Surrender"); }
+        scanWidgets(p, "vh0", "p:", known, skip);
+        if (title.isEmpty()) {
+            for (Item it : items) if (it.action == null) { title = it.label; break; }
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    private void menuItems(Object of2) {
+        Object list = Ref.get(of2, "F");
+        if (!(list instanceof List)) return;
+        List<Object> l;
+        try { l = new ArrayList<>((List<Object>) list); } catch (Throwable e) { return; }
+        float H = Ref.f(of2, "H", 0), I = Ref.f(of2, "I", 0), R = Ref.f(of2, "R", 0);
+        float top = Ref.f(of2, "o", 0), bottom = Ref.f(of2, "q", vh());
+        int n = l.size();
+        for (int i = 0; i < n; i++) {
+            final Object x = l.get(i);
+            if (x == null) continue;
+            float left = H + Ref.f(x, "f", 0), y = I + R + Ref.f(x, "g", 0);
+            RectF r = new RectF(left, y, left + Ref.f(x, "h", 100), y + Ref.f(x, "i", 100));
+            String label = Ref.is(x, "wu3") ? GridGuides.boardCell(x, of2) : menuLabel(x);
+            Item it = new Item("m:" + i + ":" + x.getClass().getName(), label == null ? "Item " + (i + 1) : label, r);
+            it.state = (i + 1) + " of " + n;
+            boolean onScreen = r.top >= top && r.bottom <= bottom + 1;
+            if (onScreen) tapItem(it);
+            else it.action = () -> Ref.call(x, "c", 0f, 0f); // scrolled away: click it directly
+            items.add(it);
+        }
+    }
+
+    private static String menuLabel(Object x) {
+        Object n = Ref.get(x, "n");
+        String s = text(n);
+        if (s != null) return s;
+        if (Ref.is(x, "o21") && n != null) { // fridge food: name and count
+            Object food = Ref.call(Ref.get(n, "a"), "get");
+            Object name = Ref.call(Ref.call(food, "v"), "s");
+            Object count = Ref.get(n, "b");
+            if (name instanceof String) return name + (count != null ? ", " + numberOf(count) : "");
+        }
+        for (String f : new String[]{"o", "n", "p", "m"}) {
+            Object w = Ref.get(x, f);
+            if (Ref.is(w, "h04")) {
+                String l = Icons.label((Bitmap) Ref.get(w, "a"));
+                if (l != null) return l;
+            }
+        }
+        Class<?> g04 = Ref.cls("g04");
+        for (Field f : Ref.fieldsOfType(x.getClass(), g04, Ref.cls("xh0"))) {
+            try { String t = text(f.get(x)); if (t != null) return t; } catch (Throwable ignored) {}
+        }
+        return null;
+    }
+
+    private static String numberOf(Object counter) {
+        if (counter instanceof Number) return counter.toString();
+        Object v = Ref.call(counter, "d");
+        return v == null ? "" : v.toString();
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Home rooms
+    // ---------------------------------------------------------------------------------------------
+    static String roomName(int room) {
+        Object n = Ref.scall("fz2", "c0", room);
+        if (n instanceof String && !((String) n).isEmpty()) return (String) n;
+        return room > 0 && room < ROOM_NAMES.length ? ROOM_NAMES[room] : "Room " + room;
+    }
+
+    private void buildRoom(Object s) {
+        room = Ref.i(s, "l0", 0);
+        String name = roomName(room);
+        title = name;
+        RectF top = new RectF(vw() * 0.3f, 0, vw() * 0.7f, 200);
+        Object rt = Ref.get(s, "s0");
+        RectF rr = rt == null ? top : new RectF(Ref.f(rt, "b", 540) - 220, Ref.f(rt, "c", 150) - 80, Ref.f(rt, "b", 540) + 220, Ref.f(rt, "c", 150) + 15);
+        Item h = textItem("room", name, rr);
+        h.heading = true;
+
+        Object pou = Ref.get(s, "x0");
+        Object stats = Ref.get(s, "j");
+        float px = Ref.f(pou, "d", vw() / 2), py = Ref.f(pou, "e", vh() / 2);
+        float mouthX = px, mouthY = py;
+
+        switch (room) {
+            case 1: {
+                button("fridge", "Fridge", Ref.get(s, "F0"));
+                Object food = Ref.get(s, "I0");
+                String foodName = text(Ref.get(s, "L0"));
+                Item f = button("food", foodName == null ? "Food" : foodName, food);
+                if (f != null) {
+                    f.state = "Double tap to feed Pou";
+                    RectF r = f.r;
+                    f.action = () -> Touch.drag(view, new float[][]{{r.centerX(), r.centerY()}, {mouthX, mouthY}}, 260, 150);
+                }
+                button("nextfood", "Next food", Ref.get(s, "M0"));
+                button("prevfood", "Previous food", Ref.get(s, "N0"));
+                break;
+            }
+            case 2: {
+                Item soap = button("soap", "Soap", Ref.get(s, "Y0"));
+                if (soap != null) {
+                    soap.state = "Double tap to wash Pou";
+                    RectF r = soap.r;
+                    soap.action = () -> {
+                        float[][] path = new float[14][];
+                        path[0] = new float[]{r.centerX(), r.centerY()};
+                        for (int i = 1; i < path.length; i++) path[i] = new float[]{px + (i % 2 == 0 ? -170 : 170), py + (i % 3 - 1) * 90};
+                        Touch.drag(view, path, 140, 100);
+                    };
+                }
+                Item shower = button("shower", "Shower", Ref.get(s, "P0"));
+                if (shower != null) {
+                    shower.state = "Double tap to rinse Pou";
+                    RectF r = shower.r;
+                    shower.action = () -> Touch.drag(view, new float[][]{{r.centerX(), r.centerY()}, {px, py - 380}, {px - 120, py - 380}, {px + 120, py - 380}}, 300, 2200);
+                }
+                Object poops = Ref.get(s, "T1");
+                if (poops instanceof List) {
+                    List<?> l;
+                    try { l = new ArrayList<>((List<?>) poops); } catch (Throwable e) { l = new ArrayList<>(); }
+                    int i = 0;
+                    for (Object p : l) {
+                        Item it = button("poop" + (i++), "Poop", p);
+                        if (it != null) it.state = "Double tap to clean";
+                    }
+                }
+                break;
+            }
+            case 3: {
+                button("shelf", "Shelf", Ref.get(s, "j1"));
+                String potion = text(Ref.get(s, "p1"));
+                Item p = button("potion", potion == null ? "Potion" : potion, Ref.get(s, "m1"));
+                if (p != null) {
+                    p.state = "Double tap to give it to Pou";
+                    RectF r = p.r;
+                    p.action = () -> Touch.drag(view, new float[][]{{r.centerX(), r.centerY()}, {mouthX, mouthY}}, 260, 150);
+                }
+                button("nextpotion", "Next potion", Ref.get(s, "q1"));
+                button("prevpotion", "Previous potion", Ref.get(s, "r1"));
+                break;
+            }
+            case 4:
+                button("games", "Games", Ref.get(s, "t1"));
+                button("ball", "Ball", Ref.get(s, "u1"));
+                break;
+            case 5: {
+                Item lamp = button("lamp", "Lamp", Ref.get(s, "E1"));
+                if (lamp != null) lamp.state = Ref.b(stats, "w") ? "Light on" : "Light off";
+                button("closet", "Closet", Ref.get(s, "K1"));
+                break;
+            }
+            case 6:
+                button("door", "Go outside", Ref.get(s, "O1"));
+                String mic = text(Ref.get(s, "P1"));
+                button("micro", mic == null ? "Microphone" : "Microphone: " + mic, Ref.get(s, "N1"));
+                break;
+            default:
+                break;
+        }
+
+        // Pou itself
+        Item p = new Item("pou", "Pou", new RectF(px - 230, py - 230, px + 230, py + 230));
+        p.state = mood(stats);
+        tapItem(p);
+        items.add(p);
+
+        int prev = room <= 1 ? 6 : room - 1, next = room >= 6 ? 1 : room + 1;
+        button("prevroom", "Previous room: " + roomName(prev), Ref.get(s, "u0"));
+        button("nextroom", "Next room: " + roomName(next), Ref.get(s, "t0"));
+        button("shop", "Shop", Ref.get(s, "R1"));
+        button("camera", "Camera", Ref.get(s, "v0"));
+        button("help", "Help", Ref.get(s, "w0"));
+    }
+
+    static String mood(Object xm3) {
+        if (xm3 == null) return null;
+        List<String> s = new ArrayList<>();
+        if (Ref.b(xm3, "y")) s.add("sleeping");
+        if (Ref.b(xm3, "m")) s.add("hungry");
+        if (Ref.b(xm3, "q")) s.add("sick");
+        if (Ref.b(xm3, "t")) s.add("dirty");
+        if (Ref.b(xm3, "z")) s.add("tired");
+        if (Ref.d(xm3, "u", 100) < 30) s.add("bored");
+        return s.isEmpty() ? "happy" : String.join(", ", s);
+    }
+
+    static String stats(Object xm3) {
+        if (xm3 == null) return null;
+        return String.format(Locale.US, "Food %d%%, Health %d%%, Fun %d%%, Energy %d%%",
+                Math.round(Ref.d(xm3, "k", 0)), Math.round(Ref.d(xm3, "p", 0)), Math.round(Ref.d(xm3, "u", 0)), Math.round(Ref.d(xm3, "x", 0)));
+    }
+
+    static String coins(Object xm3) {
+        Object c = Ref.call(Ref.get(xm3, "D"), "N");
+        return c == null ? null : c.toString();
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Top bar (own Pou): stats, coins, menu
+    // ---------------------------------------------------------------------------------------------
+    private void addTopBar(Object s) {
+        if (!Ref.b(s, "k") || !Ref.b(s, "p")) return;
+        Object xm3 = Ref.get(s, "j");
+        float l = Ref.f(s, "O", 0), r = Ref.f(s, "R", 0), t = Ref.f(s, "w", 0), b = Ref.f(s, "x", 0);
+        if (r > l && b > t) {
+            Item st = new Item("stats", "Status", new RectF(l, t, r, b));
+            String lvl = String.valueOf(Ref.call(xm3, "i"));
+            st.state = stats(xm3) + ". Level " + lvl + ". Pou is " + mood(xm3);
+            tapItem(st);
+            items.add(0, st);
+        }
+        Item c = button("coins", "Coins: " + coins(xm3) + ". Get more", Ref.get(s, "r"));
+        button("menu", "Menu", Ref.get(s, "s"));
+        if (c != null) { items.remove(c); items.add(Math.min(1, items.size()), c); }
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Mini-games and other screens
+    // ---------------------------------------------------------------------------------------------
+    static int gameId(Object q51) {
+        Object id = Ref.call(Ref.get(q51, "l0"), "f");
+        return id instanceof Integer ? (Integer) id : 0;
+    }
+
+    static String gameTitle(Object q51) {
+        Object t = Ref.call(Ref.get(q51, "l0"), "w");
+        return t instanceof String ? (String) t : "Game";
+    }
+
+    private void buildGame(Object g) {
+        title = gameTitle(g);
+        Item h = textItem("gtitle", title, new RectF(vw() * 0.3f, 0, vw() * 0.7f, 100));
+        h.heading = true;
+        String score = text(Ref.get(g, "y0"));
+        if (score != null) textItem("score", score, new RectF(vw() * 0.3f, 100, vw() * 0.7f, 180));
+        button("pause", "Pause", Ref.get(g, "r0"));
+        button("gcamera", "Camera", Ref.get(g, "u0"));
+        Guide guide = Access.guideFor(g);
+        if (guide != null && Access.roundRunning(g) && !guide.direct()) {
+            try { guide.items(g, this); } catch (Throwable e) { android.util.Log.w(Init.TAG, "guide items", e); }
+        }
+    }
+
+    // helpers for guides -------------------------------------------------------------------------
+    /** A button that taps its own centre when activated. */
+    Item tapButton(String key, String label, RectF r) {
+        Item it = new Item(key, label, r);
+        tapItem(it);
+        items.add(it);
+        return it;
+    }
+
+    /** A button that runs the given action when activated. */
+    Item actionButton(String key, String label, RectF r, Runnable action) {
+        Item it = new Item(key, label, r);
+        it.action = action;
+        items.add(it);
+        return it;
+    }
+
+    /** Plain text. */
+    Item info(String key, String label, RectF r) {
+        return textItem(key, label, r);
+    }
+
+    View view() { return view; }
+
+    private void buildGeneric(Object s) {
+        if (Ref.is(s, "ig2")) {
+            Object area = Ref.call(s, "j0", Ref.i(s, "l0", 0));
+            title = area instanceof String ? (String) area : "Outside";
+        } else {
+            title = "";
+        }
+        if (!title.isEmpty()) textItem("gtitle", title, new RectF(vw() * 0.3f, 0, vw() * 0.7f, 120)).heading = true;
+        if (YardGames.active(s)) {
+            int mode = Ref.i(s, "s0", 0);
+            title = mode == 1 ? "Goal" : mode == 2 ? "Pool" : title;
+            try { YardGames.items(s, this); } catch (Throwable e) { android.util.Log.w(Init.TAG, "yard", e); }
+        }
+        Set<String> skip = new HashSet<>();
+        if (YardGames.active(s)) { skip.add("W1"); skip.add("z2"); skip.add("j2"); skip.add("k2"); }
+        scanWidgets(s, "v54", "s:", null, skip);
+    }
+}
