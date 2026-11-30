@@ -170,6 +170,8 @@ final class Screens {
                     if (bm == null && label == null) continue;
                     if (Ref.i(w, "C", 255) == 0) continue; // invisible
                     if (label == null && r.width() * r.height() > area * 0.35f) continue; // background picture
+                    String pic = label == null ? Icons.path(bm) : null;
+                    if (pic != null && Icons.decorative(pic)) continue; // a price coin or status icon
                     Object cap = captionFor(r, texts);
                     if (cap != null) { usedTexts.add(cap); if (label == null) label = text(cap); }
                     if (label == null) label = Icons.label(bm);
@@ -209,6 +211,17 @@ final class Screens {
         skip.add("x");
         java.util.Map<String, String> known = map("z", "Close", "A", "Back", "B", "Get coins", "G", "Next", "H", "Previous", "K", "Help");
         if (Ref.is(p, "vu3")) { known.put("l0", "Confirm move"); known.put("k0", "Surrender"); }
+        if (Ref.is(p, "e3")) {
+            // the shop's one-item view: J/K are price coins, I is buy/use, P its price, R a lock reason
+            skip.add("J"); skip.add("K"); skip.add("P"); skip.add("Q"); skip.add("R");
+            String price = text(Ref.get(p, "P")), why = text(Ref.get(p, "R"));
+            String bitmap = Icons.path((Bitmap) Ref.get(Ref.get(p, "I"), "a"));
+            String buy;
+            if (bitmap != null && bitmap.contains("ok")) buy = price == null ? "OK" : price;
+            else if (Ref.b(p, "N")) buy = "Locked" + (why != null ? ", " + why : "");
+            else buy = "Buy" + (price != null ? " for " + price + (bitmap != null && bitmap.contains("cash") ? "" : " coins") : "");
+            known.put("I", buy);
+        }
         scanWidgets(p, "vh0", "p:", known, skip);
         if (title.isEmpty()) {
             for (Item it : items) if (it.action == null) { title = it.label; break; }
@@ -233,13 +246,65 @@ final class Screens {
             Item it = new Item("m:" + i + ":" + x.getClass().getName(), label == null ? "Item " + (i + 1) : label, r);
             it.state = (i + 1) + " of " + n;
             boolean onScreen = r.top >= top && r.bottom <= bottom + 1;
-            if (onScreen) tapItem(it);
-            else it.action = () -> Ref.call(x, "c", 0f, 0f); // scrolled away: click it directly
+            // rows with their own button (e.g. Buy in the shop) only react to that button
+            Object own = ownButton(x);
+            RectF br = own == null ? null : rectOf(own);
+            if (br != null) {
+                final float lx = br.centerX(), ly = br.centerY();
+                final float ax = left + lx, ay = y + ly;
+                if (onScreen) it.action = () -> Touch.tap(view, ax, ay);
+                else it.action = () -> Ref.call(x, "c", lx, ly);
+                String b = text(Ref.get(own, "k"));
+                if (b != null && !it.label.contains(b)) it.label += ". " + b;
+            } else if (onScreen) {
+                tapItem(it);
+            } else {
+                it.action = () -> Ref.call(x, "c", 0f, 0f); // scrolled away: click it directly
+            }
             items.add(it);
         }
     }
 
+    /** The first enabled text button (f04) a menu row has, in row-local coordinates. */
+    private static Object ownButton(Object x) {
+        for (Field f : Ref.fieldsOfType(x.getClass(), Ref.cls("f04"), Ref.cls("xh0"))) {
+            try {
+                Object b = f.get(x);
+                RectF r = rectOf(b);
+                if (b != null && r != null && r.width() > 1 && !Ref.b(b, "q")) return b;
+            } catch (Throwable ignored) {}
+        }
+        return null;
+    }
+
+    /** A food in the shop (nz0): name, how many you have, what it gives and its price. */
+    private static String shopFood(Object x) {
+        StringBuilder sb = new StringBuilder();
+        String name = text(Ref.get(x, "t"));
+        sb.append(name == null ? "Food" : name);
+        String have = text(Ref.get(x, "x"));
+        if (have != null) sb.append(", you have ").append(have.replace("x", ""));
+        String food = text(Ref.get(x, "v"));
+        if (food != null) sb.append(". Food ").append(food);
+        String other = text(Ref.get(x, "w"));
+        if (other != null) {
+            Object hz = Ref.call(Ref.get(x, "n"), "v");
+            Object health = Ref.call(hz, "r");
+            boolean isHealth = health instanceof Integer && (Integer) health != 0;
+            sb.append(isHealth ? ", health " : ", fun ").append(other);
+        }
+        String price = text(Ref.get(x, "u"));
+        Object icon = Ref.get(x, "p");
+        String path = Icons.path((Bitmap) Ref.get(icon, "a"));
+        if (price != null) {
+            if (path != null && path.contains("lock")) sb.append(". Locked, ").append(price);
+            else sb.append(". ").append(price).append(path != null && path.contains("cash") ? "" : " coins");
+        }
+        return sb.toString();
+    }
+
     private static String menuLabel(Object x) {
+        if (Ref.is(x, "nz0")) return shopFood(x);
         Object n = Ref.get(x, "n");
         String s = text(n);
         if (s != null) return s;
@@ -249,16 +314,27 @@ final class Screens {
             Object count = Ref.get(n, "b");
             if (name instanceof String) return name + (count != null ? ", " + numberOf(count) : "");
         }
+        // all the row's texts, top to bottom
+        Class<?> g04 = Ref.cls("g04");
+        List<Object> texts = new ArrayList<>();
+        for (Field f : Ref.fieldsOfType(x.getClass(), g04, Ref.cls("xh0"))) {
+            try { Object g = f.get(x); if (text(g) != null) texts.add(g); } catch (Throwable ignored) {}
+        }
+        if (!texts.isEmpty()) {
+            texts.sort((a, b) -> {
+                float ya = Ref.f(a, "c", 0), yb = Ref.f(b, "c", 0);
+                return Math.abs(ya - yb) > 10 ? Float.compare(ya, yb) : Float.compare(Ref.f(a, "b", 0), Ref.f(b, "b", 0));
+            });
+            StringBuilder sb = new StringBuilder();
+            for (Object g : texts) { if (sb.length() > 0) sb.append(", "); sb.append(text(g)); }
+            return sb.toString();
+        }
         for (String f : new String[]{"o", "n", "p", "m"}) {
             Object w = Ref.get(x, f);
             if (Ref.is(w, "h04")) {
                 String l = Icons.label((Bitmap) Ref.get(w, "a"));
                 if (l != null) return l;
             }
-        }
-        Class<?> g04 = Ref.cls("g04");
-        for (Field f : Ref.fieldsOfType(x.getClass(), g04, Ref.cls("xh0"))) {
-            try { String t = text(f.get(x)); if (t != null) return t; } catch (Throwable ignored) {}
         }
         return null;
     }

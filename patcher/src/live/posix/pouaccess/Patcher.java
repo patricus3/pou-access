@@ -253,6 +253,42 @@ public final class Patcher {
         return t.getBytes();
     }
 
+    /** The file path inside the APK of a layout resource (release builds rename layout files). */
+    static String layoutPath(byte[] arsc, String name) {
+        try {
+            TableBlock t = TableBlock.load(new ByteArrayInputStream(arsc));
+            for (Iterator<PackageBlock> it = t.getPackages(); it.hasNext(); ) {
+                PackageBlock p = it.next();
+                com.reandroid.arsc.model.ResourceEntry r = p.getResource("layout", name);
+                if (r != null && r.get() != null) return r.get().getResValue().getValueAsString();
+            }
+        } catch (Exception ignored) {}
+        return null;
+    }
+
+    /**
+     * The account sign-up's letter check shows an image with no label, which screen readers skip.
+     * Labels it and makes it focusable so the player can find it (and, for example, use their screen
+     * reader's image description or ask someone), and gives the text field a hint. The image is
+     * not read or solved by the patch.
+     */
+    static byte[] patchCaptchaLayout(byte[] in) throws IOException {
+        com.reandroid.arsc.chunk.xml.ResXmlDocument doc = new com.reandroid.arsc.chunk.xml.ResXmlDocument();
+        doc.readBytes(new ByteArrayInputStream(in));
+        for (Iterator<ResXmlElement> it = doc.recursiveElements(); it.hasNext(); ) {
+            ResXmlElement e = it.next();
+            String tag = e.getName();
+            if ("ImageView".equals(tag)) {
+                e.getOrCreateAndroidAttribute("contentDescription", 0x01010273).setValueAsString("CAPTCHA image: type the letters it shows in the field below");
+                e.getOrCreateAndroidAttribute("focusable", 0x010100da).setValueAsBoolean(true);
+            } else if ("EditText".equals(tag)) {
+                e.getOrCreateAndroidAttribute("hint", 0x01010150).setValueAsString("Letters from the CAPTCHA image");
+            }
+        }
+        doc.refreshFull();
+        return doc.getBytes();
+    }
+
     /**
      * Copies the APK without its old signature. For the base APK, also patches the manifest and
      * resources and adds the accessibility dex.
@@ -262,6 +298,11 @@ public final class Patcher {
              ZipOutputStream zout = new ZipOutputStream(new BufferedOutputStream(new FileOutputStream(dst), 1 << 16))) {
             zout.setLevel(6);
             int maxDex = 1;
+            String captcha = null;
+            if (base) {
+                ZipEntry arsc = zin.getEntry("resources.arsc");
+                if (arsc != null) try (InputStream in = zin.getInputStream(arsc)) { captcha = layoutPath(readAll(in), "dialog_captcha"); }
+            }
             Enumeration<? extends ZipEntry> en = zin.entries();
             while (en.hasMoreElements()) {
                 ZipEntry e = en.nextElement();
@@ -280,6 +321,14 @@ public final class Patcher {
                     byte[] b;
                     try (InputStream in = zin.getInputStream(e)) { b = readAll(in); }
                     put(zout, n, patchResources(b), e.getTime(), true); // must stay uncompressed
+                    continue;
+                }
+                if (base && n.equals(captcha)) {
+                    byte[] b;
+                    try (InputStream in = zin.getInputStream(e)) { b = readAll(in); }
+                    byte[] fixed;
+                    try { fixed = patchCaptchaLayout(b); } catch (Exception ex) { fixed = b; } // optional fix
+                    put(zout, n, fixed, e.getTime(), e.getMethod() == ZipEntry.STORED);
                     continue;
                 }
                 ZipEntry o = new ZipEntry(n);

@@ -80,10 +80,15 @@ final class Icons {
         return p;
     }
 
+    /** Small price and status pictures drawn next to text; never buttons on their own. */
+    static boolean decorative(String path) {
+        return path.endsWith("_sm.png") || path.startsWith("status/") && path.contains("_icon");
+    }
+
     /** A readable name for the picture: "icons/next.png" becomes "next". */
     static String label(Bitmap b) {
         String p = path(b);
-        if (p == null) return null;
+        if (p == null || decorative(p)) return null;
         String n = p.substring(p.lastIndexOf('/') + 1);
         n = n.replaceAll("\\.(png|jpg|webp)$", "").replace('_', ' ').replace('-', ' ');
         n = n.replaceAll("(?<=[a-z])(?=[A-Z])", " ").replaceAll("\\d+$", "").trim();
