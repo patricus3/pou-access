@@ -56,7 +56,8 @@ public final class Patcher {
     static final String AUTHORITY = GAME + ".pouaccess";
     static final String DIRECT_TOUCH_REGIONS = "dev.nvgt.capability.DIRECT_TOUCH_REGIONS";
     static final String REGION_ID = "dev_nvgt_direct_touch_region";
-    static final int ATTR_NAME = 0x01010003, ATTR_EXPORTED = 0x01010010, ATTR_AUTHORITIES = 0x01010018, ATTR_VALUE = 0x01010024;
+    static final int ATTR_NAME = 0x01010003, ATTR_EXPORTED = 0x01010010, ATTR_AUTHORITIES = 0x01010018, ATTR_VALUE = 0x01010024,
+            ATTR_GRANT_URI = 0x0101001b;
     static final Pattern SIG = Pattern.compile("^META-INF/([^/]+\\.(SF|RSA|DSA|EC)|MANIFEST\\.MF)$", Pattern.CASE_INSENSITIVE);
     static final Pattern DEX = Pattern.compile("^classes(\\d*)\\.dex$");
 
@@ -231,6 +232,8 @@ public final class Patcher {
             p.getOrCreateAndroidAttribute("name", ATTR_NAME).setValueAsString(PROVIDER);
             p.getOrCreateAndroidAttribute("authorities", ATTR_AUTHORITIES).setValueAsString(AUTHORITY);
             p.getOrCreateAndroidAttribute("exported", ATTR_EXPORTED).setValueAsBoolean(false);
+            // lets the player share the CAPTCHA picture with an app that reads it to them
+            p.getOrCreateAndroidAttribute("grantUriPermissions", ATTR_GRANT_URI).setValueAsBoolean(true);
         }
         m.refreshFull();
         return m.getBytes();
@@ -266,11 +269,41 @@ public final class Patcher {
         return null;
     }
 
+    /** The id of a string resource (0 if missing). */
+    static int stringId(byte[] arsc, String name) {
+        try {
+            TableBlock t = TableBlock.load(new ByteArrayInputStream(arsc));
+            for (Iterator<PackageBlock> it = t.getPackages(); it.hasNext(); ) {
+                com.reandroid.arsc.model.ResourceEntry r = it.next().getResource("string", name);
+                if (r != null) return r.getResourceId();
+            }
+        } catch (Exception ignored) {}
+        return 0;
+    }
+
+    /**
+     * The account dialogs' text boxes have no label: gives each the game's own (translated) word
+     * for what goes in it as a hint, so screen readers say "Email" or "Password".
+     */
+    static byte[] patchFieldHint(byte[] in, int stringRes) throws IOException {
+        com.reandroid.arsc.chunk.xml.ResXmlDocument doc = new com.reandroid.arsc.chunk.xml.ResXmlDocument();
+        doc.readBytes(new ByteArrayInputStream(in));
+        for (Iterator<ResXmlElement> it = doc.recursiveElements(); it.hasNext(); ) {
+            ResXmlElement e = it.next();
+            if (!"EditText".equals(e.getName())) continue;
+            com.reandroid.arsc.chunk.xml.ResXmlAttribute a = e.getOrCreateAndroidAttribute("hint", 0x01010150);
+            a.setValueType(com.reandroid.arsc.value.ValueType.REFERENCE);
+            a.setData(stringRes);
+        }
+        doc.refreshFull();
+        return doc.getBytes();
+    }
+
     /**
      * The account sign-up's letter check shows an image with no label, which screen readers skip.
-     * Labels it and makes it focusable so the player can find it (and, for example, use their screen
-     * reader's image description or ask someone), and gives the text field a hint. The image is
-     * not read or solved by the patch.
+     * Labels it, makes it focusable and swaps in pouaccess.CaptchaImage, which adds a button to share
+     * the picture with an app or person that reads it to the player. Gives the text field a hint.
+     * The image is not read or solved by the patch.
      */
     static byte[] patchCaptchaLayout(byte[] in) throws IOException {
         com.reandroid.arsc.chunk.xml.ResXmlDocument doc = new com.reandroid.arsc.chunk.xml.ResXmlDocument();
@@ -279,7 +312,8 @@ public final class Patcher {
             ResXmlElement e = it.next();
             String tag = e.getName();
             if ("ImageView".equals(tag)) {
-                e.getOrCreateAndroidAttribute("contentDescription", 0x01010273).setValueAsString("CAPTCHA image: type the letters it shows in the field below");
+                e.setName("pouaccess.CaptchaImage"); // adds a button to share the picture with an app that reads it
+                e.getOrCreateAndroidAttribute("contentDescription", 0x01010273).setValueAsString("CAPTCHA picture of letters");
                 e.getOrCreateAndroidAttribute("focusable", 0x010100da).setValueAsBoolean(true);
             } else if ("EditText".equals(tag)) {
                 e.getOrCreateAndroidAttribute("hint", 0x01010150).setValueAsString("Letters from the CAPTCHA image");
@@ -299,9 +333,19 @@ public final class Patcher {
             zout.setLevel(6);
             int maxDex = 1;
             String captcha = null;
+            java.util.Map<String, Integer> hints = new java.util.HashMap<>(); // layout file -> hint string id
             if (base) {
                 ZipEntry arsc = zin.getEntry("resources.arsc");
-                if (arsc != null) try (InputStream in = zin.getInputStream(arsc)) { captcha = layoutPath(readAll(in), "dialog_captcha"); }
+                if (arsc != null) try (InputStream in = zin.getInputStream(arsc)) {
+                    byte[] table = readAll(in);
+                    captcha = layoutPath(table, "dialog_captcha");
+                    String[][] fields = {{"dialog_email", "email"}, {"dialog_password", "password"}, {"dialog_password_new", "password"}};
+                    for (String[] f : fields) {
+                        String path = layoutPath(table, f[0]);
+                        int id = stringId(table, f[1]);
+                        if (path != null && id != 0) hints.put(path, id);
+                    }
+                }
             }
             Enumeration<? extends ZipEntry> en = zin.entries();
             while (en.hasMoreElements()) {
@@ -321,6 +365,14 @@ public final class Patcher {
                     byte[] b;
                     try (InputStream in = zin.getInputStream(e)) { b = readAll(in); }
                     put(zout, n, patchResources(b), e.getTime(), true); // must stay uncompressed
+                    continue;
+                }
+                if (base && hints.containsKey(n)) {
+                    byte[] b;
+                    try (InputStream in = zin.getInputStream(e)) { b = readAll(in); }
+                    byte[] fixed;
+                    try { fixed = patchFieldHint(b, hints.get(n)); } catch (Exception ex) { fixed = b; } // optional fix
+                    put(zout, n, fixed, e.getTime(), e.getMethod() == ZipEntry.STORED);
                     continue;
                 }
                 if (base && n.equals(captcha)) {

@@ -1,0 +1,538 @@
+Pou	プー
+Game area	ゲームエリア
+Menu	メニュー
+Direct touch	ダイレクトタッチ
+Pou is hungry	プーがおなかをすかせてるよ
+Pou is sick! Give it a health potion	プーが風邪をひいてるよ。元気ドリンクをあげて
+Pou is sick	プーが風邪をひいてるよ
+Give it a health potion	元気ドリンクをあげて
+Pou is dirty	プーがよごれてるよ
+Pou is sleepy! Turn off the light	プーがねむそう。電気を消して
+Pou is sleepy	プーがねむそう
+Turn off the light	電気を消して
+Pou is awake	プーが起きたよ
+Kitchen	キッチン
+Bathroom	お風呂
+Lab	くすり箱
+Game Room	ゲームのお部屋
+Bedroom	ベッドルーム
+Hall	玄関
+Room {0}	部屋{0}
+Button	ボタン
+Close	閉じる
+Back	戻る
+Get coins	コインを集める
+Next	次へ
+Previous	前へ
+Help	ヘルプ
+Confirm move	移動を確定
+Surrender	こうさん
+OK	OK
+Locked	ロック中
+Buy	買う
+Buy for {0} coins	{0}コインで買う
+Buy for {0}	{0}で買う
+Reward: {0} coins	ごほうび：{0}コイン
+Item {0}	アイテム{0}
+{0} of {1}	{1}件中{0}件目
+Food	食べ物
+you have {0}	所持数{0}
+Food {0}	食べ物{0}
+health {0}	健康{0}
+fun {0}	遊び{0}
+{0} coins	{0}コイン
+Fridge	冷蔵庫
+Double tap to feed Pou	ダブルタップでプーに食べさせる
+Next food	次の食べ物
+Previous food	前の食べ物
+Soap	石けん
+Double tap to wash Pou	ダブルタップでプーを洗う
+Shower	シャワー
+Double tap to rinse Pou	ダブルタップでプーをすすぐ
+Poop	うんち
+Double tap to clean	ダブルタップできれいにする
+Shelf	棚
+Potion	薬
+Double tap to give it to Pou	ダブルタップでプーにあげる
+Next potion	次の薬
+Previous potion	前の薬
+Games	ゲーム
+Ball	ボール
+Lamp	電気
+Light on	電気オン
+Light off	電気オフ
+Closet	クローゼット
+Go outside	おでかけ
+Microphone	マイク
+Microphone: {0}	マイク：{0}
+Previous room: {0}	前の部屋：{0}
+Next room: {0}	次の部屋：{0}
+Shop	お店
+Camera	カメラ
+sleeping	ねてる
+hungry	おなかぺこぺこ
+sick	風邪
+dirty	よごれてる
+tired	つかれてる
+bored	たいくつ
+happy	ごきげん
+Status	ステータス
+Food {0}%	食べ物{0}%
+Health {0}%	健康{0}%
+Fun {0}%	遊び{0}%
+Energy {0}%	エネルギー{0}%
+Level {0}	レベル{0}
+Pou is {0}	プーは{0}
+Coins: {0}. Get more	コイン：{0}。もっと集める
+Coins: {0}	コイン：{0}
+Get more	もっと集める
+Game	ゲーム
+Pause	一時停止
+Outside	外
+Goal	ゴール
+Pool	ビリヤード
+Time almost up	もうすぐ時間切れ
+Time low	残り時間わずか
+Nose up	前が上がってる
+Nose down	前が下がってる
+Fuel very low	燃料がほとんどない
+Fuel low	燃料が少ない
+{0} metres	{0}メートル
+middle	まんなか
+left	左
+right	右
+far left	左はし
+far right	右はし
+still	止まってる
+moving left	左へ移動中
+moving right	右へ移動中
+Streak {0}	連続{0}
+Target is {0}	ターゲットは{0}
+Ring is {0}	リングは{0}
+Kick at the target	ターゲットに向かってキック
+Throw at the ring	リングに向かって投げる
+CAPTCHA picture of letters. Use the Share button below to have another app read it	文字のCAPTCHA画像。下の共有ボタンで別のアプリに読ませてね
+CAPTCHA picture of letters	文字のCAPTCHA画像
+Use the Share button below to have another app read it	下の共有ボタンで別のアプリに読ませてね
+Share the CAPTCHA picture to have it read	CAPTCHA画像を共有して読んでもらう
+The picture hasn't loaded yet	画像がまだ読み込まれてないよ
+Please read me the letters in this picture	この画像の文字を読んでください
+Have the CAPTCHA read by	CAPTCHAを読んでもらうアプリ
+Couldn't share the picture: {0}	画像を共有できなかったよ：{0}
+black	黒
+white	白
+grey	グレー
+pink	ピンク
+red	赤
+brown	茶色
+orange	オレンジ
+olive	オリーブ
+yellow	黄色
+green	緑
+cyan	シアン
+light blue	水色
+blue	青
+purple	紫
+dark pink	濃いピンク
+dark red	濃い赤
+dark orange	濃いオレンジ
+dark yellow	濃い黄色
+dark green	濃い緑
+dark cyan	濃いシアン
+dark light blue	濃い水色
+dark blue	濃い青
+dark purple	濃い紫
+dark {0}	濃い{0}
+colour {0}	色{0}
+row {0}	{0}行目
+column {0}	{0}列目
+row {0}, column {1}	{0}行目、{1}列目
+Sad	悲しい
+{0} sad left	悲しいプー残り{0}
+Your turn	君の番だよ
+{0} colours	{0}色
+Your turn. {0} colours	君の番だよ。{0}色
+listen	よく聞いて
+Pou is under cup {0} of {1}	プーは{1}個中{0}番目のカップの下
+Shuffling	シャッフル中
+Which cup	どのカップ
+Cup {0}	カップ{0}
+group of {0}	{0}個のグループ
+{0} black	黒 {0}
+{0} white	白 {0}
+{0} grey	グレー {0}
+{0} pink	ピンク {0}
+{0} red	赤 {0}
+{0} brown	茶色 {0}
+{0} orange	オレンジ {0}
+{0} olive	オリーブ {0}
+{0} yellow	黄色 {0}
+{0} green	緑 {0}
+{0} cyan	シアン {0}
+{0} light blue	水色 {0}
+{0} blue	青 {0}
+{0} purple	紫 {0}
+{0} dark pink	濃いピンク {0}
+{0} dark red	濃い赤 {0}
+{0} dark orange	濃いオレンジ {0}
+{0} dark yellow	濃い黄色 {0}
+{0} dark green	濃い緑 {0}
+{0} dark cyan	濃いシアン {0}
+{0} dark light blue	濃い水色 {0}
+{0} dark blue	濃い青 {0}
+{0} dark purple	濃い紫 {0}
+{0} colour {1}	色{1} {0}
+card	カード
+Matched {0}	そろった：{0}
+Hidden	裏向き
+Number {0}	数字{0}
+selected	選択中
+empty	空
+given	初期数字
+notes {0}	メモ{0}
+conflict	重複
+block {0}	ブロック{0}
+you	自分
+opponent	相手
+Draw path	道を引く
+Draw line	線を引く
+Trace word	単語をなぞる
+Connect	つなげる
+Draw path through {0} cells	{0}マスを通る道を引く
+Draw line through {0} cells	{0}マスを通る線を引く
+Trace word through {0} cells	{0}マスで単語をなぞる
+Connect through {0} cells	{0}マスをつなげる
+Removed	取り消した
+{0} picked	{0}個選択
+Removed. {0} picked	取り消した。{0}個選択
+Start	スタート
+Not next to the last one	前のマスのとなりじゃないよ
+New path started here	ここから新しい道を開始
+Not next to the last one. New path started here	前のマスのとなりじゃないよ。ここから新しい道を開始
+Clear picked cells	選んだマスをクリア
+Cleared	クリアした
+picked {0}	選択済み{0}
+picked	選択済み
+Slide row {0} left	{0}行目を左にスライド
+Slide row {0} right	{0}行目を右にスライド
+Slide column {0} up	{0}列目を上にスライド
+Slide column {0} down	{0}列目を下にスライド
+Wait, Pous are falling	待って、プーが落ちてるよ
+Picked. Slide buttons are at the top	選択した。スライドボタンは上にあるよ
+Slide buttons are at the top	スライドボタンは上にあるよ
+Shuffle, {0} left	シャッフル、残り{0}
+Shuffle	シャッフル
+{0} Pou	{0}のプー
+{0} line	{0}の線
+Find {0}, spelled {1}	{0}を探そう、つづりは{1}
+Word: {0}, {1}	単語：{0}、{1}
+{0} touching	{0}個くっついてる
+tomato	トマト
+water	水
+broccoli	ブロッコリー
+burger	ハンバーガー
+cupcake	カップケーキ
+corn	とうもろこし
+jelly beans	ジェリービーンズ
+lollipop	ロリポップ
+colour bomb	カラーボム
+striped	ストライプ
+clears row	横一列を消す
+clears column	縦一列を消す
+bomb	ボム
+ice over {0}	{0}の上に氷
+double ring	二重リング
+ring	リング
+coin	コイン
+Rings {0}	リング{0}
+Lollipops {0}	ロリポップ{0}
+Swap {0} at {1} with {2} at {3}	{1}の{0}と{3}の{2}を入れかえ
+Hint	ヒント
+Wait, foods are moving	待って、食べ物が動いてるよ
+Shooting {0}, next {1}	発射：{0}、次：{1}
+Shooting {0}	発射：{0}
+next {0}	次：{0}
+Pops {0}	消える数{0}
+off the wall	壁に当てて
+straight up	まっすぐ上
+{0} degrees left	左に{0}度
+{0} degrees right	右に{0}度
+{0} away	距離{0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	星に{0}のボールがないよ。どこに撃ってもOK：下に狙いボタンがあるよ
+No {0} balls on the star	星に{0}のボールがないよ
+Shoot anywhere	どこに撃ってもOK
+aim buttons below	下に狙いボタンがあるよ
+Shoot {0}	{0}に撃つ
+Wait for the ball	ボールを待って
+High throw	高く投げる
+Medium throw	中くらいに投げる
+Low throw	低く投げる
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	画面の下のほうに指を置いたまま左右にスライドしてね。プーがついてくるよ
+A tone plays from the side of the next falling food, relative to Pou	次に落ちてくる食べ物の方向から、プーを基準に音が鳴るよ
+slide toward it	そっちへスライド
+It turns bright when Pou is right under it	プーが真下にいると音が明るくなるよ
+A harsh pulsing buzz is a bad object about to land on Pou	激しく脈打つブザーは、悪いものがプーに落ちてくる合図
+slide away	よけてスライド
+Hold anywhere below the top bar to rise, let go to fall	上のバーより下のどこかを押し続けると上昇、離すと落下
+The tone shows where the gap in the clouds is	音で雲のすき間の位置がわかるよ
+higher pitch means the gap is above Pou, so hold; lower means let go	高い音ならすき間はプーより上なので押し続けて、低い音なら離して
+Keep it at the middle pitch	まんなかの高さの音をキープしてね
+It pulses when Pou is close to a cloud	プーが雲に近づくと音が脈打つよ
+Tap below the top bar to fly up; Pou falls otherwise	上のバーより下をタップすると上に飛ぶよ。何もしないと落ちちゃう
+The tone shows where the gap in the next trees is	音で次の木のすき間の位置がわかるよ
+higher pitch means the gap is above Pou, so tap; lower means wait	高い音ならすき間はプーより上なのでタップ、低い音なら待って
+It pulses near a trunk	幹に近づくと音が脈打つよ
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	上のバーより下をタップでジャンプ。長く押すともっと高く遠くへ。空中でもう一度タップで2段ジャンプ
+Ticks speed up as Pou nears the edge of the ledge	プーが崖のはしに近づくとカチカチ音が速くなるよ
+Jump at the chime	チャイムが鳴ったらジャンプ
+a high chime means the next ledge is higher, a low chime means lower	高いチャイムは次の崖が高い、低いチャイムは低いという意味
+In the air, a pulsing warning means Pou is too low to reach the next ledge	空中で脈打つ警告音は、低すぎて次の崖に届かないという意味
+double-jump	2段ジャンプ
+Swipe up or down below the top bar to change lanes; there are three	上のバーより下で上か下にスワイプしてレーンを変えよう。レーンは3つ
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	障害物があるとき、上がる2音のチャイムは上にスワイプ、下がるチャイムは下にスワイプ
+A deep bell means a pit is coming	低い鐘の音は穴が近づいている合図
+the chime then leads you to the lane with the bridge, or above it	そのあとチャイムが橋のあるレーンか、その上に案内してくれるよ
+Swipe to clear the next obstacle	スワイプして次の障害物をクリア
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	高く上がるチャイムは雲なので上にスワイプ、右から鳴るチャイムは木なので右にスワイプ、低く下がるチャイムはアリ塚なので下にスワイプ
+Wrong swipes cost time	スワイプをまちがえると時間が減るよ
+You play on the left	君は左側でプレイ
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	画面の左はし4分の1を押すと左へ、その次の4分の1で右へ、右半分でジャンプ
+A tone plays from where the ball will come down, relative to Pou	ボールが落ちてくる位置から、プーを基準に音が鳴るよ
+move toward it until it is centred and bright	音がまんなかで明るくなるまでそっちへ移動
+Shoot Pous to make groups of 3 or more of the same colour	プーを撃って同じ色を3つ以上集めよう
+The list shows every place your Pou can land, best first, with how many would pop	リストにはプーが着地できる場所が全部、消える数とともに良い順に並んでるよ
+Double tap one to shoot there	どれかをダブルタップしてそこに撃とう
+The current and next colour are spoken after each shot	撃つたびに今の色と次の色を読み上げるよ
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	回転する星にプーを撃って同じ色を3つ以上集めよう。黒い中心のまわりを全部消そう
+The list shows balls of your colour you can hit, by direction and group size	リストには当てられる自分の色のボールが、方向とグループの大きさとともに出るよ
+Double tap one to shoot at it	どれかをダブルタップしてそれを狙って撃とう
+Don't let the star reach your launcher	星を発射台に近づけないでね
+Throw the ball into the hoop on the right	右のゴールにボールを投げ入れよう
+Choose a high, medium or low throw; each one is aimed at the hoop	高い、中くらい、低い投げを選んでね。どれもゴールを狙ってるよ
+Clean shots that don't touch the rim score more and give more time	リングに当たらないきれいなシュートは高得点で、時間も多くもらえるよ
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	スマホを左右に傾けて、足場から足場へ跳ねるプーを動かそう
+A tone plays from the side of the next platform	次の足場の方向から音が鳴るよ
+tilt toward it until the tone turns bright	音が明るくなるまでそっちへ傾けて
+Going off one side brings Pou back on the other	片側から出ると反対側から戻ってくるよ
+Tilt the phone left and right to dodge the clouds coming up from below	スマホを左右に傾けて、下から来る雲をよけよう
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	雲がプーに当たりそうになると、よける方向から脈打つ警告音が鳴るよ
+tilt that way until it stops	止まるまでそっちへ傾けて
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	スマホを傾けてプーを左右に転がし、各階のすき間から落ちよう
+A tone plays from the side of the next gap	次のすき間の方向から音が鳴るよ
+A pulsing warning means Pou is getting close to the top of the screen	脈打つ警告音はプーが画面の上に近づいているという意味
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	プーをダブルタップして選んだら、スライドボタンでその行か列を1マスずつ動かそう
+Rows and columns wrap around	行と列は端でつながってるよ
+A move only counts if it lines up 3 or more touching Pous of one colour	同じ色のプーが3つ以上くっついて並んだときだけ有効な手になるよ
+Each Pou is labelled with its colour and the size of its group	各プーには色とグループの大きさがついてるよ
+Connect the two Pous of each colour with a line, and fill every square	同じ色の2つのプーを線でつないで、全部のマスを埋めよう
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	プーをダブルタップして始め、となり合うマスを順にダブルタップして同じ色のもう一方のプーで終わり、「線を引く」を選ぼう
+Squares are labelled with their colour	マスには色がついてるよ
+Pou means an end, line means part of a line	プーは端、線は線の一部という意味
+Find the word in the grid of letters	文字の表から単語を探そう
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	文字を順番にダブルタップしよう。それぞれ前の文字の上下左右のとなりだよ。最後に「単語をなぞる」を選ぼう
+The word is the first item	単語は最初の項目にあるよ
+Connect two or more touching Pous of the same colour to clear them	くっついた同じ色のプーを2つ以上つないで消そう
+Double tap them one after another, up, down, left or right, then choose Connect	上下左右に1つずつ順にダブルタップして、「つなげる」を選ぼう
+End on a Pou you already picked to close a loop	選んだプーで終わると輪になるよ
+that clears every Pou of that colour	輪にするとその色のプーが全部消えるよ
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	各プーには色と、くっついている同じ色のプーの数がついてるよ
+Swap two neighbouring foods to make a line of 3 or more of the same food	となり合う食べ物を入れかえて、同じ食べ物を3つ以上並べよう
+Double tap one food, then a food next to it	食べ物を1つダブルタップして、次にそのとなりの食べ物をダブルタップ
+Ring levels	リングのレベル
+clear the foods on rings	リングの上の食べ物を消そう
+Lollipop levels	ロリポップのレベル
+bring lollipops down to the bottom row	ロリポップを一番下の行まで下ろそう
+The Hint item names a good swap	ヒントでいい入れかえを教えてくれるよ
+Each time Pou lands, a chime plays on the side to tap	プーが着地するたびに、タップする側からチャイムが鳴るよ
+Left hops one step, right hops two and jumps over water	左は1歩、右は2歩進んで水を飛びこえるよ
+A brighter chime means a coin	明るいチャイムはコインの合図
+Each time Pou lands, a chime plays on the side with a real platform	プーが着地するたびに、本物の足場がある側からチャイムが鳴るよ
+tap that half of the screen	画面のその半分をタップ
+A low buzz means neither side is safe	低いブザーはどっちも危ないという意味
+Swipe through the Pous and double tap the sad ones	プーをスワイプで見ていって、悲しいプーをダブルタップしよう
+Each is labelled sad or happy	それぞれ悲しいかごきげんか表示されるよ
+Tapping a happy Pou costs time	ごきげんなプーをタップすると時間が減るよ
+each colour is spoken as the game plays it	ゲームが鳴らす色を順番に読み上げるよ
+When it says your turn, double tap the colours in the same order	「君の番だよ」と言われたら、同じ順番で色をダブルタップしよう
+Red is top left, green top right, blue bottom left, yellow bottom right	赤は左上、緑は右上、青は左下、黄色は右下
+Pou hides under a cup and the cups are shuffled	プーがカップの下にかくれて、カップがシャッフルされるよ
+While they move, a tone follows the cup with Pou in it, from left to right	動いている間、プーが入ったカップを音が左から右へ追いかけるよ
+When the tone stops, double tap that cup	音が止まったらそのカップをダブルタップ
+Cups are numbered from the left	カップは左から番号がついてるよ
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	各プーには色と、くっついた同じ色のプーのグループの大きさがついてるよ
+Double tap any Pou in a group of 3 or more	3つ以上のグループのプーならどれでもダブルタップ
+Smaller groups cost time	小さいグループだと時間が減るよ
+Make all Pous the same colour	全部のプーを同じ色にしよう
+Double tapping a Pou switches it between the two colours	プーをダブルタップすると2つの色が切りかわるよ
+The first item says how many of each colour there are	最初の項目でそれぞれの色の数がわかるよ
+flip the smaller group	少ないほうのグループを裏返そう
+At the start of each level the cards are shown one by one and spoken with their position	各レベルの始めに、カードが1枚ずつ位置といっしょに読み上げられるよ
+Then double tap two cards to turn them over; matching pairs stay open	そのあと2枚のカードをダブルタップしてめくろう。ペアがそろったら開いたままだよ
+First pick a number from the number buttons below the board, then double tap empty cells to write it	まず盤の下の数字ボタンから数字を選んで、空いたマスをダブルタップして書きこもう
+Double tap a cell that has the selected number to erase it	選んだ数字が入ったマスをダブルタップすると消せるよ
+Writing a second number into a cell adds a note	マスに2つ目の数字を書くとメモになるよ
+Hold the right half of the screen to drive, the left half to reverse	画面の右半分を押すと前進、左半分でバック
+The road tone rises for uphill and falls for downhill	上り坂では道の音が上がり、下り坂では下がるよ
+A pulsing warning means you are tipping over	脈打つ警告音はひっくり返りそうという意味
+low on the left means nose up, let go	左で低い音は前が上がっている合図、指を離して
+High on the right means nose down	右で高い音は前が下がっている合図
+Chimes are coins, deep bells are fuel	チャイムはコイン、低い鐘は燃料
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	アカウント
+account option	アカウント設定
+achievements	ハイスコア
+app ad	アプリ広告
+balls	ボール
+beards	あごひげ
+bluetooth	Bluetooth
+bluetooth hidden	Bluetooth非表示
+bluetooth off	Bluetoothオフ
+bluetooth on	Bluetoothオン
+body colors	プーの色
+buy cash	現金で買う
+buy coin	コインを買う
+buy locked	購入ロック中
+buy star	スターを買う
+car	車
+car colors	車の色
+car engine	エンジン
+car models	車のモデル
+car suspensions	サスペンション
+car tires	タイヤ
+car wheels	車輪
+clouds	雲
+coin add	コイン追加
+coin big	コイン大
+coin med	コイン中
+coin tiny	コイン小
+coin xtiny	コイン極小
+coins 5 tiny	小コイン5枚
+crown	王冠
+dirt	よごれ
+doors	ドア
+empty slot	空きスロット
+energy	エネルギー
+eye colors	目の色
+eyeglasses	めがね
+eyelashes	まつ毛
+eyeliners	アイライナー
+eyeshadows	アイシャドー
+fb	fb
+floaters	うきわ
+flowers	花
+friends	友達
+friends option	友達設定
+fullness	満腹度
+fun	遊び
+garage	車庫
+garden	庭
+giromax	giromax
+go home	お家に帰ろう
+goals	サッカーゴール
+guestbook	ゲストブック
+hats	帽子
+headbands	ヘアバンド
+health	健康
+home	ホーム
+house	お家
+icon	アイコン
+insta	insta
+lamps	電気
+lang	言語
+less	少なく
+lipsticks	リップ
+masks	マスク
+merchandise	プーのお店
+minus	マイナス
+more	もっと
+mustaches	口ひげ
+name option	名前設定
+neckwear	ネックウェア
+next green	次（緑）
+next naked	次（はだか）
+off	オフ
+on	オン
+open door	ドアを開ける
+outfits	服装
+pack	パック
+password off	パスワードオフ
+password on	パスワードオン
+pet	ペット
+pet body colors	ペットの体の色
+pet feet colors	ペットの足の色
+pet head colors	ペットの頭の色
+pet kinds	ペットセレクト
+pet nose colors	ペットの鼻の色
+phones	電話
+photos	フォト
+pillows	まくら
+playground	遊び場
+plus	プラス
+pools	プール
+potions	薬
+pou3d	pou3d
+pou3dx	pou3dx
+prev	前
+prev naked	前（はだか）
+privacy	プライバシー
+refresh	更新
+remove	削除
+rename	名前を変える
+rename option	名前変更設定
+roofs	屋根
+scenes	風景
+search	検索
+settings	セッティング
+shoes	靴
+showers	シャワー
+skateboard	スケートボード
+skateboard deck	スケートボードのデッキ
+skateboard wheels	スケートボードのウィール
+soaps	石けん
+star	スター
+star L	スター 左
+star LR	スター 左右
+star R	スター 右
+star sm L	小さいスター 左
+star sm LR	小さいスター 左右
+star sm R	小さいスター 右
+stickers	シール
+thermometer	体温計
+toyze	toyze
+twitter X	twitter X
+video	動画
+video X	動画 X
+wallpapers	壁紙
+wifi	Wi-Fi
+wifi off	Wi-Fiオフ
+wifi on	Wi-Fiオン
+wigs	かつら
+windows	窓
+zazzle	zazzle

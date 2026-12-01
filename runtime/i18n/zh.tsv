@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	游戏区域
+Menu	菜单
+Direct touch	直接触摸
+Pou is hungry	Pou饿了
+Pou is sick! Give it a health potion	Pou生病了，给它一瓶健康药水
+Pou is sick	Pou生病了
+Give it a health potion	给它一瓶健康药水
+Pou is dirty	Pou脏了
+Pou is sleepy! Turn off the light	Pou困了，关灯吧
+Pou is sleepy	Pou困了
+Turn off the light	关灯
+Pou is awake	Pou醒了
+Kitchen	厨房
+Bathroom	浴室
+Lab	实验室
+Game Room	游戏室
+Bedroom	卧室
+Hall	大厅
+Room {0}	房间{0}
+Button	按钮
+Close	关闭
+Back	返回
+Get coins	获得金币
+Next	下一个
+Previous	上一个
+Help	帮助
+Confirm move	确认走法
+Surrender	投降
+OK	确定
+Locked	已锁定
+Buy	购买
+Buy for {0} coins	用{0}个金币购买
+Buy for {0}	用{0}购买
+Reward: {0} coins	奖励：{0}个金币
+Item {0}	物品{0}
+{0} of {1}	第{0}个，共{1}个
+Food	食物
+you have {0}	你有{0}个
+Food {0}	食物{0}
+health {0}	健康{0}
+fun {0}	趣味{0}
+{0} coins	{0}个金币
+Fridge	冰箱
+Double tap to feed Pou	点按两次喂Pou
+Next food	下一个食物
+Previous food	上一个食物
+Soap	香皂
+Double tap to wash Pou	点按两次给Pou洗澡
+Shower	冲澡
+Double tap to rinse Pou	点按两次给Pou冲水
+Poop	便便
+Double tap to clean	点按两次清理
+Shelf	架子
+Potion	药水
+Double tap to give it to Pou	点按两次给Pou喝
+Next potion	下一个药水
+Previous potion	上一个药水
+Games	游戏
+Ball	球
+Lamp	台灯
+Light on	灯开着
+Light off	灯关着
+Closet	衣橱
+Go outside	外面转转
+Microphone	麦克风
+Microphone: {0}	麦克风：{0}
+Previous room: {0}	上一个房间：{0}
+Next room: {0}	下一个房间：{0}
+Shop	商店
+Camera	相机
+sleeping	睡觉中
+hungry	饿了
+sick	生病
+dirty	脏了
+tired	累了
+bored	无聊
+happy	开心
+Status	状态
+Food {0}%	食物{0}%
+Health {0}%	健康{0}%
+Fun {0}%	趣味{0}%
+Energy {0}%	精力{0}%
+Level {0}	级别{0}
+Pou is {0}	Pou{0}
+Coins: {0}. Get more	金币：{0}。获取更多
+Coins: {0}	金币：{0}
+Get more	获取更多
+Game	游戏
+Pause	暂停
+Outside	室外
+Goal	进球
+Pool	台球
+Time almost up	时间快到了
+Time low	时间不多了
+Nose up	车头抬起
+Nose down	车头朝下
+Fuel very low	燃料快没了
+Fuel low	燃料不足
+{0} metres	{0}米
+middle	中间
+left	左边
+right	右边
+far left	最左边
+far right	最右边
+still	静止
+moving left	向左移动
+moving right	向右移动
+Streak {0}	连续{0}
+Target is {0}	目标在{0}
+Ring is {0}	篮圈在{0}
+Kick at the target	朝目标踢
+Throw at the ring	朝篮圈投
+CAPTCHA picture of letters. Use the Share button below to have another app read it	字母验证码图片，用下面的分享按钮让其他应用读出来
+CAPTCHA picture of letters	字母验证码图片
+Use the Share button below to have another app read it	用下面的分享按钮让其他应用读出来
+Share the CAPTCHA picture to have it read	分享验证码图片以便读出
+The picture hasn't loaded yet	图片还没加载好
+Please read me the letters in this picture	请读出这张图片里的字母
+Have the CAPTCHA read by	用以下应用读验证码
+Couldn't share the picture: {0}	无法分享图片：{0}
+black	黑色
+white	白色
+grey	灰色
+pink	粉红色
+red	红色
+brown	棕色
+orange	橙色
+olive	橄榄色
+yellow	黄色
+green	绿色
+cyan	青色
+light blue	浅蓝色
+blue	蓝色
+purple	紫色
+dark pink	深粉红色
+dark red	深红色
+dark orange	深橙色
+dark yellow	深黄色
+dark green	深绿色
+dark cyan	深青色
+dark light blue	深浅蓝色
+dark blue	深蓝色
+dark purple	深紫色
+dark {0}	深{0}
+colour {0}	颜色{0}
+row {0}	第{0}行
+column {0}	第{0}列
+row {0}, column {1}	第{0}行，第{1}列
+Sad	难过
+{0} sad left	难过的还剩{0}个
+Your turn	该你了
+{0} colours	{0}种颜色
+Your turn. {0} colours	该你了。{0}种颜色
+listen	注意听
+Pou is under cup {0} of {1}	Pou在第{0}个杯子下面，共{1}个
+Shuffling	正在打乱
+Which cup	哪个杯子
+Cup {0}	杯子{0}
+group of {0}	{0}个一组
+{0} black	黑色{0}
+{0} white	白色{0}
+{0} grey	灰色{0}
+{0} pink	粉红色{0}
+{0} red	红色{0}
+{0} brown	棕色{0}
+{0} orange	橙色{0}
+{0} olive	橄榄色{0}
+{0} yellow	黄色{0}
+{0} green	绿色{0}
+{0} cyan	青色{0}
+{0} light blue	浅蓝色{0}
+{0} blue	蓝色{0}
+{0} purple	紫色{0}
+{0} dark pink	深粉红色{0}
+{0} dark red	深红色{0}
+{0} dark orange	深橙色{0}
+{0} dark yellow	深黄色{0}
+{0} dark green	深绿色{0}
+{0} dark cyan	深青色{0}
+{0} dark light blue	深浅蓝色{0}
+{0} dark blue	深蓝色{0}
+{0} dark purple	深紫色{0}
+{0} colour {1}	颜色{1} {0}
+card	卡片
+Matched {0}	已配对{0}
+Hidden	未翻开
+Number {0}	数字{0}
+selected	已选中
+empty	空
+given	预设
+notes {0}	笔记{0}
+conflict	冲突
+block {0}	宫{0}
+you	你
+opponent	对手
+Draw path	画路径
+Draw line	画线
+Trace word	描单词
+Connect	连接
+Draw path through {0} cells	画经过{0}格的路径
+Draw line through {0} cells	画经过{0}格的线
+Trace word through {0} cells	描经过{0}格的单词
+Connect through {0} cells	连接{0}格
+Removed	已移除
+{0} picked	已选{0}个
+Removed. {0} picked	已移除。已选{0}个
+Start	开始
+Not next to the last one	不挨着上一个
+New path started here	从这里开始新路径
+Not next to the last one. New path started here	不挨着上一个。从这里开始新路径
+Clear picked cells	清除已选格子
+Cleared	已清除
+picked {0}	已选{0}
+picked	已选
+Slide row {0} left	第{0}行向左滑
+Slide row {0} right	第{0}行向右滑
+Slide column {0} up	第{0}列向上滑
+Slide column {0} down	第{0}列向下滑
+Wait, Pous are falling	等一下，Pou正在掉落
+Picked. Slide buttons are at the top	已选中。滑动按钮在顶部
+Slide buttons are at the top	滑动按钮在顶部
+Shuffle, {0} left	重新洗牌，还剩{0}次
+Shuffle	重新洗牌
+{0} Pou	{0}Pou
+{0} line	{0}线
+Find {0}, spelled {1}	找{0}，拼写为{1}
+Word: {0}, {1}	单词：{0}，{1}
+{0} touching	{0}个相连
+tomato	西红柿
+water	水
+broccoli	西兰花
+burger	汉堡包
+cupcake	纸杯蛋糕
+corn	玉米
+jelly beans	糖豆
+lollipop	棒棒糖
+colour bomb	彩色炸弹
+striped	条纹
+clears row	消除整行
+clears column	消除整列
+bomb	炸弹
+ice over {0}	{0}上有冰
+double ring	双环
+ring	环
+coin	金币
+Rings {0}	环{0}
+Lollipops {0}	棒棒糖{0}
+Swap {0} at {1} with {2} at {3}	交换{1}的{0}和{3}的{2}
+Hint	提示
+Wait, foods are moving	等一下，食物正在移动
+Shooting {0}, next {1}	发射{0}，下一个{1}
+Shooting {0}	发射{0}
+next {0}	下一个{0}
+Pops {0}	消除{0}个
+off the wall	反弹墙壁
+straight up	正上方
+{0} degrees left	向左{0}度
+{0} degrees right	向右{0}度
+{0} away	距离{0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	星星上没有{0}球。随便射：瞄准按钮在下面
+No {0} balls on the star	星星上没有{0}球
+Shoot anywhere	随便射
+aim buttons below	瞄准按钮在下面
+Shoot {0}	射向{0}
+Wait for the ball	等球过来
+High throw	高抛
+Medium throw	中抛
+Low throw	低抛
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	手指按住屏幕下方左右滑动，Pou会跟着走
+A tone plays from the side of the next falling food, relative to Pou	下一个掉落的食物会从相对Pou的那一侧发出声音
+slide toward it	朝它滑过去
+It turns bright when Pou is right under it	Pou正好在它下面时声音会变亮
+A harsh pulsing buzz is a bad object about to land on Pou	刺耳的脉冲嗡嗡声表示有坏东西要落到Pou身上
+slide away	滑开躲避
+Hold anywhere below the top bar to rise, let go to fall	按住顶栏下方任意位置上升，松开下落
+The tone shows where the gap in the clouds is	声音会提示云朵缺口的位置
+higher pitch means the gap is above Pou, so hold; lower means let go	音调高表示缺口在Pou上方，就按住；音调低就松开
+Keep it at the middle pitch	保持在中间音调
+It pulses when Pou is close to a cloud	Pou靠近云朵时声音会脉动
+Tap below the top bar to fly up; Pou falls otherwise	点按顶栏下方往上飞，不点就会下落
+The tone shows where the gap in the next trees is	声音会提示下一排树缺口的位置
+higher pitch means the gap is above Pou, so tap; lower means wait	音调高表示缺口在Pou上方，就点按；音调低就等待
+It pulses near a trunk	靠近树干时声音会脉动
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	点按顶栏下方跳跃；按久一点跳得更高更远；在空中再点一下可二段跳
+Ticks speed up as Pou nears the edge of the ledge	Pou接近悬崖边缘时滴答声会变快
+Jump at the chime	听到铃声就跳
+a high chime means the next ledge is higher, a low chime means lower	铃声高表示下一个悬崖更高，铃声低表示更低
+In the air, a pulsing warning means Pou is too low to reach the next ledge	在空中听到脉动警告表示Pou太低，够不到下一个悬崖
+double-jump	二段跳
+Swipe up or down below the top bar to change lanes; there are three	在顶栏下方上下滑动换道，共有三条道
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	前面有障碍时，上升的双音铃声表示向上滑，下降的表示向下滑
+A deep bell means a pit is coming	低沉的钟声表示前面有坑
+the chime then leads you to the lane with the bridge, or above it	接着铃声会引导你到有桥的道或桥上方
+Swipe to clear the next obstacle	滑动越过下一个障碍
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	高而上升的铃声是云，向上滑；右边的铃声是树，向右滑；低而下降的铃声是蚁丘，向下滑
+Wrong swipes cost time	滑错会扣时间
+You play on the left	你在左边
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	按住屏幕最左边四分之一向左走，第二个四分之一向右走，右半边跳跃
+A tone plays from where the ball will come down, relative to Pou	球会落下的位置会相对Pou发出声音
+move toward it until it is centred and bright	朝它移动，直到声音居中变亮
+Shoot Pous to make groups of 3 or more of the same colour	发射Pou，凑齐3个或更多同色的
+The list shows every place your Pou can land, best first, with how many would pop	列表列出你的Pou能落到的所有位置，最佳的在前，并显示会消除几个
+Double tap one to shoot there	点按两次其中一个就射向那里
+The current and next colour are spoken after each shot	每次发射后会读出当前和下一个颜色
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	向旋转的星星发射Pou，凑齐3个或更多同色的；清除黑色核心周围的一切
+The list shows balls of your colour you can hit, by direction and group size	列表按方向和组大小列出你能打到的同色球
+Double tap one to shoot at it	点按两次其中一个就朝它发射
+Don't let the star reach your launcher	别让星星碰到你的发射器
+Throw the ball into the hoop on the right	把球投进右边的篮筐
+Choose a high, medium or low throw; each one is aimed at the hoop	选择高抛、中抛或低抛，每种都会瞄准篮筐
+Clean shots that don't touch the rim score more and give more time	不碰篮圈的空心球得分更多，时间也更多
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	左右倾斜手机，控制Pou在平台间往上弹跳
+A tone plays from the side of the next platform	下一个平台那一侧会发出声音
+tilt toward it until the tone turns bright	朝那边倾斜，直到声音变亮
+Going off one side brings Pou back on the other	从一边出去会从另一边回来
+Tilt the phone left and right to dodge the clouds coming up from below	左右倾斜手机，躲开从下面上来的云
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	云快撞到Pou时，要躲的那一侧会发出脉动警告
+tilt that way until it stops	朝那边倾斜，直到警告停止
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	倾斜手机让Pou左右滚动，从每层的缺口掉下去
+A tone plays from the side of the next gap	下一个缺口那一侧会发出声音
+A pulsing warning means Pou is getting close to the top of the screen	脉动警告表示Pou快到屏幕顶部了
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	点按两次选中一个Pou，然后用滑动按钮把它所在的行或列移动一格
+Rows and columns wrap around	行和列是首尾相连的
+A move only counts if it lines up 3 or more touching Pous of one colour	只有让3个或更多同色Pou连成一线，这一步才算数
+Each Pou is labelled with its colour and the size of its group	每个Pou都标有颜色和所在组的大小
+Connect the two Pous of each colour with a line, and fill every square	用线连接每种颜色的两个Pou，并填满所有格子
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	点按两次一个Pou开始，然后沿路依次点按两次相邻的格子，在同色的另一个Pou结束，再选择画线
+Squares are labelled with their colour	格子标有颜色
+Pou means an end, line means part of a line	Pou表示端点，线表示线的一部分
+Find the word in the grid of letters	在字母方格中找到单词
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	按顺序点按两次单词的字母，每个都与上一个上下左右相邻，然后选择描单词
+The word is the first item	单词是第一项
+Connect two or more touching Pous of the same colour to clear them	连接两个或更多相连的同色Pou来消除它们
+Double tap them one after another, up, down, left or right, then choose Connect	上下左右依次点按两次，然后选择连接
+End on a Pou you already picked to close a loop	在已选的Pou上结束可以围成一圈
+that clears every Pou of that colour	这样会消除所有该颜色的Pou
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	每个Pou都标有颜色以及和它相连的同色Pou数量
+Swap two neighbouring foods to make a line of 3 or more of the same food	交换两个相邻的食物，凑成3个或更多相同食物的一行
+Double tap one food, then a food next to it	点按两次一个食物，再点按两次它旁边的食物
+Ring levels	环关卡
+clear the foods on rings	消除环上的食物
+Lollipop levels	棒棒糖关卡
+bring lollipops down to the bottom row	把棒棒糖移到最下面一行
+The Hint item names a good swap	提示道具会给出一个好的交换
+Each time Pou lands, a chime plays on the side to tap	每次Pou落地，要点的那一侧会响起铃声
+Left hops one step, right hops two and jumps over water	左边跳一步，右边跳两步并越过水面
+A brighter chime means a coin	更亮的铃声表示有金币
+Each time Pou lands, a chime plays on the side with a real platform	每次Pou落地，有真平台的那一侧会响起铃声
+tap that half of the screen	点按屏幕那一半
+A low buzz means neither side is safe	低沉的嗡嗡声表示两边都不安全
+Swipe through the Pous and double tap the sad ones	滑动浏览Pou，点按两次难过的Pou
+Each is labelled sad or happy	每个都标有难过或开心
+Tapping a happy Pou costs time	点到开心的Pou会扣时间
+each colour is spoken as the game plays it	游戏播放每个颜色时都会读出来
+When it says your turn, double tap the colours in the same order	说该你了时，按相同顺序点按两次颜色
+Red is top left, green top right, blue bottom left, yellow bottom right	红色在左上，绿色在右上，蓝色在左下，黄色在右下
+Pou hides under a cup and the cups are shuffled	Pou躲在一个杯子下面，然后杯子会被打乱
+While they move, a tone follows the cup with Pou in it, from left to right	杯子移动时，声音会从左到右跟着装有Pou的杯子
+When the tone stops, double tap that cup	声音停下时，点按两次那个杯子
+Cups are numbered from the left	杯子从左边开始编号
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	每个Pou都标有颜色和相连同色Pou组的大小
+Double tap any Pou in a group of 3 or more	点按两次任何3个或更多一组中的Pou
+Smaller groups cost time	组太小会扣时间
+Make all Pous the same colour	让所有Pou变成同一种颜色
+Double tapping a Pou switches it between the two colours	点按两次Pou会在两种颜色间切换
+The first item says how many of each colour there are	第一项显示每种颜色各有多少个
+flip the smaller group	翻转较小的那一组
+At the start of each level the cards are shown one by one and spoken with their position	每关开始时会逐一显示卡片，并读出它们的位置
+Then double tap two cards to turn them over; matching pairs stay open	然后点按两次两张卡片翻开；配对的会保持翻开
+First pick a number from the number buttons below the board, then double tap empty cells to write it	先从棋盘下方的数字按钮中选一个数字，再点按两次空格填入
+Double tap a cell that has the selected number to erase it	点按两次含有所选数字的格子可以擦除
+Writing a second number into a cell adds a note	在格子里写第二个数字会添加笔记
+Hold the right half of the screen to drive, the left half to reverse	按住屏幕右半边前进，左半边倒车
+The road tone rises for uphill and falls for downhill	上坡时道路声音升高，下坡时降低
+A pulsing warning means you are tipping over	脉动警告表示你快翻车了
+low on the left means nose up, let go	左边的低音表示车头抬起，松开
+High on the right means nose down	右边的高音表示车头朝下
+Chimes are coins, deep bells are fuel	铃声是金币，低沉的钟声是燃料
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	账户
+account option	账户选项
+achievements	成就
+app ad	应用广告
+balls	球
+beards	胡须
+bluetooth	蓝牙
+bluetooth hidden	蓝牙隐藏
+bluetooth off	蓝牙关
+bluetooth on	蓝牙开
+body colors	身体颜色
+buy cash	用现金购买
+buy coin	购买金币
+buy locked	购买已锁定
+buy star	购买星星
+car	汽车
+car colors	汽车颜色
+car engine	引擎
+car models	车型
+car suspensions	悬挂
+car tires	轮胎
+car wheels	车轮
+clouds	云
+coin add	添加金币
+coin big	大金币
+coin med	中金币
+coin tiny	小金币
+coin xtiny	超小金币
+coins 5 tiny	5个小金币
+crown	皇冠
+dirt	污垢
+doors	门
+empty slot	空位
+energy	精力
+eye colors	眼的颜色
+eyeglasses	眼镜
+eyelashes	眼睫毛
+eyeliners	眼线
+eyeshadows	眼影
+fb	fb
+floaters	浮子
+flowers	鲜花
+friends	朋友
+friends option	朋友选项
+fullness	饱腹度
+fun	趣味
+garage	车库
+garden	花园
+giromax	giromax
+go home	回家
+goals	进球数
+guestbook	留言薄
+hats	帽子
+headbands	发带
+health	健康
+home	主页
+house	房子
+icon	图标
+insta	insta
+lamps	台灯
+lang	语言
+less	更少
+lipsticks	口红
+masks	面具
+merchandise	Pou商店
+minus	减
+more	更多
+mustaches	胡子
+name option	名字选项
+neckwear	颈饰
+next green	下一个 绿色
+next naked	下一个 无装扮
+off	关
+on	开
+open door	开门
+outfits	服饰
+pack	礼包
+password off	密码关
+password on	密码开
+pet	宠物
+pet body colors	宠物身体颜色
+pet feet colors	宠物脚颜色
+pet head colors	宠物头颜色
+pet kinds	宠物种类
+pet nose colors	宠物鼻子颜色
+phones	手机
+photos	照片
+pillows	枕头
+playground	操场
+plus	加
+pools	池塘
+potions	药水
+pou3d	pou3d
+pou3dx	pou3dx
+prev	上一个
+prev naked	上一个 无装扮
+privacy	隐私
+refresh	刷新
+remove	清除
+rename	重命名
+rename option	重命名选项
+roofs	屋顶
+scenes	场景
+search	搜索
+settings	设置
+shoes	鞋子
+showers	淋浴
+skateboard	滑板
+skateboard deck	滑板板面
+skateboard wheels	滑板轮子
+soaps	香皂
+star	星星
+star L	星星 左
+star LR	星星 左右
+star R	星星 右
+star sm L	小星星 左
+star sm LR	小星星 左右
+star sm R	小星星 右
+stickers	贴纸
+thermometer	体温计
+toyze	toyze
+twitter X	twitter X
+video	视频
+video X	视频 X
+wallpapers	壁纸
+wifi	Wi-Fi
+wifi off	Wi-Fi关
+wifi on	Wi-Fi开
+wigs	假发
+windows	窗户
+zazzle	zazzle

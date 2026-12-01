@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Spilleområde
+Menu	Menu
+Direct touch	Direkte berøring
+Pou is hungry	Pou er sulten
+Pou is sick! Give it a health potion	Pou er syg! Giv den en Helbredsdrik
+Pou is sick	Pou er syg
+Give it a health potion	Giv den en Helbredsdrik
+Pou is dirty	Pou er beskidt
+Pou is sleepy! Turn off the light	Pou er søvnig! Sluk lyset
+Pou is sleepy	Pou er søvnig
+Turn off the light	Sluk lyset
+Pou is awake	Pou er vågen
+Kitchen	Køkken
+Bathroom	Badeværelse
+Lab	Laboratoriet
+Game Room	Spil Rummet
+Bedroom	Soveværelset
+Hall	Gang
+Room {0}	Rum {0}
+Button	Knap
+Close	Luk
+Back	Tilbage
+Get coins	Få Mønter
+Next	Næste
+Previous	Forrige
+Help	Hjælp
+Confirm move	Bekræft træk
+Surrender	Giv op
+OK	OK
+Locked	Låst
+Buy	Køb
+Buy for {0} coins	Køb for {0} mønter
+Buy for {0}	Køb for {0}
+Reward: {0} coins	Belønning: {0} mønter
+Item {0}	Genstand {0}
+{0} of {1}	{0} af {1}
+Food	Mad
+you have {0}	du har {0}
+Food {0}	Mad {0}
+health {0}	sundhed {0}
+fun {0}	sjov {0}
+{0} coins	{0} mønter
+Fridge	Køleskab
+Double tap to feed Pou	Dobbelttryk for at fodre Pou
+Next food	Næste mad
+Previous food	Forrige mad
+Soap	Sæbe
+Double tap to wash Pou	Dobbelttryk for at vaske Pou
+Shower	Bruser
+Double tap to rinse Pou	Dobbelttryk for at skylle Pou
+Poop	Lort
+Double tap to clean	Dobbelttryk for at gøre rent
+Shelf	Hylde
+Potion	Eliksir
+Double tap to give it to Pou	Dobbelttryk for at give den til Pou
+Next potion	Næste eliksir
+Previous potion	Forrige eliksir
+Games	Spil
+Ball	Bold
+Lamp	Lampe
+Light on	Lys tændt
+Light off	Lys slukket
+Closet	Skab
+Go outside	Gå Ud
+Microphone	Mikro
+Microphone: {0}	Mikro: {0}
+Previous room: {0}	Forrige rum: {0}
+Next room: {0}	Næste rum: {0}
+Shop	Butik
+Camera	Kamera
+sleeping	faldet i søvn
+hungry	sulten
+sick	syg
+dirty	beskidt
+tired	træt
+bored	keder sig
+happy	glad
+Status	Status
+Food {0}%	Mad {0}%
+Health {0}%	Sundhed {0}%
+Fun {0}%	Sjov {0}%
+Energy {0}%	Energi {0}%
+Level {0}	Niveau {0}
+Pou is {0}	Pou er {0}
+Coins: {0}. Get more	Mønter: {0}. Få flere
+Coins: {0}	Mønter: {0}
+Get more	Få flere
+Game	Spil
+Pause	Pause
+Outside	Udenfor
+Goal	Mål
+Pool	Billard
+Time almost up	Tiden er næsten gået
+Time low	Lidt tid tilbage
+Nose up	Næsen op
+Nose down	Næsen ned
+Fuel very low	Meget lidt brændstof
+Fuel low	Lidt brændstof
+{0} metres	{0} meter
+middle	midten
+left	venstre
+right	højre
+far left	helt til venstre
+far right	helt til højre
+still	stille
+moving left	bevæger sig til venstre
+moving right	bevæger sig til højre
+Streak {0}	Stime {0}
+Target is {0}	Målet er {0}
+Ring is {0}	Ringen er {0}
+Kick at the target	Spark mod målet
+Throw at the ring	Kast mod ringen
+CAPTCHA picture of letters. Use the Share button below to have another app read it	CAPTCHA-billede med bogstaver. Brug Del-knappen nedenfor for at få en anden app til at læse det op
+CAPTCHA picture of letters	CAPTCHA-billede med bogstaver
+Use the Share button below to have another app read it	Brug Del-knappen nedenfor for at få en anden app til at læse det op
+Share the CAPTCHA picture to have it read	Del CAPTCHA-billedet for at få det læst op
+The picture hasn't loaded yet	Billedet er ikke indlæst endnu
+Please read me the letters in this picture	Læs venligst bogstaverne i dette billede op for mig
+Have the CAPTCHA read by	Få CAPTCHA læst op af
+Couldn't share the picture: {0}	Kunne ikke dele billedet: {0}
+black	sort
+white	hvid
+grey	grå
+pink	lyserød
+red	rød
+brown	brun
+orange	orange
+olive	oliven
+yellow	gul
+green	grøn
+cyan	cyan
+light blue	lyseblå
+blue	blå
+purple	lilla
+dark pink	mørk lyserød
+dark red	mørkerød
+dark orange	mørk orange
+dark yellow	mørkegul
+dark green	mørkegrøn
+dark cyan	mørk cyan
+dark light blue	mørk lyseblå
+dark blue	mørkeblå
+dark purple	mørk lilla
+dark {0}	mørk {0}
+colour {0}	farve {0}
+row {0}	række {0}
+column {0}	kolonne {0}
+row {0}, column {1}	række {0}, kolonne {1}
+Sad	Trist
+{0} sad left	{0} triste tilbage
+Your turn	Din tur
+{0} colours	{0} farver
+Your turn. {0} colours	Din tur. {0} farver
+listen	lyt
+Pou is under cup {0} of {1}	Pou er under kop {0} af {1}
+Shuffling	Blander
+Which cup	Hvilken kop
+Cup {0}	Kop {0}
+group of {0}	gruppe på {0}
+{0} black	{0} sort
+{0} white	{0} hvid
+{0} grey	{0} grå
+{0} pink	{0} lyserød
+{0} red	{0} rød
+{0} brown	{0} brun
+{0} orange	{0} orange
+{0} olive	{0} oliven
+{0} yellow	{0} gul
+{0} green	{0} grøn
+{0} cyan	{0} cyan
+{0} light blue	{0} lyseblå
+{0} blue	{0} blå
+{0} purple	{0} lilla
+{0} dark pink	{0} mørk lyserød
+{0} dark red	{0} mørkerød
+{0} dark orange	{0} mørk orange
+{0} dark yellow	{0} mørkegul
+{0} dark green	{0} mørkegrøn
+{0} dark cyan	{0} mørk cyan
+{0} dark light blue	{0} mørk lyseblå
+{0} dark blue	{0} mørkeblå
+{0} dark purple	{0} mørk lilla
+{0} colour {1}	{0} farve {1}
+card	kort
+Matched {0}	Par fundet: {0}
+Hidden	Skjult
+Number {0}	Tal {0}
+selected	valgt
+empty	tom
+given	givet
+notes {0}	noter {0}
+conflict	konflikt
+block {0}	blok {0}
+you	dig
+opponent	modstander
+Draw path	Tegn sti
+Draw line	Tegn linje
+Trace word	Følg ord
+Connect	Forbind
+Draw path through {0} cells	Tegn sti gennem {0} felter
+Draw line through {0} cells	Tegn linje gennem {0} felter
+Trace word through {0} cells	Følg ord gennem {0} felter
+Connect through {0} cells	Forbind gennem {0} felter
+Removed	Fjernet
+{0} picked	{0} valgt
+Removed. {0} picked	Fjernet. {0} valgt
+Start	Start
+Not next to the last one	Ikke ved siden af den sidste
+New path started here	Ny sti startet her
+Not next to the last one. New path started here	Ikke ved siden af den sidste. Ny sti startet her
+Clear picked cells	Ryd valgte felter
+Cleared	Ryddet
+picked {0}	valgt {0}
+picked	valgt
+Slide row {0} left	Skub række {0} til venstre
+Slide row {0} right	Skub række {0} til højre
+Slide column {0} up	Skub kolonne {0} op
+Slide column {0} down	Skub kolonne {0} ned
+Wait, Pous are falling	Vent, Pous falder
+Picked. Slide buttons are at the top	Valgt. Skub-knapperne er øverst
+Slide buttons are at the top	Skub-knapperne er øverst
+Shuffle, {0} left	Bland, {0} tilbage
+Shuffle	Bland
+{0} Pou	{0} Pou
+{0} line	{0} linje
+Find {0}, spelled {1}	Find {0}, stavet {1}
+Word: {0}, {1}	Ord: {0}, {1}
+{0} touching	{0} rører hinanden
+tomato	tomat
+water	vand
+broccoli	broccoli
+burger	burger
+cupcake	cupcake
+corn	majs
+jelly beans	gelebønner
+lollipop	slikkepind
+colour bomb	farvebombe
+striped	stribet
+clears row	rydder række
+clears column	rydder kolonne
+bomb	bombe
+ice over {0}	is over {0}
+double ring	dobbelt ring
+ring	ring
+coin	mønt
+Rings {0}	Ringe {0}
+Lollipops {0}	Slikkepinde {0}
+Swap {0} at {1} with {2} at {3}	Byt {0} ved {1} med {2} ved {3}
+Hint	Tip
+Wait, foods are moving	Vent, maden bevæger sig
+Shooting {0}, next {1}	Skyder {0}, næste {1}
+Shooting {0}	Skyder {0}
+next {0}	næste {0}
+Pops {0}	{0} springer
+off the wall	via væggen
+straight up	lige op
+{0} degrees left	{0} grader til venstre
+{0} degrees right	{0} grader til højre
+{0} away	{0} væk
+No {0} balls on the star. Shoot anywhere: aim buttons below	Ingen {0} kugler på stjernen. Skyd hvor som helst: sigteknapper nedenfor
+No {0} balls on the star	Ingen {0} kugler på stjernen
+Shoot anywhere	Skyd hvor som helst
+aim buttons below	sigteknapper nedenfor
+Shoot {0}	Skyd {0}
+Wait for the ball	Vent på kuglen
+High throw	Højt kast
+Medium throw	Mellemkast
+Low throw	Lavt kast
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Hold en finger på den nederste del af skærmen og før den til venstre og højre; Pou følger den
+A tone plays from the side of the next falling food, relative to Pou	En tone spiller fra den side, hvor den næste mad falder, i forhold til Pou
+slide toward it	før fingeren mod den
+It turns bright when Pou is right under it	Den bliver lys, når Pou er lige under den
+A harsh pulsing buzz is a bad object about to land on Pou	En skarp pulserende summen er en dårlig ting, der er ved at lande på Pou
+slide away	før fingeren væk
+Hold anywhere below the top bar to rise, let go to fall	Hold hvor som helst under den øverste bjælke for at stige, slip for at falde
+The tone shows where the gap in the clouds is	Tonen viser, hvor hullet i skyerne er
+higher pitch means the gap is above Pou, so hold; lower means let go	højere tone betyder, at hullet er over Pou, så hold; lavere betyder slip
+Keep it at the middle pitch	Hold den på mellemtonen
+It pulses when Pou is close to a cloud	Den pulserer, når Pou er tæt på en sky
+Tap below the top bar to fly up; Pou falls otherwise	Tryk under den øverste bjælke for at flyve op; ellers falder Pou
+The tone shows where the gap in the next trees is	Tonen viser, hvor hullet i de næste træer er
+higher pitch means the gap is above Pou, so tap; lower means wait	højere tone betyder, at hullet er over Pou, så tryk; lavere betyder vent
+It pulses near a trunk	Den pulserer tæt på en stamme
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Tryk under den øverste bjælke for at hoppe; hold længere for at hoppe højere og længere; tryk igen i luften for et dobbelthop
+Ticks speed up as Pou nears the edge of the ledge	Tikkene bliver hurtigere, når Pou nærmer sig kanten af afsatsen
+Jump at the chime	Hop ved klokketonen
+a high chime means the next ledge is higher, a low chime means lower	en høj klokketone betyder, at næste afsats er højere, en lav betyder lavere
+In the air, a pulsing warning means Pou is too low to reach the next ledge	I luften betyder en pulserende advarsel, at Pou er for lavt til at nå næste afsats
+double-jump	dobbelthop
+Swipe up or down below the top bar to change lanes; there are three	Stryg op eller ned under den øverste bjælke for at skifte bane; der er tre
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Når noget er i vejen, betyder en stigende tostemmig klokketone stryg op, en faldende betyder stryg ned
+A deep bell means a pit is coming	En dyb klokke betyder, at der kommer et hul
+the chime then leads you to the lane with the bridge, or above it	klokketonen fører dig så til banen med broen eller over den
+Swipe to clear the next obstacle	Stryg for at komme forbi den næste forhindring
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	en høj stigende klokketone betyder stryg op for en sky, en klokketone til højre betyder stryg til højre for et træ, en lav faldende klokketone betyder stryg ned for en myretue
+Wrong swipes cost time	Forkerte strygninger koster tid
+You play on the left	Du spiller til venstre
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Hold den yderste venstre fjerdedel af skærmen for at gå til venstre, den næste fjerdedel for at gå til højre og den højre halvdel for at hoppe
+A tone plays from where the ball will come down, relative to Pou	En tone spiller fra der, hvor bolden kommer ned, i forhold til Pou
+move toward it until it is centred and bright	bevæg dig mod den, indtil den er centreret og lys
+Shoot Pous to make groups of 3 or more of the same colour	Skyd Pous for at lave grupper på 3 eller flere af samme farve
+The list shows every place your Pou can land, best first, with how many would pop	Listen viser alle steder, din Pou kan lande, bedste først, med hvor mange der ville springe
+Double tap one to shoot there	Dobbelttryk på et for at skyde derhen
+The current and next colour are spoken after each shot	Den nuværende og næste farve bliver sagt efter hvert skud
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Skyd Pous mod den roterende stjerne for at lave grupper på 3 eller flere af samme farve; ryd alt omkring den sorte kerne
+The list shows balls of your colour you can hit, by direction and group size	Listen viser kugler i din farve, som du kan ramme, efter retning og gruppestørrelse
+Double tap one to shoot at it	Dobbelttryk på en for at skyde på den
+Don't let the star reach your launcher	Lad ikke stjernen nå din kaster
+Throw the ball into the hoop on the right	Kast bolden i kurven til højre
+Choose a high, medium or low throw; each one is aimed at the hoop	Vælg et højt, mellem eller lavt kast; hvert kast sigter mod kurven
+Clean shots that don't touch the rim score more and give more time	Rene kast, der ikke rører ringen, giver flere point og mere tid
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Vip telefonen til venstre og højre for at styre Pou, mens den hopper op fra platform til platform
+A tone plays from the side of the next platform	En tone spiller fra siden af den næste platform
+tilt toward it until the tone turns bright	vip mod den, indtil tonen bliver lys
+Going off one side brings Pou back on the other	Går Pou ud af den ene side, kommer den tilbage på den anden
+Tilt the phone left and right to dodge the clouds coming up from below	Vip telefonen til venstre og højre for at undgå skyerne, der kommer nedefra
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Når en sky er ved at ramme Pou, spiller en pulserende advarsel fra den side, du skal flytte til
+tilt that way until it stops	vip den vej, indtil den stopper
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Vip telefonen for at rulle Pou til venstre og højre og falde gennem hullerne i hver etage
+A tone plays from the side of the next gap	En tone spiller fra siden af det næste hul
+A pulsing warning means Pou is getting close to the top of the screen	En pulserende advarsel betyder, at Pou nærmer sig toppen af skærmen
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Dobbelttryk på en Pou for at vælge den; brug derefter skub-knapperne til at flytte dens række eller kolonne ét trin
+Rows and columns wrap around	Rækker og kolonner fortsætter rundt
+A move only counts if it lines up 3 or more touching Pous of one colour	Et træk tæller kun, hvis det stiller 3 eller flere Pous af samme farve på linje, som rører hinanden
+Each Pou is labelled with its colour and the size of its group	Hver Pou er mærket med sin farve og størrelsen på sin gruppe
+Connect the two Pous of each colour with a line, and fill every square	Forbind de to Pous af hver farve med en linje, og fyld alle felter
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Dobbelttryk på en Pou for at starte, dobbelttryk så på felterne ved siden af hinanden langs vejen, slut på den anden Pou i samme farve, og vælg Tegn linje
+Squares are labelled with their colour	Felterne er mærket med deres farve
+Pou means an end, line means part of a line	Pou betyder en ende, linje betyder en del af en linje
+Find the word in the grid of letters	Find ordet i bogstavgitteret
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Dobbelttryk på dets bogstaver i rækkefølge, hvert ved siden af det forrige, op, ned, venstre eller højre, og vælg så Følg ord
+The word is the first item	Ordet er det første punkt
+Connect two or more touching Pous of the same colour to clear them	Forbind to eller flere Pous af samme farve, der rører hinanden, for at fjerne dem
+Double tap them one after another, up, down, left or right, then choose Connect	Dobbelttryk på dem en efter en, op, ned, venstre eller højre, og vælg så Forbind
+End on a Pou you already picked to close a loop	Slut på en Pou, du allerede har valgt, for at lukke en løkke
+that clears every Pou of that colour	det fjerner alle Pous i den farve
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Hver Pou er mærket med sin farve og hvor mange Pous i samme farve der rører den
+Swap two neighbouring foods to make a line of 3 or more of the same food	Byt to madvarer ved siden af hinanden for at lave en række med 3 eller flere af den samme mad
+Double tap one food, then a food next to it	Dobbelttryk på én madvare og så på en ved siden af
+Ring levels	Ringbaner
+clear the foods on rings	fjern maden på ringene
+Lollipop levels	Slikkepindbaner
+bring lollipops down to the bottom row	få slikkepindene ned til nederste række
+The Hint item names a good swap	Punktet Tip foreslår et godt byt
+Each time Pou lands, a chime plays on the side to tap	Hver gang Pou lander, spiller en klokketone på den side, du skal trykke på
+Left hops one step, right hops two and jumps over water	Venstre hopper ét trin, højre hopper to og springer over vand
+A brighter chime means a coin	En lysere klokketone betyder en mønt
+Each time Pou lands, a chime plays on the side with a real platform	Hver gang Pou lander, spiller en klokketone på den side med en rigtig platform
+tap that half of the screen	tryk på den halvdel af skærmen
+A low buzz means neither side is safe	En lav summen betyder, at ingen af siderne er sikre
+Swipe through the Pous and double tap the sad ones	Stryg gennem Pous og dobbelttryk på de triste
+Each is labelled sad or happy	Hver er mærket trist eller glad
+Tapping a happy Pou costs time	Det koster tid at trykke på en glad Pou
+each colour is spoken as the game plays it	hver farve bliver sagt, mens spillet spiller den
+When it says your turn, double tap the colours in the same order	Når den siger din tur, så dobbelttryk på farverne i samme rækkefølge
+Red is top left, green top right, blue bottom left, yellow bottom right	Rød er øverst til venstre, grøn øverst til højre, blå nederst til venstre, gul nederst til højre
+Pou hides under a cup and the cups are shuffled	Pou gemmer sig under en kop, og kopperne blandes
+While they move, a tone follows the cup with Pou in it, from left to right	Mens de bevæger sig, følger en tone koppen med Pou, fra venstre mod højre
+When the tone stops, double tap that cup	Når tonen stopper, så dobbelttryk på den kop
+Cups are numbered from the left	Kopperne er nummereret fra venstre
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Hver Pou er mærket med sin farve og størrelsen på sin gruppe af Pous i samme farve, der rører hinanden
+Double tap any Pou in a group of 3 or more	Dobbelttryk på en Pou i en gruppe på 3 eller flere
+Smaller groups cost time	Mindre grupper koster tid
+Make all Pous the same colour	Gør alle Pous samme farve
+Double tapping a Pou switches it between the two colours	Dobbelttryk på en Pou skifter den mellem de to farver
+The first item says how many of each colour there are	Det første punkt siger, hvor mange der er af hver farve
+flip the smaller group	vend den mindste gruppe
+At the start of each level the cards are shown one by one and spoken with their position	I starten af hver bane vises kortene et ad gangen og siges med deres placering
+Then double tap two cards to turn them over; matching pairs stay open	Dobbelttryk så på to kort for at vende dem; par, der passer, forbliver åbne
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Vælg først et tal fra talknapperne under brættet, og dobbelttryk så på tomme felter for at skrive det
+Double tap a cell that has the selected number to erase it	Dobbelttryk på et felt med det valgte tal for at slette det
+Writing a second number into a cell adds a note	Skriver du et andet tal i et felt, tilføjes en note
+Hold the right half of the screen to drive, the left half to reverse	Hold højre halvdel af skærmen for at køre, venstre halvdel for at bakke
+The road tone rises for uphill and falls for downhill	Vejtonen stiger op ad bakke og falder ned ad bakke
+A pulsing warning means you are tipping over	En pulserende advarsel betyder, at du er ved at vælte
+low on the left means nose up, let go	lavt til venstre betyder næsen op, slip
+High on the right means nose down	Højt til højre betyder næsen ned
+Chimes are coins, deep bells are fuel	Klokketoner er mønter, dybe klokker er brændstof
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	konto
+account option	kontoindstilling
+achievements	præstationer
+app ad	app-reklame
+balls	bolde
+beards	skæg
+bluetooth	bluetooth
+bluetooth hidden	bluetooth skjult
+bluetooth off	bluetooth fra
+bluetooth on	bluetooth til
+body colors	kropsfarver
+buy cash	køb penge
+buy coin	køb mønter
+buy locked	køb låst
+buy star	køb stjerne
+car	bil
+car colors	bilfarver
+car engine	motor
+car models	modeller
+car suspensions	affjedringer
+car tires	dæk
+car wheels	hjul
+clouds	skyer
+coin add	tilføj mønter
+coin big	mønt stor
+coin med	mønt mellem
+coin tiny	mønt lille
+coin xtiny	mønt meget lille
+coins 5 tiny	5 små mønter
+crown	krone
+dirt	snavs
+doors	døre
+empty slot	tom plads
+energy	energi
+eye colors	øjenfarver
+eyeglasses	briller
+eyelashes	øjenvipper
+eyeliners	eyelinere
+eyeshadows	øjenskygger
+fb	fb
+floaters	flydere
+flowers	blomster
+friends	venner
+friends option	venneindstilling
+fullness	mæthed
+fun	sjov
+garage	garage
+garden	have
+giromax	giromax
+go home	gå hjem
+goals	mål
+guestbook	gæstebog
+hats	hatte
+headbands	pandebånd
+health	sundhed
+home	hjem
+house	hus
+icon	ikon
+insta	insta
+lamps	lamper
+lang	sprog
+less	mindre
+lipsticks	læbestift
+masks	masker
+merchandise	merchandise
+minus	minus
+more	mere
+mustaches	overskæg
+name option	navneindstilling
+neckwear	hals
+next green	næste grøn
+next naked	næste uden tøj
+off	fra
+on	til
+open door	åben dør
+outfits	outfits
+pack	pakke
+password off	adgangskode fra
+password on	adgangskode til
+pet	kæledyr
+pet body colors	kæledyr kropsfarver
+pet feet colors	kæledyr fodfarver
+pet head colors	kæledyr hovedfarver
+pet kinds	kæledyr typer
+pet nose colors	kæledyr næsefarver
+phones	telefoner
+photos	fotos
+pillows	puder
+playground	legeplads
+plus	plus
+pools	pools
+potions	eliksirer
+pou3d	pou3d
+pou3dx	pou3dx
+prev	forrige
+prev naked	forrige uden tøj
+privacy	privatliv
+refresh	opdater
+remove	fjern
+rename	omdøb
+rename option	omdøb-indstilling
+roofs	tage
+scenes	scener
+search	søg
+settings	indstillinger
+shoes	sko
+showers	brusere
+skateboard	skateboard
+skateboard deck	skateboardbræt
+skateboard wheels	skateboardhjul
+soaps	sæber
+star	stjerne
+star L	stjerne venstre
+star LR	stjerne venstre og højre
+star R	stjerne højre
+star sm L	lille stjerne venstre
+star sm LR	lille stjerne venstre og højre
+star sm R	lille stjerne højre
+stickers	klistermærker
+thermometer	termometer
+toyze	toyze
+twitter X	twitter X
+video	video
+video X	video X
+wallpapers	tapet
+wifi	wifi
+wifi off	wifi fra
+wifi on	wifi til
+wigs	parykker
+windows	vinduer
+zazzle	zazzle

@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Περιοχή παιχνιδιού
+Menu	Μενού
+Direct touch	Άμεση αφή
+Pou is hungry	Το Pou πεινάει
+Pou is sick! Give it a health potion	Το Pou είναι άρρωστο! Δώσ' του ένα φίλτρο υγείας
+Pou is sick	Το Pou είναι άρρωστο
+Give it a health potion	Δώσ' του ένα φίλτρο υγείας
+Pou is dirty	Το Pou είναι βρώμικο
+Pou is sleepy! Turn off the light	Το Pou νυστάζει! Σβήσε το φως
+Pou is sleepy	Το Pou νυστάζει
+Turn off the light	Σβήσε το φως
+Pou is awake	Το Pou ξύπνησε
+Kitchen	Κουζίνα
+Bathroom	Μπάνιο
+Lab	Εργαστήριο
+Game Room	Παιχνιδωμάτιο
+Bedroom	Κρεβατοκάμαρα
+Hall	Αίθουσα
+Room {0}	Δωμάτιο {0}
+Button	Κουμπί
+Close	Κλείσιμο
+Back	Πίσω
+Get coins	Πάρε νομίσματα
+Next	Επόμενο
+Previous	Προηγούμενο
+Help	Βοήθεια
+Confirm move	Επιβεβαίωση κίνησης
+Surrender	Παράδοση
+OK	Εντάξει
+Locked	Κλειδωμένο
+Buy	Αγορά
+Buy for {0} coins	Αγορά με {0} νομίσματα
+Buy for {0}	Αγορά με {0}
+Reward: {0} coins	Ανταμοιβή: {0} νομίσματα
+Item {0}	Αντικείμενο {0}
+{0} of {1}	{0} από {1}
+Food	Τροφή
+you have {0}	έχεις {0}
+Food {0}	Τροφή {0}
+health {0}	υγεία {0}
+fun {0}	διασκέδαση {0}
+{0} coins	{0} νομίσματα
+Fridge	Ψυγείο
+Double tap to feed Pou	Πάτα δύο φορές για να ταΐσεις το Pou
+Next food	Επόμενη τροφή
+Previous food	Προηγούμενη τροφή
+Soap	Σαπούνι
+Double tap to wash Pou	Πάτα δύο φορές για να πλύνεις το Pou
+Shower	Ντους
+Double tap to rinse Pou	Πάτα δύο φορές για να ξεπλύνεις το Pou
+Poop	Κακάκι
+Double tap to clean	Πάτα δύο φορές για να καθαρίσεις
+Shelf	Ράφι
+Potion	Φίλτρο
+Double tap to give it to Pou	Πάτα δύο φορές για να το δώσεις στο Pou
+Next potion	Επόμενο φίλτρο
+Previous potion	Προηγούμενο φίλτρο
+Games	Παιχνίδια
+Ball	Μπάλα
+Lamp	Λάμπα
+Light on	Φως αναμμένο
+Light off	Φως σβηστό
+Closet	Ντουλάπα
+Go outside	Βγες έξω
+Microphone	Μικρόφωνο
+Microphone: {0}	Μικρόφωνο: {0}
+Previous room: {0}	Προηγούμενο δωμάτιο: {0}
+Next room: {0}	Επόμενο δωμάτιο: {0}
+Shop	Κατάστημα
+Camera	Κάμερα
+sleeping	κοιμάται
+hungry	πεινασμένο
+sick	άρρωστο
+dirty	βρώμικο
+tired	κουρασμένο
+bored	βαριέται
+happy	χαρούμενο
+Status	Κατάσταση
+Food {0}%	Τροφή {0}%
+Health {0}%	Υγεία {0}%
+Fun {0}%	Διασκέδαση {0}%
+Energy {0}%	Ενέργεια {0}%
+Level {0}	Επίπεδο {0}
+Pou is {0}	Το Pou: {0}
+Coins: {0}. Get more	Νομίσματα: {0}. Πάρε περισσότερα
+Coins: {0}	Νομίσματα: {0}
+Get more	Πάρε περισσότερα
+Game	Παιχνίδι
+Pause	Παύση
+Outside	Αυλή
+Goal	Τέρμα
+Pool	Πισίνα
+Time almost up	Ο χρόνος σχεδόν τελείωσε
+Time low	Λίγος χρόνος
+Nose up	Μύτη πάνω
+Nose down	Μύτη κάτω
+Fuel very low	Πολύ λίγα καύσιμα
+Fuel low	Λίγα καύσιμα
+{0} metres	{0} μέτρα
+middle	στη μέση
+left	αριστερά
+right	δεξιά
+far left	τέρμα αριστερά
+far right	τέρμα δεξιά
+still	ακίνητο
+moving left	κινείται αριστερά
+moving right	κινείται δεξιά
+Streak {0}	Σερί {0}
+Target is {0}	Ο στόχος είναι {0}
+Ring is {0}	Η στεφάνη είναι {0}
+Kick at the target	Κλότσα προς τον στόχο
+Throw at the ring	Ρίξε στη στεφάνη
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Εικόνα CAPTCHA με γράμματα. Χρησιμοποίησε το κουμπί Κοινοποίηση παρακάτω για να τη διαβάσει άλλη εφαρμογή
+CAPTCHA picture of letters	Εικόνα CAPTCHA με γράμματα
+Use the Share button below to have another app read it	Χρησιμοποίησε το κουμπί Κοινοποίηση παρακάτω για να τη διαβάσει άλλη εφαρμογή
+Share the CAPTCHA picture to have it read	Κοινοποίησε την εικόνα CAPTCHA για να διαβαστεί
+The picture hasn't loaded yet	Η εικόνα δεν έχει φορτώσει ακόμα
+Please read me the letters in this picture	Διάβασέ μου τα γράμματα σε αυτή την εικόνα, παρακαλώ
+Have the CAPTCHA read by	Ανάγνωση του CAPTCHA με
+Couldn't share the picture: {0}	Δεν ήταν δυνατή η κοινοποίηση της εικόνας: {0}
+black	μαύρο
+white	λευκό
+grey	γκρι
+pink	ροζ
+red	κόκκινο
+brown	καφέ
+orange	πορτοκαλί
+olive	λαδί
+yellow	κίτρινο
+green	πράσινο
+cyan	κυανό
+light blue	γαλάζιο
+blue	μπλε
+purple	μωβ
+dark pink	σκούρο ροζ
+dark red	σκούρο κόκκινο
+dark orange	σκούρο πορτοκαλί
+dark yellow	σκούρο κίτρινο
+dark green	σκούρο πράσινο
+dark cyan	σκούρο κυανό
+dark light blue	σκούρο γαλάζιο
+dark blue	σκούρο μπλε
+dark purple	σκούρο μωβ
+dark {0}	σκούρο {0}
+colour {0}	χρώμα {0}
+row {0}	σειρά {0}
+column {0}	στήλη {0}
+row {0}, column {1}	σειρά {0}, στήλη {1}
+Sad	Λυπημένο
+{0} sad left	Απομένουν {0} λυπημένα
+Your turn	Σειρά σου
+{0} colours	{0} χρώματα
+Your turn. {0} colours	Σειρά σου. {0} χρώματα
+listen	άκου
+Pou is under cup {0} of {1}	Το Pou είναι κάτω από το ποτήρι {0} από {1}
+Shuffling	Ανακάτεμα
+Which cup	Ποιο ποτήρι
+Cup {0}	Ποτήρι {0}
+group of {0}	ομάδα {0}
+{0} black	{0} μαύρα
+{0} white	{0} λευκά
+{0} grey	{0} γκρι
+{0} pink	{0} ροζ
+{0} red	{0} κόκκινα
+{0} brown	{0} καφέ
+{0} orange	{0} πορτοκαλί
+{0} olive	{0} λαδί
+{0} yellow	{0} κίτρινα
+{0} green	{0} πράσινα
+{0} cyan	{0} κυανά
+{0} light blue	{0} γαλάζια
+{0} blue	{0} μπλε
+{0} purple	{0} μωβ
+{0} dark pink	{0} σκούρα ροζ
+{0} dark red	{0} σκούρα κόκκινα
+{0} dark orange	{0} σκούρα πορτοκαλί
+{0} dark yellow	{0} σκούρα κίτρινα
+{0} dark green	{0} σκούρα πράσινα
+{0} dark cyan	{0} σκούρα κυανά
+{0} dark light blue	{0} σκούρα γαλάζια
+{0} dark blue	{0} σκούρα μπλε
+{0} dark purple	{0} σκούρα μωβ
+{0} colour {1}	{0} χρώματος {1}
+card	κάρτα
+Matched {0}	Ταίριαξε: {0}
+Hidden	Κρυμμένη
+Number {0}	Αριθμός {0}
+selected	επιλεγμένο
+empty	κενό
+given	δεδομένο
+notes {0}	σημειώσεις {0}
+conflict	σύγκρουση
+block {0}	τετράγωνο {0}
+you	εσύ
+opponent	αντίπαλος
+Draw path	Σχεδίασε διαδρομή
+Draw line	Σχεδίασε γραμμή
+Trace word	Σχημάτισε λέξη
+Connect	Σύνδεσε
+Draw path through {0} cells	Σχεδίασε διαδρομή από {0} κελιά
+Draw line through {0} cells	Σχεδίασε γραμμή από {0} κελιά
+Trace word through {0} cells	Σχημάτισε λέξη από {0} κελιά
+Connect through {0} cells	Σύνδεσε {0} κελιά
+Removed	Αφαιρέθηκε
+{0} picked	{0} επιλεγμένα
+Removed. {0} picked	Αφαιρέθηκε. {0} επιλεγμένα
+Start	Αρχή
+Not next to the last one	Όχι δίπλα στο προηγούμενο
+New path started here	Νέα διαδρομή ξεκίνησε εδώ
+Not next to the last one. New path started here	Όχι δίπλα στο προηγούμενο. Νέα διαδρομή ξεκίνησε εδώ
+Clear picked cells	Καθάρισε τα επιλεγμένα κελιά
+Cleared	Καθαρίστηκαν
+picked {0}	επιλεγμένο {0}
+picked	επιλεγμένο
+Slide row {0} left	Σύρε τη σειρά {0} αριστερά
+Slide row {0} right	Σύρε τη σειρά {0} δεξιά
+Slide column {0} up	Σύρε τη στήλη {0} πάνω
+Slide column {0} down	Σύρε τη στήλη {0} κάτω
+Wait, Pous are falling	Περίμενε, τα Pou πέφτουν
+Picked. Slide buttons are at the top	Επιλέχθηκε. Τα κουμπιά μετακίνησης είναι πάνω
+Slide buttons are at the top	Τα κουμπιά μετακίνησης είναι πάνω
+Shuffle, {0} left	Ανακάτεμα, απομένουν {0}
+Shuffle	Ανακάτεμα
+{0} Pou	{0} Pou
+{0} line	{0} γραμμή
+Find {0}, spelled {1}	Βρες το {0}, γράφεται {1}
+Word: {0}, {1}	Λέξη: {0}, {1}
+{0} touching	{0} δίπλα
+tomato	ντομάτα
+water	νερό
+broccoli	μπρόκολο
+burger	μπέργκερ
+cupcake	κεκάκι
+corn	καλαμπόκι
+jelly beans	ζελεδάκια
+lollipop	γλειφιτζούρι
+colour bomb	χρωματιστή βόμβα
+striped	ριγέ
+clears row	καθαρίζει σειρά
+clears column	καθαρίζει στήλη
+bomb	βόμβα
+ice over {0}	πάγος πάνω σε {0}
+double ring	διπλό δαχτυλίδι
+ring	δαχτυλίδι
+coin	νόμισμα
+Rings {0}	Δαχτυλίδια {0}
+Lollipops {0}	Γλειφιτζούρια {0}
+Swap {0} at {1} with {2} at {3}	Άλλαξε {0} στο {1} με {2} στο {3}
+Hint	Βοήθεια
+Wait, foods are moving	Περίμενε, οι τροφές κινούνται
+Shooting {0}, next {1}	Ρίχνεις {0}, επόμενο {1}
+Shooting {0}	Ρίχνεις {0}
+next {0}	επόμενο {0}
+Pops {0}	Σκάνε {0}
+off the wall	από τον τοίχο
+straight up	ευθεία πάνω
+{0} degrees left	{0} μοίρες αριστερά
+{0} degrees right	{0} μοίρες δεξιά
+{0} away	σε απόσταση {0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	Καμία μπάλα {0} στο αστέρι. Ρίξε όπου θες: κουμπιά σκόπευσης παρακάτω
+No {0} balls on the star	Καμία μπάλα {0} στο αστέρι
+Shoot anywhere	Ρίξε όπου θες
+aim buttons below	κουμπιά σκόπευσης παρακάτω
+Shoot {0}	Ρίξε {0}
+Wait for the ball	Περίμενε την μπάλα
+High throw	Ψηλή βολή
+Medium throw	Μεσαία βολή
+Low throw	Χαμηλή βολή
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Κράτα ένα δάχτυλο στο κάτω μέρος της οθόνης και σύρε το αριστερά και δεξιά· το Pou το ακολουθεί
+A tone plays from the side of the next falling food, relative to Pou	Ένας ήχος παίζει από την πλευρά της επόμενης τροφής που πέφτει, σε σχέση με το Pou
+slide toward it	πήγαινε προς τα εκεί
+It turns bright when Pou is right under it	Ο ήχος γίνεται φωτεινός όταν το Pou είναι ακριβώς από κάτω
+A harsh pulsing buzz is a bad object about to land on Pou	Ένα τραχύ παλλόμενο βουητό σημαίνει ότι κάτι κακό θα πέσει πάνω στο Pou
+slide away	απομακρύνσου
+Hold anywhere below the top bar to rise, let go to fall	Κράτα πατημένα οπουδήποτε κάτω από την πάνω μπάρα για να ανέβεις, άφησε για να πέσεις
+The tone shows where the gap in the clouds is	Ο ήχος δείχνει πού είναι το κενό στα σύννεφα
+higher pitch means the gap is above Pou, so hold; lower means let go	ψηλότερος τόνος σημαίνει ότι το κενό είναι πάνω από το Pou, οπότε κράτα· χαμηλότερος σημαίνει άφησε
+Keep it at the middle pitch	Κράτα τον στον μεσαίο τόνο
+It pulses when Pou is close to a cloud	Ο ήχος πάλλεται όταν το Pou είναι κοντά σε σύννεφο
+Tap below the top bar to fly up; Pou falls otherwise	Πάτα κάτω από την πάνω μπάρα για να πετάξεις· αλλιώς το Pou πέφτει
+The tone shows where the gap in the next trees is	Ο ήχος δείχνει πού είναι το κενό στα επόμενα δέντρα
+higher pitch means the gap is above Pou, so tap; lower means wait	ψηλότερος τόνος σημαίνει ότι το κενό είναι πάνω από το Pou, οπότε πάτα· χαμηλότερος σημαίνει περίμενε
+It pulses near a trunk	Ο ήχος πάλλεται κοντά σε κορμό
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Πάτα κάτω από την πάνω μπάρα για να πηδήξεις· κράτα περισσότερο για πιο ψηλό και μακρύ άλμα· πάτα ξανά στον αέρα για διπλό άλμα
+Ticks speed up as Pou nears the edge of the ledge	Τα τικ επιταχύνονται όσο το Pou πλησιάζει την άκρη του βράχου
+Jump at the chime	Πήδα με το κουδούνισμα
+a high chime means the next ledge is higher, a low chime means lower	ψηλό κουδούνισμα σημαίνει ότι ο επόμενος βράχος είναι ψηλότερα, χαμηλό σημαίνει χαμηλότερα
+In the air, a pulsing warning means Pou is too low to reach the next ledge	Στον αέρα, μια παλλόμενη προειδοποίηση σημαίνει ότι το Pou είναι πολύ χαμηλά για να φτάσει τον επόμενο βράχο
+double-jump	διπλό άλμα
+Swipe up or down below the top bar to change lanes; there are three	Σύρε πάνω ή κάτω κάτω από την πάνω μπάρα για να αλλάξεις λωρίδα· υπάρχουν τρεις
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Όταν κάτι είναι στον δρόμο σου, ανοδικό κουδούνισμα δύο νοτών σημαίνει σύρε πάνω, καθοδικό σημαίνει σύρε κάτω
+A deep bell means a pit is coming	Ένα βαθύ καμπανάκι σημαίνει ότι έρχεται λάκκος
+the chime then leads you to the lane with the bridge, or above it	μετά το κουδούνισμα σε οδηγεί στη λωρίδα με τη γέφυρα ή πάνω από αυτήν
+Swipe to clear the next obstacle	Σύρε για να περάσεις το επόμενο εμπόδιο
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	ψηλό ανοδικό κουδούνισμα σημαίνει σύρε πάνω για σύννεφο, κουδούνισμα δεξιά σημαίνει σύρε δεξιά για δέντρο, χαμηλό καθοδικό κουδούνισμα σημαίνει σύρε κάτω για μυρμηγκοφωλιά
+Wrong swipes cost time	Λάθος συρσίματα κοστίζουν χρόνο
+You play on the left	Παίζεις στα αριστερά
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Κράτα το πρώτο αριστερό τέταρτο της οθόνης για να πας αριστερά, το επόμενο τέταρτο για να πας δεξιά και το δεξί μισό για να πηδήξεις
+A tone plays from where the ball will come down, relative to Pou	Ένας ήχος παίζει από εκεί που θα πέσει η μπάλα, σε σχέση με το Pou
+move toward it until it is centred and bright	πήγαινε προς τα εκεί μέχρι να είναι στο κέντρο και φωτεινός
+Shoot Pous to make groups of 3 or more of the same colour	Ρίξε Pou για να φτιάξεις ομάδες από 3 ή περισσότερα του ίδιου χρώματος
+The list shows every place your Pou can land, best first, with how many would pop	Η λίστα δείχνει κάθε σημείο όπου μπορεί να προσγειωθεί το Pou σου, τα καλύτερα πρώτα, και πόσα θα σκάσουν
+Double tap one to shoot there	Πάτα δύο φορές ένα για να ρίξεις εκεί
+The current and next colour are spoken after each shot	Το τρέχον και το επόμενο χρώμα ακούγονται μετά από κάθε βολή
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Ρίξε Pou στο αστέρι που γυρίζει για να φτιάξεις ομάδες από 3 ή περισσότερα του ίδιου χρώματος· καθάρισε τα πάντα γύρω από τον μαύρο πυρήνα
+The list shows balls of your colour you can hit, by direction and group size	Η λίστα δείχνει μπάλες του χρώματός σου που μπορείς να χτυπήσεις, κατά κατεύθυνση και μέγεθος ομάδας
+Double tap one to shoot at it	Πάτα δύο φορές μία για να ρίξεις σε αυτήν
+Don't let the star reach your launcher	Μην αφήσεις το αστέρι να φτάσει τον εκτοξευτή σου
+Throw the ball into the hoop on the right	Ρίξε την μπάλα στη μπασκέτα δεξιά
+Choose a high, medium or low throw; each one is aimed at the hoop	Διάλεξε ψηλή, μεσαία ή χαμηλή βολή· καθεμία σημαδεύει τη μπασκέτα
+Clean shots that don't touch the rim score more and give more time	Καθαρές βολές που δεν αγγίζουν τη στεφάνη δίνουν περισσότερους πόντους και χρόνο
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Γείρε το κινητό αριστερά και δεξιά για να κατευθύνεις το Pou καθώς αναπηδά από πλατφόρμα σε πλατφόρμα
+A tone plays from the side of the next platform	Ένας ήχος παίζει από την πλευρά της επόμενης πλατφόρμας
+tilt toward it until the tone turns bright	γείρε προς τα εκεί μέχρι ο ήχος να γίνει φωτεινός
+Going off one side brings Pou back on the other	Αν το Pou βγει από τη μία πλευρά, επιστρέφει από την άλλη
+Tilt the phone left and right to dodge the clouds coming up from below	Γείρε το κινητό αριστερά και δεξιά για να αποφύγεις τα σύννεφα που έρχονται από κάτω
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Όταν ένα σύννεφο πάει να χτυπήσει το Pou, μια παλλόμενη προειδοποίηση παίζει από την πλευρά όπου πρέπει να πας
+tilt that way until it stops	γείρε προς τα εκεί μέχρι να σταματήσει
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Γείρε το κινητό για να κυλήσεις το Pou αριστερά και δεξιά και να πέσεις από τα κενά κάθε ορόφου
+A tone plays from the side of the next gap	Ένας ήχος παίζει από την πλευρά του επόμενου κενού
+A pulsing warning means Pou is getting close to the top of the screen	Μια παλλόμενη προειδοποίηση σημαίνει ότι το Pou πλησιάζει την κορυφή της οθόνης
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Πάτα δύο φορές ένα Pou για να το επιλέξεις· μετά με τα κουμπιά μετακίνησης μετακίνησε τη σειρά ή τη στήλη του κατά ένα βήμα
+Rows and columns wrap around	Οι σειρές και οι στήλες κάνουν κύκλο
+A move only counts if it lines up 3 or more touching Pous of one colour	Μια κίνηση μετράει μόνο αν ευθυγραμμίσει 3 ή περισσότερα γειτονικά Pou ενός χρώματος
+Each Pou is labelled with its colour and the size of its group	Κάθε Pou έχει ετικέτα με το χρώμα του και το μέγεθος της ομάδας του
+Connect the two Pous of each colour with a line, and fill every square	Ένωσε με γραμμή τα δύο Pou κάθε χρώματος και γέμισε κάθε τετράγωνο
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Πάτα δύο φορές ένα Pou για να ξεκινήσεις, μετά πάτα δύο φορές τα διπλανά τετράγωνα στη διαδρομή, τελείωσε στο άλλο Pou του ίδιου χρώματος και διάλεξε Σχεδίασε γραμμή
+Squares are labelled with their colour	Τα τετράγωνα έχουν ετικέτα με το χρώμα τους
+Pou means an end, line means part of a line	Pou σημαίνει άκρη, γραμμή σημαίνει μέρος γραμμής
+Find the word in the grid of letters	Βρες τη λέξη στο πλέγμα με τα γράμματα
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Πάτα δύο φορές τα γράμματά της με τη σειρά, το καθένα δίπλα στο προηγούμενο, πάνω, κάτω, αριστερά ή δεξιά, και μετά διάλεξε Σχημάτισε λέξη
+The word is the first item	Η λέξη είναι το πρώτο στοιχείο
+Connect two or more touching Pous of the same colour to clear them	Σύνδεσε δύο ή περισσότερα γειτονικά Pou του ίδιου χρώματος για να τα καθαρίσεις
+Double tap them one after another, up, down, left or right, then choose Connect	Πάτα δύο φορές το ένα μετά το άλλο, πάνω, κάτω, αριστερά ή δεξιά, και μετά διάλεξε Σύνδεσε
+End on a Pou you already picked to close a loop	Τελείωσε σε ένα Pou που έχεις ήδη επιλέξει για να κλείσεις βρόχο
+that clears every Pou of that colour	αυτό καθαρίζει όλα τα Pou αυτού του χρώματος
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Κάθε Pou έχει ετικέτα με το χρώμα του και πόσα Pou ίδιου χρώματος το αγγίζουν
+Swap two neighbouring foods to make a line of 3 or more of the same food	Άλλαξε θέση σε δύο γειτονικές τροφές για να φτιάξεις σειρά από 3 ή περισσότερες ίδιες
+Double tap one food, then a food next to it	Πάτα δύο φορές μια τροφή, μετά μια διπλανή της
+Ring levels	Επίπεδα με δαχτυλίδια
+clear the foods on rings	καθάρισε τις τροφές πάνω στα δαχτυλίδια
+Lollipop levels	Επίπεδα με γλειφιτζούρια
+bring lollipops down to the bottom row	φέρε τα γλειφιτζούρια στην κάτω σειρά
+The Hint item names a good swap	Η Βοήθεια προτείνει μια καλή αλλαγή
+Each time Pou lands, a chime plays on the side to tap	Κάθε φορά που το Pou προσγειώνεται, ένα κουδούνισμα παίζει στην πλευρά που πρέπει να πατήσεις
+Left hops one step, right hops two and jumps over water	Αριστερά πηδάει ένα βήμα, δεξιά δύο και περνάει πάνω από το νερό
+A brighter chime means a coin	Πιο φωτεινό κουδούνισμα σημαίνει νόμισμα
+Each time Pou lands, a chime plays on the side with a real platform	Κάθε φορά που το Pou προσγειώνεται, ένα κουδούνισμα παίζει στην πλευρά με την αληθινή πλατφόρμα
+tap that half of the screen	πάτα σε εκείνο το μισό της οθόνης
+A low buzz means neither side is safe	Ένα χαμηλό βουητό σημαίνει ότι καμία πλευρά δεν είναι ασφαλής
+Swipe through the Pous and double tap the sad ones	Σύρε ανάμεσα στα Pou και πάτα δύο φορές τα λυπημένα
+Each is labelled sad or happy	Το καθένα έχει ετικέτα λυπημένο ή χαρούμενο
+Tapping a happy Pou costs time	Αν πατήσεις χαρούμενο Pou χάνεις χρόνο
+each colour is spoken as the game plays it	κάθε χρώμα ακούγεται καθώς το παίζει το παιχνίδι
+When it says your turn, double tap the colours in the same order	Όταν ακούσεις σειρά σου, πάτα δύο φορές τα χρώματα με την ίδια σειρά
+Red is top left, green top right, blue bottom left, yellow bottom right	Το κόκκινο είναι πάνω αριστερά, το πράσινο πάνω δεξιά, το μπλε κάτω αριστερά, το κίτρινο κάτω δεξιά
+Pou hides under a cup and the cups are shuffled	Το Pou κρύβεται κάτω από ένα ποτήρι και τα ποτήρια ανακατεύονται
+While they move, a tone follows the cup with Pou in it, from left to right	Όσο κινούνται, ένας ήχος ακολουθεί το ποτήρι με το Pou, από αριστερά προς δεξιά
+When the tone stops, double tap that cup	Όταν σταματήσει ο ήχος, πάτα δύο φορές εκείνο το ποτήρι
+Cups are numbered from the left	Τα ποτήρια αριθμούνται από αριστερά
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Κάθε Pou έχει ετικέτα με το χρώμα του και το μέγεθος της ομάδας γειτονικών Pou ίδιου χρώματος
+Double tap any Pou in a group of 3 or more	Πάτα δύο φορές οποιοδήποτε Pou σε ομάδα 3 ή περισσότερων
+Smaller groups cost time	Μικρότερες ομάδες κοστίζουν χρόνο
+Make all Pous the same colour	Κάνε όλα τα Pou του ίδιου χρώματος
+Double tapping a Pou switches it between the two colours	Με διπλό πάτημα ένα Pou αλλάζει ανάμεσα στα δύο χρώματα
+The first item says how many of each colour there are	Το πρώτο στοιχείο λέει πόσα υπάρχουν από κάθε χρώμα
+flip the smaller group	γύρνα τη μικρότερη ομάδα
+At the start of each level the cards are shown one by one and spoken with their position	Στην αρχή κάθε επιπέδου οι κάρτες εμφανίζονται μία μία και ακούγονται με τη θέση τους
+Then double tap two cards to turn them over; matching pairs stay open	Μετά πάτα δύο φορές δύο κάρτες για να τις γυρίσεις· τα ζευγάρια που ταιριάζουν μένουν ανοιχτά
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Πρώτα διάλεξε έναν αριθμό από τα κουμπιά κάτω από τον πίνακα, μετά πάτα δύο φορές κενά κελιά για να τον γράψεις
+Double tap a cell that has the selected number to erase it	Πάτα δύο φορές ένα κελί με τον επιλεγμένο αριθμό για να τον σβήσεις
+Writing a second number into a cell adds a note	Αν γράψεις δεύτερο αριθμό σε ένα κελί, προστίθεται σημείωση
+Hold the right half of the screen to drive, the left half to reverse	Κράτα το δεξί μισό της οθόνης για να οδηγείς, το αριστερό για όπισθεν
+The road tone rises for uphill and falls for downhill	Ο ήχος του δρόμου ανεβαίνει στις ανηφόρες και πέφτει στις κατηφόρες
+A pulsing warning means you are tipping over	Μια παλλόμενη προειδοποίηση σημαίνει ότι αναποδογυρίζεις
+low on the left means nose up, let go	χαμηλός στα αριστερά σημαίνει μύτη πάνω, άφησε
+High on the right means nose down	Ψηλός στα δεξιά σημαίνει μύτη κάτω
+Chimes are coins, deep bells are fuel	Τα κουδουνίσματα είναι νομίσματα, τα βαθιά καμπανάκια καύσιμα
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	λογαριασμός
+account option	επιλογή λογαριασμού
+achievements	επιτεύγματα
+app ad	διαφήμιση εφαρμογής
+balls	μπάλες
+beards	γενειάδες
+bluetooth	bluetooth
+bluetooth hidden	bluetooth κρυφό
+bluetooth off	bluetooth ανενεργό
+bluetooth on	bluetooth ενεργό
+body colors	χρώματα σώματος
+buy cash	αγορά με χρήματα
+buy coin	αγορά νομισμάτων
+buy locked	αγορά κλειδωμένη
+buy star	αγορά αστεριού
+car	αυτοκίνητο
+car colors	χρώματα αυτοκινήτου
+car engine	κινητήρας
+car models	μοντέλα αυτοκινήτου
+car suspensions	αναρτήσεις
+car tires	ελαστικά
+car wheels	τροχοί
+clouds	σύννεφα
+coin add	προσθήκη νομισμάτων
+coin big	μεγάλο νόμισμα
+coin med	μεσαίο νόμισμα
+coin tiny	μικρό νόμισμα
+coin xtiny	πολύ μικρό νόμισμα
+coins 5 tiny	5 μικρά νομίσματα
+crown	στέμμα
+dirt	βρωμιά
+doors	πόρτες
+empty slot	κενή θέση
+energy	ενέργεια
+eye colors	χρώματα ματιών
+eyeglasses	γυαλιά
+eyelashes	βλεφαρίδες
+eyeliners	μολύβι ματιών
+eyeshadows	σκιά ματιών
+fb	fb
+floaters	πλωτήρες
+flowers	λουλούδια
+friends	φίλοι
+friends option	επιλογή φίλων
+fullness	χορτασμός
+fun	διασκέδαση
+garage	γκαράζ
+garden	κήπος
+giromax	giromax
+go home	πήγαινε σπίτι
+goals	τέρματα
+guestbook	μηνύματα
+hats	καπέλα
+headbands	κεφαλόδεσμοι
+health	υγεία
+home	αρχική
+house	σπίτι
+icon	εικονίδιο
+insta	insta
+lamps	λάμπες
+lang	γλώσσα
+less	λιγότερο
+lipsticks	κραγιόν
+masks	μάσκες
+merchandise	προϊόντα
+minus	μείον
+more	περισσότερο
+mustaches	μουστάκια
+name option	επιλογή ονόματος
+neckwear	αξεσουάρ λαιμού
+next green	επόμενο πράσινο
+next naked	επόμενο γυμνό
+off	ανενεργό
+on	ενεργό
+open door	άνοιγμα πόρτας
+outfits	ρούχα
+pack	πακέτο
+password off	κωδικός ανενεργός
+password on	κωδικός ενεργός
+pet	κατοικίδιο
+pet body colors	χρώματα σώματος κατοικίδιου
+pet feet colors	χρώματα ποδιών κατοικίδιου
+pet head colors	χρώματα κεφαλιού κατοικίδιου
+pet kinds	τύποι κατοικίδιων
+pet nose colors	χρώματα μύτης κατοικίδιου
+phones	κινητά
+photos	φωτογραφίες
+pillows	μαξιλάρια
+playground	παιδική χαρά
+plus	συν
+pools	πισίνες
+potions	φίλτρα
+pou3d	pou3d
+pou3dx	pou3dx
+prev	προηγούμενο
+prev naked	προηγούμενο γυμνό
+privacy	απόρρητο
+refresh	ανανέωση
+remove	αφαίρεση
+rename	μετονομασία
+rename option	επιλογή μετονομασίας
+roofs	στέγες
+scenes	σκηνικά
+search	αναζήτηση
+settings	ρυθμίσεις
+shoes	παπούτσια
+showers	ντους
+skateboard	σκέιτμπορντ
+skateboard deck	σανίδα σκέιτμπορντ
+skateboard wheels	ρόδες σκέιτμπορντ
+soaps	σαπούνια
+star	αστέρι
+star L	αστέρι αριστερά
+star LR	αστέρι αριστερά και δεξιά
+star R	αστέρι δεξιά
+star sm L	μικρό αστέρι αριστερά
+star sm LR	μικρό αστέρι αριστερά και δεξιά
+star sm R	μικρό αστέρι δεξιά
+stickers	αυτοκόλλητα
+thermometer	θερμόμετρο
+toyze	toyze
+twitter X	twitter X
+video	βίντεο
+video X	βίντεο X
+wallpapers	ταπετσαρίες
+wifi	wifi
+wifi off	wifi ανενεργό
+wifi on	wifi ενεργό
+wigs	περούκες
+windows	παράθυρα
+zazzle	zazzle

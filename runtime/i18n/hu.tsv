@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Játéktér
+Menu	Menü
+Direct touch	Közvetlen érintés
+Pou is hungry	Pou éhes
+Pou is sick! Give it a health potion	Pou beteg! Adj neki életerő gyógyitalt
+Pou is sick	Pou beteg
+Give it a health potion	Adj neki életerő gyógyitalt
+Pou is dirty	Pou piszkos
+Pou is sleepy! Turn off the light	Pou álmos! Kapcsold le a villanyt
+Pou is sleepy	Pou álmos
+Turn off the light	Kapcsold le a villanyt
+Pou is awake	Pou ébren van
+Kitchen	Konyha
+Bathroom	Fürdőszoba
+Lab	Labor
+Game Room	Játszó Szoba
+Bedroom	Hálószoba
+Hall	Hall
+Room {0}	{0}. szoba
+Button	Gomb
+Close	Bezárás
+Back	Vissza
+Get coins	Szerezz pénzt
+Next	Következő
+Previous	Előző
+Help	Segítség
+Confirm move	Lépés megerősítése
+Surrender	Feladás
+OK	OK
+Locked	Nem elérhető
+Buy	Vedd meg
+Buy for {0} coins	Vedd meg {0} pénzért
+Buy for {0}	Vedd meg ennyiért: {0}
+Reward: {0} coins	Jutalom: {0} pénz
+Item {0}	{0}. tárgy
+{0} of {1}	{0} / {1}
+Food	Étel
+you have {0}	van {0}
+Food {0}	Étel {0}
+health {0}	életerő {0}
+fun {0}	szórakozás {0}
+{0} coins	{0} pénz
+Fridge	Hűtő
+Double tap to feed Pou	Koppints duplán Pou megetetéséhez
+Next food	Következő étel
+Previous food	Előző étel
+Soap	Szappan
+Double tap to wash Pou	Koppints duplán Pou megmosásához
+Shower	Zuhany
+Double tap to rinse Pou	Koppints duplán Pou leöblítéséhez
+Poop	Kaki
+Double tap to clean	Koppints duplán a takarításhoz
+Shelf	Polc
+Potion	Gyógyital
+Double tap to give it to Pou	Koppints duplán, hogy odaadd Pounak
+Next potion	Következő gyógyital
+Previous potion	Előző gyógyital
+Games	Játékok
+Ball	Labda
+Lamp	Lámpa
+Light on	Villany fel
+Light off	Villany le
+Closet	Szekrény
+Go outside	Kimenni
+Microphone	Mikrofon
+Microphone: {0}	Mikrofon: {0}
+Previous room: {0}	Előző szoba: {0}
+Next room: {0}	Következő szoba: {0}
+Shop	Bolt
+Camera	Kamera
+sleeping	alszik
+hungry	éhes
+sick	beteg
+dirty	piszkos
+tired	fáradt
+bored	unatkozik
+happy	boldog
+Status	Állapot
+Food {0}%	Étel {0}%
+Health {0}%	Életerő {0}%
+Fun {0}%	Szórakozás {0}%
+Energy {0}%	Energia {0}%
+Level {0}	Szint {0}
+Pou is {0}	Pou {0}
+Coins: {0}. Get more	Pénz: {0}. Szerezz többet
+Coins: {0}	Pénz: {0}
+Get more	Szerezz többet
+Game	Játék
+Pause	Szünet
+Outside	Udvar
+Goal	Kapu
+Pool	Medence
+Time almost up	Mindjárt lejár az idő
+Time low	Kevés az idő
+Nose up	Orr fel
+Nose down	Orr le
+Fuel very low	Nagyon kevés üzemanyag
+Fuel low	Kevés üzemanyag
+{0} metres	{0} méter
+middle	középen
+left	balra
+right	jobbra
+far left	egészen balra
+far right	egészen jobbra
+still	áll
+moving left	balra mozog
+moving right	jobbra mozog
+Streak {0}	Sorozat {0}
+Target is {0}	A cél {0}
+Ring is {0}	A gyűrű {0}
+Kick at the target	Rúgj a célba
+Throw at the ring	Dobj a gyűrűbe
+CAPTCHA picture of letters. Use the Share button below to have another app read it	CAPTCHA kép betűkkel. Az alábbi Megosztás gombbal olvastasd fel egy másik alkalmazással
+CAPTCHA picture of letters	CAPTCHA kép betűkkel
+Use the Share button below to have another app read it	Az alábbi Megosztás gombbal olvastasd fel egy másik alkalmazással
+Share the CAPTCHA picture to have it read	Oszd meg a CAPTCHA képet, hogy felolvassák
+The picture hasn't loaded yet	A kép még nem töltődött be
+Please read me the letters in this picture	Kérlek, olvasd fel a betűket ezen a képen
+Have the CAPTCHA read by	CAPTCHA felolvastatása ezzel
+Couldn't share the picture: {0}	Nem sikerült megosztani a képet: {0}
+black	fekete
+white	fehér
+grey	szürke
+pink	rózsaszín
+red	piros
+brown	barna
+orange	narancs
+olive	olívazöld
+yellow	sárga
+green	zöld
+cyan	cián
+light blue	világoskék
+blue	kék
+purple	lila
+dark pink	sötét rózsaszín
+dark red	sötétpiros
+dark orange	sötét narancs
+dark yellow	sötétsárga
+dark green	sötétzöld
+dark cyan	sötét cián
+dark light blue	sötét világoskék
+dark blue	sötétkék
+dark purple	sötétlila
+dark {0}	sötét {0}
+colour {0}	{0} szín
+row {0}	{0}. sor
+column {0}	{0}. oszlop
+row {0}, column {1}	{0}. sor, {1}. oszlop
+Sad	Szomorú
+{0} sad left	{0} szomorú maradt
+Your turn	Te jössz
+{0} colours	{0} szín
+Your turn. {0} colours	Te jössz. {0} szín
+listen	figyelj
+Pou is under cup {0} of {1}	Pou a(z) {0}. pohár alatt van a(z) {1} közül
+Shuffling	Keverés
+Which cup	Melyik pohár
+Cup {0}	{0}. pohár
+group of {0}	{0} fős csoport
+{0} black	{0} fekete
+{0} white	{0} fehér
+{0} grey	{0} szürke
+{0} pink	{0} rózsaszín
+{0} red	{0} piros
+{0} brown	{0} barna
+{0} orange	{0} narancs
+{0} olive	{0} olívazöld
+{0} yellow	{0} sárga
+{0} green	{0} zöld
+{0} cyan	{0} cián
+{0} light blue	{0} világoskék
+{0} blue	{0} kék
+{0} purple	{0} lila
+{0} dark pink	{0} sötét rózsaszín
+{0} dark red	{0} sötétpiros
+{0} dark orange	{0} sötét narancs
+{0} dark yellow	{0} sötétsárga
+{0} dark green	{0} sötétzöld
+{0} dark cyan	{0} sötét cián
+{0} dark light blue	{0} sötét világoskék
+{0} dark blue	{0} sötétkék
+{0} dark purple	{0} sötétlila
+{0} colour {1}	{0} {1} szín
+card	kártya
+Matched {0}	Párosítva {0}
+Hidden	Rejtett
+Number {0}	{0}. szám
+selected	kijelölve
+empty	üres
+given	megadott
+notes {0}	jegyzetek {0}
+conflict	ütközés
+block {0}	{0}. blokk
+you	te
+opponent	ellenfél
+Draw path	Út rajzolása
+Draw line	Vonal rajzolása
+Trace word	Szó kirajzolása
+Connect	Összekötés
+Draw path through {0} cells	Út rajzolása {0} mezőn át
+Draw line through {0} cells	Vonal rajzolása {0} mezőn át
+Trace word through {0} cells	Szó kirajzolása {0} mezőn át
+Connect through {0} cells	Összekötés {0} mezőn át
+Removed	Eltávolítva
+{0} picked	{0} kiválasztva
+Removed. {0} picked	Eltávolítva. {0} kiválasztva
+Start	Start
+Not next to the last one	Nem az előző mellett van
+New path started here	Itt új út kezdődött
+Not next to the last one. New path started here	Nem az előző mellett van. Itt új út kezdődött
+Clear picked cells	Kiválasztott mezők törlése
+Cleared	Törölve
+picked {0}	kiválasztva {0}
+picked	kiválasztva
+Slide row {0} left	{0}. sor balra tolása
+Slide row {0} right	{0}. sor jobbra tolása
+Slide column {0} up	{0}. oszlop felfelé tolása
+Slide column {0} down	{0}. oszlop lefelé tolása
+Wait, Pous are falling	Várj, Pouk esnek
+Picked. Slide buttons are at the top	Kiválasztva. A toló gombok felül vannak
+Slide buttons are at the top	A toló gombok felül vannak
+Shuffle, {0} left	Keverés, {0} maradt
+Shuffle	Keverés
+{0} Pou	{0} Pou
+{0} line	{0} vonal
+Find {0}, spelled {1}	Keresd meg: {0}, betűzve {1}
+Word: {0}, {1}	Szó: {0}, {1}
+{0} touching	{0} érintkezik
+tomato	paradicsom
+water	víz
+broccoli	brokkoli
+burger	burger
+cupcake	muffin
+corn	kukorica
+jelly beans	jelly beans
+lollipop	nyalóka
+colour bomb	színbomba
+striped	csíkos
+clears row	sort töröl
+clears column	oszlopot töröl
+bomb	bomba
+ice over {0}	jég ezen: {0}
+double ring	dupla gyűrű
+ring	gyűrű
+coin	pénz
+Rings {0}	Gyűrűk {0}
+Lollipops {0}	Nyalókák {0}
+Swap {0} at {1} with {2} at {3}	Csere: {0} itt: {1}, ezzel: {2} itt: {3}
+Hint	Tipp
+Wait, foods are moving	Várj, az ételek mozognak
+Shooting {0}, next {1}	Lövés {0}, következő {1}
+Shooting {0}	Lövés {0}
+next {0}	következő {0}
+Pops {0}	Pukkanás {0}
+off the wall	falról
+straight up	egyenesen fel
+{0} degrees left	{0} fok balra
+{0} degrees right	{0} fok jobbra
+{0} away	{0} távolságra
+No {0} balls on the star. Shoot anywhere: aim buttons below	Nincs {0} golyó a csillagon. Lőj bárhova: célzógombok lent
+No {0} balls on the star	Nincs {0} golyó a csillagon
+Shoot anywhere	Lőj bárhova
+aim buttons below	célzógombok lent
+Shoot {0}	Lövés: {0}
+Wait for the ball	Várj a labdára
+High throw	Magas dobás
+Medium throw	Közepes dobás
+Low throw	Alacsony dobás
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Tartsd az ujjad a képernyő alsó részén, és húzd balra-jobbra; Pou követi
+A tone plays from the side of the next falling food, relative to Pou	Hang szól abból az irányból, ahol a következő étel esik, Pouhoz képest
+slide toward it	húzd felé
+It turns bright when Pou is right under it	Felerősödik, amikor Pou pont alatta van
+A harsh pulsing buzz is a bad object about to land on Pou	Éles pulzáló zúgás azt jelzi, hogy rossz tárgy esik Poura
+slide away	húzd el
+Hold anywhere below the top bar to rise, let go to fall	Tartsd lenyomva bárhol a felső sáv alatt az emelkedéshez, engedd el a zuhanáshoz
+The tone shows where the gap in the clouds is	A hang mutatja, hol van rés a felhők között
+higher pitch means the gap is above Pou, so hold; lower means let go	magasabb hang azt jelenti, hogy a rés Pou felett van, tehát tartsd; mélyebb azt, hogy engedd el
+Keep it at the middle pitch	Tartsd a hangot középmagasságon
+It pulses when Pou is close to a cloud	Pulzál, amikor Pou közel van egy felhőhöz
+Tap below the top bar to fly up; Pou falls otherwise	Koppints a felső sáv alatt a felrepüléshez; különben Pou zuhan
+The tone shows where the gap in the next trees is	A hang mutatja, hol van rés a következő fák között
+higher pitch means the gap is above Pou, so tap; lower means wait	magasabb hang azt jelenti, hogy a rés Pou felett van, tehát koppints; mélyebb azt, hogy várj
+It pulses near a trunk	Pulzál egy fatörzs közelében
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Koppints a felső sáv alatt az ugráshoz; tartsd tovább a magasabb és messzebbi ugráshoz; koppints újra a levegőben a dupla ugráshoz
+Ticks speed up as Pou nears the edge of the ledge	A ketyegés gyorsul, ahogy Pou a párkány széléhez ér
+Jump at the chime	Ugorj a csengőszóra
+a high chime means the next ledge is higher, a low chime means lower	magas csengő azt jelenti, hogy a következő párkány magasabban van, mély csengő azt, hogy lejjebb
+In the air, a pulsing warning means Pou is too low to reach the next ledge	A levegőben a pulzáló figyelmeztetés azt jelenti, hogy Pou túl alacsonyan van a következő párkányhoz
+double-jump	dupla ugrás
+Swipe up or down below the top bar to change lanes; there are three	Húzd fel vagy le az ujjad a felső sáv alatt a sávváltáshoz; három sáv van
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Ha valami az utadban van, az emelkedő kéthangú csengő azt jelenti, húzz felfelé, az ereszkedő azt, húzz lefelé
+A deep bell means a pit is coming	Mély harang azt jelzi, hogy gödör jön
+the chime then leads you to the lane with the bridge, or above it	a csengő ezután a hidas sávba vezet, vagy fölé
+Swipe to clear the next obstacle	Húzz az ujjaddal a következő akadály leküzdéséhez
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	magas emelkedő csengő: húzz felfelé a felhőhöz, jobb oldali csengő: húzz jobbra a fához, mély ereszkedő csengő: húzz lefelé a hangyabolyhoz
+Wrong swipes cost time	A rossz húzások időbe kerülnek
+You play on the left	Te a bal oldalon játszol
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Tartsd a képernyő bal szélső negyedét a balra mozgáshoz, a következő negyedet a jobbra mozgáshoz, a jobb felét az ugráshoz
+A tone plays from where the ball will come down, relative to Pou	Hang szól onnan, ahol a labda leér, Pouhoz képest
+move toward it until it is centred and bright	mozogj felé, amíg középen és tisztán nem szól
+Shoot Pous to make groups of 3 or more of the same colour	Lőj Poukat, hogy 3 vagy több azonos színűből álló csoportokat alkoss
+The list shows every place your Pou can land, best first, with how many would pop	A lista minden helyet mutat, ahova a Poud érkezhet, a legjobbtól kezdve, és hogy hány pukkanna ki
+Double tap one to shoot there	Koppints duplán egyre, hogy oda lőj
+The current and next colour are spoken after each shot	Az aktuális és a következő szín minden lövés után elhangzik
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Lőj Poukat a forgó csillagra, hogy 3 vagy több azonos színűből álló csoportokat alkoss; tisztíts meg mindent a fekete mag körül
+The list shows balls of your colour you can hit, by direction and group size	A lista a színedbe tartozó eltalálható golyókat mutatja, irány és csoportméret szerint
+Double tap one to shoot at it	Koppints duplán egyre, hogy rálőj
+Don't let the star reach your launcher	Ne hagyd, hogy a csillag elérje a kilövődet
+Throw the ball into the hoop on the right	Dobd a labdát a jobb oldali kosárba
+Choose a high, medium or low throw; each one is aimed at the hoop	Válassz magas, közepes vagy alacsony dobást; mindegyik a kosárra van célozva
+Clean shots that don't touch the rim score more and give more time	A gyűrűt nem érintő tiszta dobások több pontot és több időt adnak
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Döntsd a telefont balra és jobbra, hogy irányítsd Pout, ahogy platformról platformra pattan felfelé
+A tone plays from the side of the next platform	Hang szól a következő platform felől
+tilt toward it until the tone turns bright	dönts felé, amíg a hang tisztává nem válik
+Going off one side brings Pou back on the other	Ha Pou kimegy az egyik oldalon, a másikon jön vissza
+Tilt the phone left and right to dodge the clouds coming up from below	Döntsd a telefont balra és jobbra, hogy kikerüld az alulról jövő felhőket
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Amikor egy felhő Poura készül csapódni, pulzáló figyelmeztetés szól abból az irányból, amerre menned kell
+tilt that way until it stops	dönts arra, amíg el nem hallgat
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Döntsd a telefont, hogy Pout balra és jobbra gurítsd, és leess a réseken minden szinten
+A tone plays from the side of the next gap	Hang szól a következő rés felől
+A pulsing warning means Pou is getting close to the top of the screen	A pulzáló figyelmeztetés azt jelenti, hogy Pou a képernyő teteje felé közeledik
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Koppints duplán egy Poura a kiválasztáshoz; aztán a toló gombokkal told el a sorát vagy oszlopát egy lépéssel
+Rows and columns wrap around	A sorok és oszlopok körbeérnek
+A move only counts if it lines up 3 or more touching Pous of one colour	Egy lépés csak akkor számít, ha 3 vagy több érintkező, azonos színű Pout sorba rendez
+Each Pou is labelled with its colour and the size of its group	Minden Pounál elhangzik a színe és a csoportja mérete
+Connect the two Pous of each colour with a line, and fill every square	Kösd össze vonallal az azonos színű Pou párokat, és tölts ki minden mezőt
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Koppints duplán egy Poura a kezdéshez, aztán koppints duplán az egymás melletti mezőkre az út mentén, a másik azonos színű Poun befejezve, és válaszd a Vonal rajzolása lehetőséget
+Squares are labelled with their colour	A mezőknél elhangzik a színük
+Pou means an end, line means part of a line	Pou végpontot jelent, vonal egy vonal részét
+Find the word in the grid of letters	Keresd meg a szót a betűrácsban
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Koppints duplán a betűire sorban, mindegyik az előző mellett legyen, fent, lent, balra vagy jobbra, aztán válaszd a Szó kirajzolása lehetőséget
+The word is the first item	A szó az első elem
+Connect two or more touching Pous of the same colour to clear them	Köss össze két vagy több érintkező, azonos színű Pout, hogy eltüntesd őket
+Double tap them one after another, up, down, left or right, then choose Connect	Koppints duplán rájuk egymás után, fent, lent, balra vagy jobbra, aztán válaszd az Összekötés lehetőséget
+End on a Pou you already picked to close a loop	Fejezd be egy már kiválasztott Poun, hogy hurkot zárj
+that clears every Pou of that colour	ez az adott szín összes Pouját eltünteti
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Minden Pounál elhangzik a színe és hogy hány azonos színű Pou érintkezik vele
+Swap two neighbouring foods to make a line of 3 or more of the same food	Cserélj fel két szomszédos ételt, hogy 3 vagy több azonos ételből álló sort alkoss
+Double tap one food, then a food next to it	Koppints duplán egy ételre, aztán egy mellette lévőre
+Ring levels	Gyűrűs szintek
+clear the foods on rings	tüntesd el a gyűrűkön lévő ételeket
+Lollipop levels	Nyalókás szintek
+bring lollipops down to the bottom row	juttasd le a nyalókákat az alsó sorba
+The Hint item names a good swap	A Tipp elem egy jó cserét mond
+Each time Pou lands, a chime plays on the side to tap	Minden alkalommal, amikor Pou leér, csengő szól azon az oldalon, ahova koppintani kell
+Left hops one step, right hops two and jumps over water	A bal egy lépést ugrik, a jobb kettőt és átugorja a vizet
+A brighter chime means a coin	A fényesebb csengő pénzt jelent
+Each time Pou lands, a chime plays on the side with a real platform	Minden alkalommal, amikor Pou leér, csengő szól azon az oldalon, ahol valódi platform van
+tap that half of the screen	koppints a képernyő azon felére
+A low buzz means neither side is safe	A mély zúgás azt jelenti, hogy egyik oldal sem biztonságos
+Swipe through the Pous and double tap the sad ones	Lapozz végig a Poukon, és koppints duplán a szomorúakra
+Each is labelled sad or happy	Mindegyiknél elhangzik, hogy szomorú vagy boldog
+Tapping a happy Pou costs time	Ha boldog Poura koppintasz, időt veszítesz
+each colour is spoken as the game plays it	minden szín elhangzik, ahogy a játék lejátssza
+When it says your turn, double tap the colours in the same order	Amikor azt hallod, Te jössz, koppints duplán a színekre ugyanabban a sorrendben
+Red is top left, green top right, blue bottom left, yellow bottom right	A piros bal fent, a zöld jobb fent, a kék bal lent, a sárga jobb lent van
+Pou hides under a cup and the cups are shuffled	Pou elbújik egy pohár alá, és a poharakat összekeverik
+While they move, a tone follows the cup with Pou in it, from left to right	Mozgás közben egy hang követi Pou poharát balról jobbra
+When the tone stops, double tap that cup	Amikor a hang elhallgat, koppints duplán arra a pohárra
+Cups are numbered from the left	A poharak balról vannak számozva
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Minden Pounál elhangzik a színe és az érintkező, azonos színű Poukból álló csoportja mérete
+Double tap any Pou in a group of 3 or more	Koppints duplán bármelyik Poura egy legalább 3 fős csoportban
+Smaller groups cost time	A kisebb csoportok időbe kerülnek
+Make all Pous the same colour	Legyen minden Pou azonos színű
+Double tapping a Pou switches it between the two colours	A dupla koppintás a két szín között váltja a Pout
+The first item says how many of each colour there are	Az első elem megmondja, hány van az egyes színekből
+flip the smaller group	fordítsd át a kisebb csoportot
+At the start of each level the cards are shown one by one and spoken with their position	Minden szint elején a kártyák egyenként megjelennek, és elhangzik a helyük
+Then double tap two cards to turn them over; matching pairs stay open	Aztán koppints duplán két kártyára, hogy megfordítsd őket; az egyező párok nyitva maradnak
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Először válassz egy számot a tábla alatti számgombokból, aztán koppints duplán az üres mezőkre, hogy beírd
+Double tap a cell that has the selected number to erase it	Koppints duplán egy kiválasztott számot tartalmazó mezőre a törléséhez
+Writing a second number into a cell adds a note	Egy második szám beírása egy mezőbe jegyzetet ad hozzá
+Hold the right half of the screen to drive, the left half to reverse	Tartsd a képernyő jobb felét a vezetéshez, a bal felét a tolatáshoz
+The road tone rises for uphill and falls for downhill	Az út hangja emelkedik emelkedőn, és mélyül lejtőn
+A pulsing warning means you are tipping over	A pulzáló figyelmeztetés azt jelenti, hogy felborulsz
+low on the left means nose up, let go	mélyen balra azt jelenti, orr fel, engedd el
+High on the right means nose down	Magasan jobbra azt jelenti, orr le
+Chimes are coins, deep bells are fuel	A csengők pénzt, a mély harangok üzemanyagot jelentenek
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	fiók
+account option	fiók beállítás
+achievements	eredmények
+app ad	alkalmazás hirdetés
+balls	labdák
+beards	szakállak
+bluetooth	bluetooth
+bluetooth hidden	bluetooth rejtett
+bluetooth off	bluetooth ki
+bluetooth on	bluetooth be
+body colors	testszínek
+buy cash	készpénz vásárlás
+buy coin	pénz vásárlás
+buy locked	vásárlás nem elérhető
+buy star	csillag vásárlás
+car	autó
+car colors	autó színek
+car engine	autó motor
+car models	autó modellek
+car suspensions	autó függesztések
+car tires	autó kerekek
+car wheels	autó felnik
+clouds	felhők
+coin add	pénz hozzáadása
+coin big	nagy pénz
+coin med	közepes pénz
+coin tiny	kis pénz
+coin xtiny	nagyon kis pénz
+coins 5 tiny	5 kis pénz
+crown	korona
+dirt	kosz
+doors	ajtók
+empty slot	üres hely
+energy	energia
+eye colors	szem színek
+eyeglasses	szemüveg
+eyelashes	szempillák
+eyeliners	szemceruzák
+eyeshadows	szemhéjfestékek
+fb	fb
+floaters	úszók
+flowers	virágok
+friends	barátok
+friends option	barátok beállítás
+fullness	jóllakottság
+fun	szórakozás
+garage	garázs
+garden	kert
+giromax	giromax
+go home	irány haza
+goals	focikapuk
+guestbook	vendégkönyv
+hats	sapkák
+headbands	fejpántok
+health	életerő
+home	otthon
+house	ház
+icon	ikon
+insta	insta
+lamps	lámpák
+lang	nyelv
+less	kevesebb
+lipsticks	rúzsok
+masks	maszkok
+merchandise	termékek
+minus	mínusz
+more	több
+mustaches	bajuszok
+name option	név beállítás
+neckwear	nyakbavalók
+next green	következő zöld
+next naked	következő meztelen
+off	ki
+on	be
+open door	nyitott ajtó
+outfits	ruhák
+pack	csomag
+password off	jelszó ki
+password on	jelszó be
+pet	kisállat
+pet body colors	kisállat testszínek
+pet feet colors	kisállat lábszínek
+pet head colors	kisállat fejszínek
+pet kinds	kisállat fajták
+pet nose colors	kisállat orrszínek
+phones	telefonok
+photos	fotók
+pillows	párnák
+playground	játszótér
+plus	plusz
+pools	medencék
+potions	gyógyitalok
+pou3d	pou3d
+pou3dx	pou3dx
+prev	előző
+prev naked	előző meztelen
+privacy	adatvédelem
+refresh	frissítés
+remove	eltávolítás
+rename	átnevezés
+rename option	átnevezés beállítás
+roofs	tetők
+scenes	sémák
+search	keresés
+settings	beállítások
+shoes	cipők
+showers	zuhanyzók
+skateboard	gördeszka
+skateboard deck	gördeszka deszka
+skateboard wheels	gördeszka kerekek
+soaps	szappanok
+star	csillag
+star L	csillag L
+star LR	csillag LR
+star R	csillag R
+star sm L	csillag kicsi L
+star sm LR	csillag kicsi LR
+star sm R	csillag kicsi R
+stickers	matricák
+thermometer	hőmérő
+toyze	toyze
+twitter X	twitter X
+video	videó
+video X	videó X
+wallpapers	hátterek
+wifi	wifi
+wifi off	wifi ki
+wifi on	wifi be
+wigs	parókák
+windows	ablakok
+zazzle	zazzle

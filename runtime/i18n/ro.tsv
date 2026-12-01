@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Zona de joc
+Menu	Meniu
+Direct touch	Atingere directă
+Pou is hungry	Lui Pou îi este foame
+Pou is sick! Give it a health potion	Pou este bolnav! Dă-i o Poțiune de Sănătate
+Pou is sick	Pou este bolnav
+Give it a health potion	Dă-i o Poțiune de Sănătate
+Pou is dirty	Pou este murdar
+Pou is sleepy! Turn off the light	Lui Pou îi este somn! Închide lumina
+Pou is sleepy	Lui Pou îi este somn
+Turn off the light	Închide lumina
+Pou is awake	Pou este treaz
+Kitchen	Bucătărie
+Bathroom	Baie
+Lab	Laborator
+Game Room	Sala de jocuri
+Bedroom	Dormitor
+Hall	Hol
+Room {0}	Camera {0}
+Button	Buton
+Close	Închide
+Back	Înapoi
+Get coins	Ia monede
+Next	Următorul
+Previous	Anteriorul
+Help	Ajutor
+Confirm move	Confirmă mutarea
+Surrender	Renunță
+OK	OK
+Locked	Blocat
+Buy	Cumpără
+Buy for {0} coins	Cumpără cu {0} monede
+Buy for {0}	Cumpără cu {0}
+Reward: {0} coins	Recompensă: {0} monede
+Item {0}	Obiectul {0}
+{0} of {1}	{0} din {1}
+Food	Mâncare
+you have {0}	ai {0}
+Food {0}	Mâncare {0}
+health {0}	sănătate {0}
+fun {0}	distracție {0}
+{0} coins	{0} monede
+Fridge	Frigider
+Double tap to feed Pou	Atinge de două ori ca să-l hrănești pe Pou
+Next food	Mâncarea următoare
+Previous food	Mâncarea anterioară
+Soap	Săpun
+Double tap to wash Pou	Atinge de două ori ca să-l speli pe Pou
+Shower	Duș
+Double tap to rinse Pou	Atinge de două ori ca să-l clătești pe Pou
+Poop	Caca
+Double tap to clean	Atinge de două ori ca să cureți
+Shelf	Raft
+Potion	Poțiune
+Double tap to give it to Pou	Atinge de două ori ca să i-o dai lui Pou
+Next potion	Poțiunea următoare
+Previous potion	Poțiunea anterioară
+Games	Jocuri
+Ball	Minge
+Lamp	Lampă
+Light on	Lumină aprinsă
+Light off	Lumină stinsă
+Closet	Șifonier
+Go outside	Mergi afară
+Microphone	Microfon
+Microphone: {0}	Microfon: {0}
+Previous room: {0}	Camera anterioară: {0}
+Next room: {0}	Camera următoare: {0}
+Shop	Magazin
+Camera	Cameră foto
+sleeping	adormit
+hungry	flămând
+sick	bolnav
+dirty	murdar
+tired	obosit
+bored	plictisit
+happy	fericit
+Status	Status
+Food {0}%	Mâncare {0}%
+Health {0}%	Sănătate {0}%
+Fun {0}%	Distracție {0}%
+Energy {0}%	Energie {0}%
+Level {0}	Nivel {0}
+Pou is {0}	Pou este {0}
+Coins: {0}. Get more	Monede: {0}. Ia mai multe
+Coins: {0}	Monede: {0}
+Get more	Ia mai multe
+Game	Jocul
+Pause	Pauză
+Outside	Afară
+Goal	Gol
+Pool	Biliard
+Time almost up	Timpul aproape a expirat
+Time low	Timp puțin
+Nose up	Botul în sus
+Nose down	Botul în jos
+Fuel very low	Combustibil foarte puțin
+Fuel low	Combustibil puțin
+{0} metres	{0} metri
+middle	mijloc
+left	stânga
+right	dreapta
+far left	complet în stânga
+far right	complet în dreapta
+still	nemișcat
+moving left	se mișcă spre stânga
+moving right	se mișcă spre dreapta
+Streak {0}	Serie {0}
+Target is {0}	Ținta este {0}
+Ring is {0}	Inelul este {0}
+Kick at the target	Șutează spre țintă
+Throw at the ring	Aruncă spre inel
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Imagine CAPTCHA cu litere. Folosește butonul Distribuie de mai jos ca să o citească altă aplicație
+CAPTCHA picture of letters	Imagine CAPTCHA cu litere
+Use the Share button below to have another app read it	Folosește butonul Distribuie de mai jos ca să o citească altă aplicație
+Share the CAPTCHA picture to have it read	Distribuie imaginea CAPTCHA ca să fie citită
+The picture hasn't loaded yet	Imaginea nu s-a încărcat încă
+Please read me the letters in this picture	Te rog citește-mi literele din această imagine
+Have the CAPTCHA read by	Citește CAPTCHA cu
+Couldn't share the picture: {0}	Imaginea nu a putut fi distribuită: {0}
+black	negru
+white	alb
+grey	gri
+pink	roz
+red	roșu
+brown	maro
+orange	portocaliu
+olive	măsliniu
+yellow	galben
+green	verde
+cyan	cyan
+light blue	albastru deschis
+blue	albastru
+purple	mov
+dark pink	roz închis
+dark red	roșu închis
+dark orange	portocaliu închis
+dark yellow	galben închis
+dark green	verde închis
+dark cyan	cyan închis
+dark light blue	albastru deschis închis
+dark blue	albastru închis
+dark purple	mov închis
+dark {0}	{0} închis
+colour {0}	culoarea {0}
+row {0}	rândul {0}
+column {0}	coloana {0}
+row {0}, column {1}	rândul {0}, coloana {1}
+Sad	Trist
+{0} sad left	au mai rămas {0} triști
+Your turn	Rândul tău
+{0} colours	{0} culori
+Your turn. {0} colours	Rândul tău. {0} culori
+listen	ascultă
+Pou is under cup {0} of {1}	Pou este sub paharul {0} din {1}
+Shuffling	Se amestecă
+Which cup	Care pahar
+Cup {0}	Paharul {0}
+group of {0}	grup de {0}
+{0} black	{0} negru
+{0} white	{0} alb
+{0} grey	{0} gri
+{0} pink	{0} roz
+{0} red	{0} roșu
+{0} brown	{0} maro
+{0} orange	{0} portocaliu
+{0} olive	{0} măsliniu
+{0} yellow	{0} galben
+{0} green	{0} verde
+{0} cyan	{0} cyan
+{0} light blue	{0} albastru deschis
+{0} blue	{0} albastru
+{0} purple	{0} mov
+{0} dark pink	{0} roz închis
+{0} dark red	{0} roșu închis
+{0} dark orange	{0} portocaliu închis
+{0} dark yellow	{0} galben închis
+{0} dark green	{0} verde închis
+{0} dark cyan	{0} cyan închis
+{0} dark light blue	{0} albastru deschis închis
+{0} dark blue	{0} albastru închis
+{0} dark purple	{0} mov închis
+{0} colour {1}	{0} culoarea {1}
+card	carte
+Matched {0}	Pereche găsită: {0}
+Hidden	Ascunsă
+Number {0}	Numărul {0}
+selected	selectat
+empty	gol
+given	dat
+notes {0}	notițe {0}
+conflict	conflict
+block {0}	blocul {0}
+you	tu
+opponent	adversar
+Draw path	Desenează traseul
+Draw line	Desenează linia
+Trace word	Trasează cuvântul
+Connect	Conectează
+Draw path through {0} cells	Desenează traseul prin {0} căsuțe
+Draw line through {0} cells	Desenează linia prin {0} căsuțe
+Trace word through {0} cells	Trasează cuvântul prin {0} căsuțe
+Connect through {0} cells	Conectează prin {0} căsuțe
+Removed	Eliminat
+{0} picked	{0} alese
+Removed. {0} picked	Eliminat. {0} alese
+Start	Start
+Not next to the last one	Nu e lângă ultima
+New path started here	Traseu nou început aici
+Not next to the last one. New path started here	Nu e lângă ultima. Traseu nou început aici
+Clear picked cells	Șterge căsuțele alese
+Cleared	Șters
+picked {0}	ales {0}
+picked	ales
+Slide row {0} left	Glisează rândul {0} la stânga
+Slide row {0} right	Glisează rândul {0} la dreapta
+Slide column {0} up	Glisează coloana {0} în sus
+Slide column {0} down	Glisează coloana {0} în jos
+Wait, Pous are falling	Așteaptă, cad Poui
+Picked. Slide buttons are at the top	Ales. Butoanele de glisare sunt sus
+Slide buttons are at the top	Butoanele de glisare sunt sus
+Shuffle, {0} left	Amestecă, au mai rămas {0}
+Shuffle	Amestecă
+{0} Pou	Pou {0}
+{0} line	linie {0}
+Find {0}, spelled {1}	Găsește {0}, se scrie {1}
+Word: {0}, {1}	Cuvânt: {0}, {1}
+{0} touching	{0} alăturați
+tomato	roșie
+water	apă
+broccoli	broccoli
+burger	burger
+cupcake	brioșă
+corn	porumb
+jelly beans	jeleuri
+lollipop	acadea
+colour bomb	bombă de culoare
+striped	cu dungi
+clears row	curăță rândul
+clears column	curăță coloana
+bomb	bombă
+ice over {0}	gheață peste {0}
+double ring	inel dublu
+ring	inel
+coin	monedă
+Rings {0}	Inele {0}
+Lollipops {0}	Acadele {0}
+Swap {0} at {1} with {2} at {3}	Schimbă {0} de la {1} cu {2} de la {3}
+Hint	Indiciu
+Wait, foods are moving	Așteaptă, mâncarea se mișcă
+Shooting {0}, next {1}	Trage {0}, urmează {1}
+Shooting {0}	Trage {0}
+next {0}	urmează {0}
+Pops {0}	Sparge {0}
+off the wall	din perete
+straight up	drept în sus
+{0} degrees left	{0} grade la stânga
+{0} degrees right	{0} grade la dreapta
+{0} away	la {0} distanță
+No {0} balls on the star. Shoot anywhere: aim buttons below	Nicio bilă {0} pe stea. Trage oriunde: butoanele de țintire sunt mai jos
+No {0} balls on the star	Nicio bilă {0} pe stea
+Shoot anywhere	Trage oriunde
+aim buttons below	butoanele de țintire sunt mai jos
+Shoot {0}	Trage {0}
+Wait for the ball	Așteaptă bila
+High throw	Aruncare înaltă
+Medium throw	Aruncare medie
+Low throw	Aruncare joasă
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Ține un deget pe partea de jos a ecranului și glisează-l la stânga și la dreapta; Pou îl urmează
+A tone plays from the side of the next falling food, relative to Pou	Un sunet se aude din partea următoarei mâncări care cade, față de Pou
+slide toward it	glisează spre el
+It turns bright when Pou is right under it	Devine luminos când Pou e exact sub ea
+A harsh pulsing buzz is a bad object about to land on Pou	Un bâzâit aspru și pulsat e un obiect rău care e pe cale să cadă pe Pou
+slide away	glisează în altă parte
+Hold anywhere below the top bar to rise, let go to fall	Ține apăsat oriunde sub bara de sus ca să urci, ridică degetul ca să cazi
+The tone shows where the gap in the clouds is	Sunetul arată unde e spațiul liber dintre nori
+higher pitch means the gap is above Pou, so hold; lower means let go	un sunet mai înalt înseamnă că spațiul e deasupra lui Pou, așa că ține apăsat; mai jos înseamnă ridică degetul
+Keep it at the middle pitch	Ține-l la tonul din mijloc
+It pulses when Pou is close to a cloud	Pulsează când Pou e aproape de un nor
+Tap below the top bar to fly up; Pou falls otherwise	Atinge sub bara de sus ca să zbori în sus; altfel Pou cade
+The tone shows where the gap in the next trees is	Sunetul arată unde e spațiul liber dintre copacii următori
+higher pitch means the gap is above Pou, so tap; lower means wait	un sunet mai înalt înseamnă că spațiul e deasupra lui Pou, așa că atinge; mai jos înseamnă așteaptă
+It pulses near a trunk	Pulsează lângă un trunchi
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Atinge sub bara de sus ca să sari; ține mai mult ca să sari mai sus și mai departe; atinge din nou în aer pentru o săritură dublă
+Ticks speed up as Pou nears the edge of the ledge	Ticăitul se grăbește când Pou se apropie de marginea stâncii
+Jump at the chime	Sari la clinchet
+a high chime means the next ledge is higher, a low chime means lower	un clinchet înalt înseamnă că următoarea stâncă e mai sus, unul jos înseamnă mai jos
+In the air, a pulsing warning means Pou is too low to reach the next ledge	În aer, un avertisment pulsat înseamnă că Pou e prea jos ca să ajungă la următoarea stâncă
+double-jump	săritură dublă
+Swipe up or down below the top bar to change lanes; there are three	Glisează în sus sau în jos sub bara de sus ca să schimbi banda; sunt trei
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Când ceva îți stă în cale, un clinchet din două note care urcă înseamnă glisează în sus, unul care coboară înseamnă glisează în jos
+A deep bell means a pit is coming	Un clopot grav înseamnă că urmează o groapă
+the chime then leads you to the lane with the bridge, or above it	clinchetul te duce apoi pe banda cu podul, sau deasupra lui
+Swipe to clear the next obstacle	Glisează ca să treci de următorul obstacol
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	un clinchet înalt care urcă înseamnă glisează în sus pentru un nor, un clinchet în dreapta înseamnă glisează la dreapta pentru un copac, un clinchet jos care coboară înseamnă glisează în jos pentru un mușuroi
+Wrong swipes cost time	Glisările greșite costă timp
+You play on the left	Joci în stânga
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Ține apăsat sfertul din extrema stângă a ecranului ca să mergi la stânga, următorul sfert ca să mergi la dreapta și jumătatea dreaptă ca să sari
+A tone plays from where the ball will come down, relative to Pou	Un sunet se aude din locul unde va cădea mingea, față de Pou
+move toward it until it is centred and bright	mergi spre el până e centrat și luminos
+Shoot Pous to make groups of 3 or more of the same colour	Trage cu Poui ca să faci grupuri de 3 sau mai mulți de aceeași culoare
+The list shows every place your Pou can land, best first, with how many would pop	Lista arată fiecare loc unde poate ateriza Pou-ul tău, cel mai bun primul, cu câți s-ar sparge
+Double tap one to shoot there	Atinge unul de două ori ca să tragi acolo
+The current and next colour are spoken after each shot	Culoarea curentă și următoarea sunt spuse după fiecare tragere
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Trage cu Poui în steaua care se rotește ca să faci grupuri de 3 sau mai mulți de aceeași culoare; curăță tot din jurul miezului negru
+The list shows balls of your colour you can hit, by direction and group size	Lista arată bilele de culoarea ta pe care le poți lovi, după direcție și mărimea grupului
+Double tap one to shoot at it	Atinge una de două ori ca să tragi în ea
+Don't let the star reach your launcher	Nu lăsa steaua să ajungă la lansatorul tău
+Throw the ball into the hoop on the right	Aruncă mingea în coșul din dreapta
+Choose a high, medium or low throw; each one is aimed at the hoop	Alege o aruncare înaltă, medie sau joasă; fiecare e țintită spre coș
+Clean shots that don't touch the rim score more and give more time	Aruncările curate care nu ating inelul aduc mai multe puncte și mai mult timp
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Înclină telefonul la stânga și la dreapta ca să-l conduci pe Pou în timp ce sare din platformă în platformă
+A tone plays from the side of the next platform	Un sunet se aude din partea următoarei platforme
+tilt toward it until the tone turns bright	înclină spre el până când sunetul devine luminos
+Going off one side brings Pou back on the other	Dacă Pou iese printr-o parte, revine prin cealaltă
+Tilt the phone left and right to dodge the clouds coming up from below	Înclină telefonul la stânga și la dreapta ca să eviți norii care vin de jos
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Când un nor e pe cale să-l lovească pe Pou, un avertisment pulsat se aude din partea în care trebuie să te muți
+tilt that way until it stops	înclină în partea aceea până se oprește
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Înclină telefonul ca să-l rostogolești pe Pou la stânga și la dreapta și să cadă prin golurile fiecărui etaj
+A tone plays from the side of the next gap	Un sunet se aude din partea următorului gol
+A pulsing warning means Pou is getting close to the top of the screen	Un avertisment pulsat înseamnă că Pou se apropie de partea de sus a ecranului
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Atinge de două ori un Pou ca să-l alegi; apoi folosește butoanele de glisare ca să muți rândul sau coloana lui cu un pas
+Rows and columns wrap around	Rândurile și coloanele se continuă pe partea cealaltă
+A move only counts if it lines up 3 or more touching Pous of one colour	O mutare contează doar dacă aliniază 3 sau mai mulți Poui alăturați de aceeași culoare
+Each Pou is labelled with its colour and the size of its group	Fiecare Pou are eticheta cu culoarea lui și mărimea grupului său
+Connect the two Pous of each colour with a line, and fill every square	Unește cei doi Poui de fiecare culoare cu o linie și umple toate căsuțele
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Atinge de două ori un Pou ca să începi, apoi atinge de două ori căsuțele alăturate de-a lungul drumului, terminând pe celălalt Pou de aceeași culoare, și alege Desenează linia
+Squares are labelled with their colour	Căsuțele au eticheta cu culoarea lor
+Pou means an end, line means part of a line	Pou înseamnă un capăt, linie înseamnă o parte dintr-o linie
+Find the word in the grid of letters	Găsește cuvântul în grila de litere
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Atinge de două ori literele lui în ordine, fiecare lângă cea dinainte, sus, jos, stânga sau dreapta, apoi alege Trasează cuvântul
+The word is the first item	Cuvântul este primul element
+Connect two or more touching Pous of the same colour to clear them	Conectează doi sau mai mulți Poui alăturați de aceeași culoare ca să-i elimini
+Double tap them one after another, up, down, left or right, then choose Connect	Atinge-i de două ori unul după altul, sus, jos, stânga sau dreapta, apoi alege Conectează
+End on a Pou you already picked to close a loop	Termină pe un Pou pe care l-ai ales deja ca să închizi o buclă
+that clears every Pou of that colour	asta elimină toți Pouii de acea culoare
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Fiecare Pou are eticheta cu culoarea lui și câți Poui de aceeași culoare îl ating
+Swap two neighbouring foods to make a line of 3 or more of the same food	Schimbă între ele două mâncăruri vecine ca să faci o linie de 3 sau mai multe de același fel
+Double tap one food, then a food next to it	Atinge de două ori o mâncare, apoi una de lângă ea
+Ring levels	Niveluri cu inele
+clear the foods on rings	curăță mâncărurile de pe inele
+Lollipop levels	Niveluri cu acadele
+bring lollipops down to the bottom row	adu acadelele jos pe ultimul rând
+The Hint item names a good swap	Elementul Indiciu numește o mutare bună
+Each time Pou lands, a chime plays on the side to tap	De fiecare dată când Pou aterizează, se aude un clinchet în partea pe care trebuie să atingi
+Left hops one step, right hops two and jumps over water	Stânga sare un pas, dreapta sare doi și peste apă
+A brighter chime means a coin	Un clinchet mai luminos înseamnă o monedă
+Each time Pou lands, a chime plays on the side with a real platform	De fiecare dată când Pou aterizează, se aude un clinchet în partea cu o platformă adevărată
+tap that half of the screen	atinge acea jumătate a ecranului
+A low buzz means neither side is safe	Un bâzâit grav înseamnă că nicio parte nu e sigură
+Swipe through the Pous and double tap the sad ones	Glisează prin Poui și atinge de două ori pe cei triști
+Each is labelled sad or happy	Fiecare are eticheta trist sau fericit
+Tapping a happy Pou costs time	Atingerea unui Pou fericit costă timp
+each colour is spoken as the game plays it	fiecare culoare e spusă pe măsură ce jocul o cântă
+When it says your turn, double tap the colours in the same order	Când spune rândul tău, atinge de două ori culorile în aceeași ordine
+Red is top left, green top right, blue bottom left, yellow bottom right	Roșu e sus în stânga, verde sus în dreapta, albastru jos în stânga, galben jos în dreapta
+Pou hides under a cup and the cups are shuffled	Pou se ascunde sub un pahar și paharele sunt amestecate
+While they move, a tone follows the cup with Pou in it, from left to right	În timp ce se mișcă, un sunet urmează paharul cu Pou, de la stânga la dreapta
+When the tone stops, double tap that cup	Când sunetul se oprește, atinge de două ori acel pahar
+Cups are numbered from the left	Paharele sunt numerotate de la stânga
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Fiecare Pou are eticheta cu culoarea lui și mărimea grupului său de Poui alăturați de aceeași culoare
+Double tap any Pou in a group of 3 or more	Atinge de două ori orice Pou dintr-un grup de 3 sau mai mulți
+Smaller groups cost time	Grupurile mai mici costă timp
+Make all Pous the same colour	Fă toți Pouii de aceeași culoare
+Double tapping a Pou switches it between the two colours	Atingerea de două ori a unui Pou îl schimbă între cele două culori
+The first item says how many of each colour there are	Primul element spune câți sunt din fiecare culoare
+flip the smaller group	întoarce grupul mai mic
+At the start of each level the cards are shown one by one and spoken with their position	La începutul fiecărui nivel, cărțile sunt arătate una câte una și spuse cu poziția lor
+Then double tap two cards to turn them over; matching pairs stay open	Apoi atinge de două ori două cărți ca să le întorci; perechile potrivite rămân deschise
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Mai întâi alege un număr din butoanele de numere de sub tablă, apoi atinge de două ori căsuțele goale ca să-l scrii
+Double tap a cell that has the selected number to erase it	Atinge de două ori o căsuță cu numărul selectat ca să-l ștergi
+Writing a second number into a cell adds a note	Dacă scrii un al doilea număr într-o căsuță, se adaugă o notiță
+Hold the right half of the screen to drive, the left half to reverse	Ține apăsată jumătatea dreaptă a ecranului ca să conduci, jumătatea stângă ca să dai înapoi
+The road tone rises for uphill and falls for downhill	Sunetul drumului urcă la deal și coboară la vale
+A pulsing warning means you are tipping over	Un avertisment pulsat înseamnă că te răstorni
+low on the left means nose up, let go	jos în stânga înseamnă botul în sus, ridică degetul
+High on the right means nose down	Sus în dreapta înseamnă botul în jos
+Chimes are coins, deep bells are fuel	Clinchetele sunt monede, clopotele grave sunt combustibil
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	cont
+account option	opțiune cont
+achievements	trofee
+app ad	reclamă aplicație
+balls	mingi
+beards	barbă
+bluetooth	bluetooth
+bluetooth hidden	bluetooth ascuns
+bluetooth off	bluetooth oprit
+bluetooth on	bluetooth pornit
+body colors	culori
+buy cash	cumpără bani
+buy coin	cumpără monede
+buy locked	cumpărare blocată
+buy star	cumpără stea
+car	mașină
+car colors	culori mașină
+car engine	mecanism
+car models	modele
+car suspensions	suspensii
+car tires	anvelope
+car wheels	roți
+clouds	nori
+coin add	adaugă monede
+coin big	monedă mare
+coin med	monedă medie
+coin tiny	monedă mică
+coin xtiny	monedă foarte mică
+coins 5 tiny	5 monede mici
+crown	coroană
+dirt	murdărie
+doors	uși
+empty slot	loc gol
+energy	energie
+eye colors	culori pt. ochi
+eyeglasses	ochelari de soare
+eyelashes	gene
+eyeliners	contur pt. ochi
+eyeshadows	culori pt. pleoape
+fb	fb
+floaters	flocoane
+flowers	flori
+friends	prieteni
+friends option	opțiune prieteni
+fullness	sațietate
+fun	distracție
+garage	garaj
+garden	grădină
+giromax	giromax
+go home	intră în casă
+goals	goluri
+guestbook	carte de oaspeți
+hats	pălării
+headbands	bentițe
+health	sănătate
+home	acasă
+house	casă
+icon	pictogramă
+insta	insta
+lamps	lămpi
+lang	limbă
+less	mai puțin
+lipsticks	rujuri
+masks	măști
+merchandise	magazin Pou
+minus	minus
+more	mai mult
+mustaches	mustăți
+name option	opțiune nume
+neckwear	gât
+next green	următorul verde
+next naked	următorul fără haine
+off	off
+on	on
+open door	ușă deschisă
+outfits	ținute
+pack	pachet
+password off	parolă oprită
+password on	parolă pornită
+pet	animal
+pet body colors	culori corp animal
+pet feet colors	culori picioare animal
+pet head colors	culori cap animal
+pet kinds	feluri de animale
+pet nose colors	culori nas animal
+phones	telefoane
+photos	poze
+pillows	perne
+playground	loc de joacă
+plus	plus
+pools	piscine
+potions	poțiuni
+pou3d	pou3d
+pou3dx	pou3dx
+prev	anteriorul
+prev naked	anteriorul fără haine
+privacy	confidențialitate
+refresh	reîmprospătează
+remove	elimină
+rename	redenumește
+rename option	opțiune redenumire
+roofs	acoperișuri
+scenes	decoruri
+search	caută
+settings	setări
+shoes	încălțăminte
+showers	dușuri
+skateboard	skateboard
+skateboard deck	placă skateboard
+skateboard wheels	roți skateboard
+soaps	săpunuri
+star	stea
+star L	stea stânga
+star LR	stea stânga și dreapta
+star R	stea dreapta
+star sm L	stea mică stânga
+star sm LR	stea mică stânga și dreapta
+star sm R	stea mică dreapta
+stickers	stickere
+thermometer	termometru
+toyze	toyze
+twitter X	twitter X
+video	video
+video X	video X
+wallpapers	fundale
+wifi	wifi
+wifi off	wifi oprit
+wifi on	wifi pornit
+wigs	peruci
+windows	ferestre
+zazzle	zazzle

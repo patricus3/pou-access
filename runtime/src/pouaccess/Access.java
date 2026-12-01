@@ -67,6 +67,7 @@ final class Access {
     // ---------------------------------------------------------------------------------------------
     void attach(Activity a) {
         activity = a;
+        T.use(a); // speak in the game's language
         Icons.load(a.getAssets());
         View v = (View) Ref.sget("me.pou.app.view.AppView", "r");
         if (v == null || v.getParent() == null) {
@@ -79,7 +80,7 @@ final class Access {
             v.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_YES);
             v.setAccessibilityDelegate(new Delegate());
             v.setOnHoverListener(this::onHover);
-            v.setContentDescription("Pou");
+            v.setContentDescription(T.tr("Pou"));
             addMarker(a);
             Log.i(Init.TAG, "attached to AppView");
         }
@@ -218,7 +219,7 @@ final class Access {
             AccessibilityEvent e = new AccessibilityEvent(AccessibilityEvent.TYPE_ANNOUNCEMENT);
             e.setPackageName(host.getContext().getPackageName());
             e.setClassName(getClass().getName());
-            e.getText().add(text);
+            e.getText().add(T.tr(text));
             am.sendAccessibilityEvent(e);
         });
     }
@@ -255,7 +256,7 @@ final class Access {
             @Override public boolean dispatchHoverEvent(MotionEvent e) { return false; }
         };
         if (id != 0) m.setId(id);
-        m.setContentDescription("Game area");
+        m.setContentDescription(T.tr("Game area"));
         m.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_YES);
         m.setClickable(false);
         m.setFocusable(false);
@@ -346,6 +347,11 @@ final class Access {
                 AccessibilityNodeInfo info = new AccessibilityNodeInfo(host);
                 host.onInitializeAccessibilityNodeInfo(info);
                 info.setContentDescription(null);
+                if (screens != null && screens.scrollable()) {
+                    info.setScrollable(true);
+                    info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_FORWARD);
+                    info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_BACKWARD);
+                }
                 for (Screens.Item it : shown) {
                     Integer vid = idOf(it);
                     if (vid != null) info.addChild(host, vid);
@@ -358,13 +364,14 @@ final class Access {
             info.setParent(host);
             info.setPackageName(host.getContext().getPackageName());
             info.setClassName(it.action != null ? "android.widget.Button" : "android.widget.TextView");
-            info.setText(it.label);
-            if (it.state != null) info.setStateDescription(it.state);
+            info.setText(T.tr(it.label));
+            if (it.state != null) info.setStateDescription(T.tr(it.state));
             info.setHeading(it.heading);
             info.setEnabled(true);
             info.setImportantForAccessibility(true);
             info.setScreenReaderFocusable(true);
             Rect r = screenRect(it.r);
+            if (r.isEmpty() && it.place != null) r = screenRect(it.place); // a list row scrolled out of view
             info.setBoundsInScreen(r);
             info.setVisibleToUser(!r.isEmpty());
             if (it.action != null) {
@@ -383,11 +390,22 @@ final class Access {
         @Override
         public boolean performAction(int id, int action, Bundle args) {
             if (host == null) return false;
-            if (id == View.NO_ID) return host.performAccessibilityAction(action, args);
+            if (id == View.NO_ID) {
+                if ((action == AccessibilityNodeInfo.ACTION_SCROLL_FORWARD || action == AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD)
+                        && screens != null && screens.scrollPage(action == AccessibilityNodeInfo.ACTION_SCROLL_FORWARD)) {
+                    nextRefresh = 0;
+                    return true;
+                }
+                return host.performAccessibilityAction(action, args);
+            }
             Screens.Item it = byId.get(id);
             if (it == null) return false;
             switch (action) {
                 case AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS:
+                    if (it.reveal != null) { // scroll the list so this row is on screen
+                        try { it.reveal.run(); } catch (Throwable e) { Log.w(Init.TAG, "reveal", e); }
+                        nextRefresh = 0;
+                    }
                     if (focused != id) {
                         int old = focused;
                         focused = id;
@@ -435,7 +453,7 @@ final class Access {
         Screens.Item it = byId.get(id);
         if (it != null) {
             e.setClassName(it.action != null ? "android.widget.Button" : "android.widget.TextView");
-            e.getText().add(it.label);
+            e.getText().add(T.tr(it.label));
             if (it.state != null) e.setContentDescription(null);
         }
         parent.requestSendAccessibilityEvent(host, e);

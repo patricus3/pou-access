@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Područje igre
+Menu	Izbornik
+Direct touch	Izravni dodir
+Pou is hungry	Pou je gladan
+Pou is sick! Give it a health potion	Pou je bolestan! Daj mu napitak zdravlja
+Pou is sick	Pou je bolestan
+Give it a health potion	Daj mu napitak zdravlja
+Pou is dirty	Pou je prljav
+Pou is sleepy! Turn off the light	Pou je pospan! Ugasi svjetlo
+Pou is sleepy	Pou je pospan
+Turn off the light	Ugasi svjetlo
+Pou is awake	Pou je budan
+Kitchen	Kuhinja
+Bathroom	Kupaonica
+Lab	Lab
+Game Room	Igraonica
+Bedroom	Spavaća soba
+Hall	Hodnik
+Room {0}	Soba {0}
+Button	Gumb
+Close	Zatvori
+Back	Natrag
+Get coins	Dobij kovanice
+Next	Sljedeće
+Previous	Prethodno
+Help	Pomoć
+Confirm move	Potvrdi potez
+Surrender	Predaj se
+OK	OK
+Locked	Zaključano
+Buy	Kupi
+Buy for {0} coins	Kupi za {0} kovanica
+Buy for {0}	Kupi za {0}
+Reward: {0} coins	Nagrada: {0} kovanica
+Item {0}	Predmet {0}
+{0} of {1}	{0} od {1}
+Food	Hrana
+you have {0}	imaš {0}
+Food {0}	Hrana {0}
+health {0}	zdravlje {0}
+fun {0}	zabava {0}
+{0} coins	{0} kovanica
+Fridge	Hladnjak
+Double tap to feed Pou	Dvaput dodirni da nahraniš Poua
+Next food	Sljedeća hrana
+Previous food	Prethodna hrana
+Soap	Sapun
+Double tap to wash Pou	Dvaput dodirni da opereš Poua
+Shower	Tuš
+Double tap to rinse Pou	Dvaput dodirni da ispereš Poua
+Poop	Kakica
+Double tap to clean	Dvaput dodirni da počistiš
+Shelf	Polica
+Potion	Napitak
+Double tap to give it to Pou	Dvaput dodirni da ga daš Pouu
+Next potion	Sljedeći napitak
+Previous potion	Prethodni napitak
+Games	Igre
+Ball	Lopta
+Lamp	Lampa
+Light on	Svjetlo upaljeno
+Light off	Svjetlo ugašeno
+Closet	Ormar
+Go outside	Izađi van
+Microphone	Mikrofon
+Microphone: {0}	Mikrofon: {0}
+Previous room: {0}	Prethodna soba: {0}
+Next room: {0}	Sljedeća soba: {0}
+Shop	Dućan
+Camera	Kamera
+sleeping	pospan
+hungry	gladan
+sick	bolestan
+dirty	prljav
+tired	umoran
+bored	dosađuje se
+happy	sretan
+Status	Status
+Food {0}%	Hrana {0}%
+Health {0}%	Zdravlje {0}%
+Fun {0}%	Zabava {0}%
+Energy {0}%	Energija {0}%
+Level {0}	Nivo {0}
+Pou is {0}	Pou je {0}
+Coins: {0}. Get more	Kovanice: {0}. Dobij još
+Coins: {0}	Kovanice: {0}
+Get more	Dobij još
+Game	Igra
+Pause	Pauza
+Outside	Vani
+Goal	Gol
+Pool	Bazen
+Time almost up	Vrijeme samo što nije isteklo
+Time low	Malo vremena
+Nose up	Nos gore
+Nose down	Nos dolje
+Fuel very low	Vrlo malo goriva
+Fuel low	Malo goriva
+{0} metres	{0} metara
+middle	u sredini
+left	lijevo
+right	desno
+far left	skroz lijevo
+far right	skroz desno
+still	miruje
+moving left	kreće se lijevo
+moving right	kreće se desno
+Streak {0}	Niz {0}
+Target is {0}	Meta je {0}
+Ring is {0}	Obruč je {0}
+Kick at the target	Šutni u metu
+Throw at the ring	Baci u obruč
+CAPTCHA picture of letters. Use the Share button below to have another app read it	CAPTCHA slika sa slovima. Gumbom Dijeli ispod daj da je pročita druga aplikacija
+CAPTCHA picture of letters	CAPTCHA slika sa slovima
+Use the Share button below to have another app read it	Gumbom Dijeli ispod daj da je pročita druga aplikacija
+Share the CAPTCHA picture to have it read	Podijeli CAPTCHA sliku da ti je netko pročita
+The picture hasn't loaded yet	Slika se još nije učitala
+Please read me the letters in this picture	Molim te, pročitaj mi slova na ovoj slici
+Have the CAPTCHA read by	Daj da CAPTCHA pročita
+Couldn't share the picture: {0}	Slika se nije mogla podijeliti: {0}
+black	crna
+white	bijela
+grey	siva
+pink	ružičasta
+red	crvena
+brown	smeđa
+orange	narančasta
+olive	maslinasta
+yellow	žuta
+green	zelena
+cyan	cijan
+light blue	svijetloplava
+blue	plava
+purple	ljubičasta
+dark pink	tamnoružičasta
+dark red	tamnocrvena
+dark orange	tamnonarančasta
+dark yellow	tamnožuta
+dark green	tamnozelena
+dark cyan	tamni cijan
+dark light blue	tamna svijetloplava
+dark blue	tamnoplava
+dark purple	tamnoljubičasta
+dark {0}	tamna {0}
+colour {0}	boja {0}
+row {0}	redak {0}
+column {0}	stupac {0}
+row {0}, column {1}	redak {0}, stupac {1}
+Sad	Tužan
+{0} sad left	preostalo tužnih: {0}
+Your turn	Ti si na redu
+{0} colours	boja: {0}
+Your turn. {0} colours	Ti si na redu. Boja: {0}
+listen	slušaj
+Pou is under cup {0} of {1}	Pou je ispod šalice {0} od {1}
+Shuffling	Miješanje
+Which cup	Koja šalica
+Cup {0}	Šalica {0}
+group of {0}	skupina {0}
+{0} black	{0} crna
+{0} white	{0} bijela
+{0} grey	{0} siva
+{0} pink	{0} ružičasta
+{0} red	{0} crvena
+{0} brown	{0} smeđa
+{0} orange	{0} narančasta
+{0} olive	{0} maslinasta
+{0} yellow	{0} žuta
+{0} green	{0} zelena
+{0} cyan	{0} cijan
+{0} light blue	{0} svijetloplava
+{0} blue	{0} plava
+{0} purple	{0} ljubičasta
+{0} dark pink	{0} tamnoružičasta
+{0} dark red	{0} tamnocrvena
+{0} dark orange	{0} tamnonarančasta
+{0} dark yellow	{0} tamnožuta
+{0} dark green	{0} tamnozelena
+{0} dark cyan	{0} tamni cijan
+{0} dark light blue	{0} tamna svijetloplava
+{0} dark blue	{0} tamnoplava
+{0} dark purple	{0} tamnoljubičasta
+{0} colour {1}	{0} boja {1}
+card	karta
+Matched {0}	Upareno {0}
+Hidden	Skrivena
+Number {0}	Broj {0}
+selected	odabrano
+empty	prazno
+given	zadano
+notes {0}	bilješke {0}
+conflict	sukob
+block {0}	blok {0}
+you	ti
+opponent	protivnik
+Draw path	Nacrtaj put
+Draw line	Nacrtaj crtu
+Trace word	Prati riječ
+Connect	Spoji
+Draw path through {0} cells	Nacrtaj put kroz polja: {0}
+Draw line through {0} cells	Nacrtaj crtu kroz polja: {0}
+Trace word through {0} cells	Prati riječ kroz polja: {0}
+Connect through {0} cells	Spoji kroz polja: {0}
+Removed	Uklonjeno
+{0} picked	odabrano: {0}
+Removed. {0} picked	Uklonjeno. Odabrano: {0}
+Start	Start
+Not next to the last one	Nije pored posljednjeg
+New path started here	Ovdje je počeo novi put
+Not next to the last one. New path started here	Nije pored posljednjeg. Ovdje je počeo novi put
+Clear picked cells	Poništi odabrana polja
+Cleared	Poništeno
+picked {0}	odabrano {0}
+picked	odabrano
+Slide row {0} left	Pomakni redak {0} lijevo
+Slide row {0} right	Pomakni redak {0} desno
+Slide column {0} up	Pomakni stupac {0} gore
+Slide column {0} down	Pomakni stupac {0} dolje
+Wait, Pous are falling	Čekaj, Pouovi padaju
+Picked. Slide buttons are at the top	Odabrano. Gumbi za pomicanje su na vrhu
+Slide buttons are at the top	Gumbi za pomicanje su na vrhu
+Shuffle, {0} left	Promiješaj, preostalo {0}
+Shuffle	Promiješaj
+{0} Pou	{0} Pou
+{0} line	{0} crta
+Find {0}, spelled {1}	Nađi {0}, sriče se {1}
+Word: {0}, {1}	Riječ: {0}, {1}
+{0} touching	susjednih: {0}
+tomato	rajčica
+water	voda
+broccoli	brokula
+burger	burger
+cupcake	kolačić
+corn	kukuruz
+jelly beans	žele bombone
+lollipop	lizalica
+colour bomb	bomba u boji
+striped	prugasti
+clears row	briše redak
+clears column	briše stupac
+bomb	bomba
+ice over {0}	led preko {0}
+double ring	dvostruki prsten
+ring	prsten
+coin	kovanica
+Rings {0}	Prstenovi {0}
+Lollipops {0}	Lizalice {0}
+Swap {0} at {1} with {2} at {3}	Zamijeni {0} na {1} s {2} na {3}
+Hint	Savjet
+Wait, foods are moving	Čekaj, hrana se pomiče
+Shooting {0}, next {1}	Pucaš {0}, sljedeća {1}
+Shooting {0}	Pucaš {0}
+next {0}	sljedeća {0}
+Pops {0}	Pucanja {0}
+off the wall	od zida
+straight up	ravno gore
+{0} degrees left	{0} stupnjeva lijevo
+{0} degrees right	{0} stupnjeva desno
+{0} away	udaljenost {0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	Na zvijezdi nema loptica boje {0}. Pucaj bilo kamo: gumbi za ciljanje su ispod
+No {0} balls on the star	Na zvijezdi nema loptica boje {0}
+Shoot anywhere	Pucaj bilo kamo
+aim buttons below	gumbi za ciljanje su ispod
+Shoot {0}	Pucaj {0}
+Wait for the ball	Čekaj loptu
+High throw	Visoko bacanje
+Medium throw	Srednje bacanje
+Low throw	Nisko bacanje
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Drži prst na donjem dijelu zaslona i pomiči ga lijevo i desno; Pou ga prati
+A tone plays from the side of the next falling food, relative to Pou	Ton svira sa strane na koju pada sljedeća hrana, u odnosu na Poua
+slide toward it	pomakni se prema njemu
+It turns bright when Pou is right under it	Postaje svjetliji kad je Pou točno ispod njega
+A harsh pulsing buzz is a bad object about to land on Pou	Oštro pulsirajuće zujanje znači da će loš predmet uskoro pasti na Poua
+slide away	makni se
+Hold anywhere below the top bar to rise, let go to fall	Drži bilo gdje ispod gornje trake za uzlet, pusti za pad
+The tone shows where the gap in the clouds is	Ton pokazuje gdje je prolaz u oblacima
+higher pitch means the gap is above Pou, so hold; lower means let go	viši ton znači da je prolaz iznad Poua, pa drži; niži znači pusti
+Keep it at the middle pitch	Drži ton na srednjoj visini
+It pulses when Pou is close to a cloud	Pulsira kad je Pou blizu oblaka
+Tap below the top bar to fly up; Pou falls otherwise	Dodirni ispod gornje trake za let gore; inače Pou pada
+The tone shows where the gap in the next trees is	Ton pokazuje gdje je prolaz u sljedećim stablima
+higher pitch means the gap is above Pou, so tap; lower means wait	viši ton znači da je prolaz iznad Poua, pa dodirni; niži znači čekaj
+It pulses near a trunk	Pulsira blizu debla
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Dodirni ispod gornje trake za skok; drži dulje za viši i dulji skok; dodirni ponovno u zraku za dvostruki skok
+Ticks speed up as Pou nears the edge of the ledge	Kucanje se ubrzava kako se Pou približava rubu litice
+Jump at the chime	Skoči na zvonce
+a high chime means the next ledge is higher, a low chime means lower	visoko zvonce znači da je sljedeća litica viša, nisko znači niža
+In the air, a pulsing warning means Pou is too low to reach the next ledge	U zraku pulsirajuće upozorenje znači da je Pou prenisko da dosegne sljedeću liticu
+double-jump	dvostruki skok
+Swipe up or down below the top bar to change lanes; there are three	Povuci gore ili dolje ispod gornje trake za promjenu traka; ima ih tri
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Kad ti je nešto na putu, uzlazno dvotonsko zvonce znači povuci gore, silazno znači povuci dolje
+A deep bell means a pit is coming	Duboko zvono znači da dolazi rupa
+the chime then leads you to the lane with the bridge, or above it	zvonce te zatim vodi na traku s mostom ili iznad nje
+Swipe to clear the next obstacle	Povuci da svladaš sljedeću prepreku
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	visoko uzlazno zvonce znači povuci gore za oblak, zvonce zdesna znači povuci desno za stablo, nisko silazno zvonce znači povuci dolje za mravinjak
+Wrong swipes cost time	Pogrešna povlačenja koštaju vremena
+You play on the left	Igraš na lijevoj strani
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Drži krajnju lijevu četvrtinu zaslona za kretanje lijevo, sljedeću četvrtinu za kretanje desno, a desnu polovicu za skok
+A tone plays from where the ball will come down, relative to Pou	Ton svira s mjesta gdje će lopta pasti, u odnosu na Poua
+move toward it until it is centred and bright	kreći se prema njemu dok ne bude u sredini i svijetao
+Shoot Pous to make groups of 3 or more of the same colour	Gađaj Pouove da složiš skupine od 3 ili više iste boje
+The list shows every place your Pou can land, best first, with how many would pop	Popis pokazuje svako mjesto gdje tvoj Pou može sletjeti, od najboljeg, i koliko bi ih puklo
+Double tap one to shoot there	Dvaput dodirni stavku da pucaš tamo
+The current and next colour are spoken after each shot	Trenutna i sljedeća boja izgovaraju se nakon svakog hica
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Gađaj Pouove u zvijezdu koja se vrti da složiš skupine od 3 ili više iste boje; očisti sve oko crne jezgre
+The list shows balls of your colour you can hit, by direction and group size	Popis pokazuje loptice tvoje boje koje možeš pogoditi, po smjeru i veličini skupine
+Double tap one to shoot at it	Dvaput dodirni stavku da pucaš u nju
+Don't let the star reach your launcher	Ne daj da zvijezda dosegne tvoj lanser
+Throw the ball into the hoop on the right	Ubaci loptu u koš na desnoj strani
+Choose a high, medium or low throw; each one is aimed at the hoop	Odaberi visoko, srednje ili nisko bacanje; svako je usmjereno u koš
+Clean shots that don't touch the rim score more and give more time	Čisti šutovi koji ne dotaknu obruč donose više bodova i više vremena
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Naginji mobitel lijevo i desno da usmjeravaš Poua dok skače gore s platforme na platformu
+A tone plays from the side of the next platform	Ton svira sa strane sljedeće platforme
+tilt toward it until the tone turns bright	naginji prema njoj dok ton ne postane svjetliji
+Going off one side brings Pou back on the other	Kad Pou izađe s jedne strane, vrati se s druge
+Tilt the phone left and right to dodge the clouds coming up from below	Naginji mobitel lijevo i desno da izbjegavaš oblake koji dolaze odozdo
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Kad oblak samo što ne udari Poua, pulsirajuće upozorenje svira sa strane na koju se trebaš pomaknuti
+tilt that way until it stops	naginji na tu stranu dok ne prestane
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Naginji mobitel da kotrljaš Poua lijevo i desno i propadaš kroz rupe na svakom katu
+A tone plays from the side of the next gap	Ton svira sa strane sljedeće rupe
+A pulsing warning means Pou is getting close to the top of the screen	Pulsirajuće upozorenje znači da se Pou približava vrhu zaslona
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Dvaput dodirni Poua da ga odabereš; zatim gumbima za pomicanje pomakni njegov redak ili stupac za jedno mjesto
+Rows and columns wrap around	Retci i stupci prelaze na drugu stranu
+A move only counts if it lines up 3 or more touching Pous of one colour	Potez se računa samo ako poreda 3 ili više susjednih Pouova iste boje
+Each Pou is labelled with its colour and the size of its group	Svaki Pou ima oznaku s bojom i veličinom svoje skupine
+Connect the two Pous of each colour with a line, and fill every square	Spoji crtom dva Poua svake boje i ispuni svako polje
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Dvaput dodirni Poua za početak, zatim dvaput dodiruj susjedna polja duž puta, završi na drugom Pouu te boje i odaberi Nacrtaj crtu
+Squares are labelled with their colour	Polja imaju oznaku sa svojom bojom
+Pou means an end, line means part of a line	Pou znači kraj, crta znači dio crte
+Find the word in the grid of letters	Nađi riječ u mreži slova
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Dvaput dodiruj njezina slova redom, svako pored prethodnog, gore, dolje, lijevo ili desno, zatim odaberi Prati riječ
+The word is the first item	Riječ je prva stavka
+Connect two or more touching Pous of the same colour to clear them	Spoji dva ili više susjednih Pouova iste boje da ih ukloniš
+Double tap them one after another, up, down, left or right, then choose Connect	Dvaput ih dodiruj jednog za drugim, gore, dolje, lijevo ili desno, zatim odaberi Spoji
+End on a Pou you already picked to close a loop	Završi na Pouu kojeg si već odabrao da zatvoriš petlju
+that clears every Pou of that colour	to uklanja sve Pouove te boje
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Svaki Pou ima oznaku s bojom i brojem susjednih Pouova iste boje
+Swap two neighbouring foods to make a line of 3 or more of the same food	Zamijeni dvije susjedne namirnice da složiš niz od 3 ili više istih namirnica
+Double tap one food, then a food next to it	Dvaput dodirni jednu namirnicu, zatim susjednu
+Ring levels	Nivoi s prstenovima
+clear the foods on rings	očisti hranu na prstenovima
+Lollipop levels	Nivoi s lizalicama
+bring lollipops down to the bottom row	spusti lizalice do donjeg retka
+The Hint item names a good swap	Stavka Savjet navodi dobru zamjenu
+Each time Pou lands, a chime plays on the side to tap	Svaki put kad Pou sleti, zvonce svira na strani koju treba dodirnuti
+Left hops one step, right hops two and jumps over water	Lijevo skače jedan korak, desno dva i preskače vodu
+A brighter chime means a coin	Svjetlije zvonce znači kovanicu
+Each time Pou lands, a chime plays on the side with a real platform	Svaki put kad Pou sleti, zvonce svira na strani s pravom platformom
+tap that half of the screen	dodirni tu polovicu zaslona
+A low buzz means neither side is safe	Nisko zujanje znači da nijedna strana nije sigurna
+Swipe through the Pous and double tap the sad ones	Prelazi prstom kroz Pouove i dvaput dodiruj tužne
+Each is labelled sad or happy	Svaki ima oznaku tužan ili sretan
+Tapping a happy Pou costs time	Dodir sretnog Poua košta vremena
+each colour is spoken as the game plays it	svaka boja se izgovara kad je igra odsvira
+When it says your turn, double tap the colours in the same order	Kad čuješ Ti si na redu, dvaput dodiruj boje istim redoslijedom
+Red is top left, green top right, blue bottom left, yellow bottom right	Crvena je gore lijevo, zelena gore desno, plava dolje lijevo, žuta dolje desno
+Pou hides under a cup and the cups are shuffled	Pou se skriva ispod šalice i šalice se miješaju
+While they move, a tone follows the cup with Pou in it, from left to right	Dok se kreću, ton prati šalicu s Pouom, slijeva nadesno
+When the tone stops, double tap that cup	Kad ton prestane, dvaput dodirni tu šalicu
+Cups are numbered from the left	Šalice su numerirane slijeva
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Svaki Pou ima oznaku s bojom i veličinom svoje skupine susjednih Pouova iste boje
+Double tap any Pou in a group of 3 or more	Dvaput dodirni bilo kojeg Poua u skupini od 3 ili više
+Smaller groups cost time	Manje skupine koštaju vremena
+Make all Pous the same colour	Neka svi Pouovi budu iste boje
+Double tapping a Pou switches it between the two colours	Dvostruki dodir Poua mijenja ga između dvije boje
+The first item says how many of each colour there are	Prva stavka kaže koliko je kojih boja
+flip the smaller group	okreni manju skupinu
+At the start of each level the cards are shown one by one and spoken with their position	Na početku svakog nivoa karte se prikazuju jedna po jedna i izgovaraju s položajem
+Then double tap two cards to turn them over; matching pairs stay open	Zatim dvaput dodirni dvije karte da ih okreneš; parovi koji se podudaraju ostaju otvoreni
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Prvo odaberi broj s gumba za brojeve ispod ploče, zatim dvaput dodiruj prazna polja da ga upišeš
+Double tap a cell that has the selected number to erase it	Dvaput dodirni polje s odabranim brojem da ga obrišeš
+Writing a second number into a cell adds a note	Upisivanje drugog broja u polje dodaje bilješku
+Hold the right half of the screen to drive, the left half to reverse	Drži desnu polovicu zaslona za vožnju, lijevu za vožnju unatrag
+The road tone rises for uphill and falls for downhill	Ton ceste raste uzbrdo i pada nizbrdo
+A pulsing warning means you are tipping over	Pulsirajuće upozorenje znači da se prevrćeš
+low on the left means nose up, let go	nisko lijevo znači nos gore, pusti
+High on the right means nose down	Visoko desno znači nos dolje
+Chimes are coins, deep bells are fuel	Zvonca su kovanice, duboka zvona su gorivo
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	račun
+account option	opcija računa
+achievements	postignuća
+app ad	oglas za aplikaciju
+balls	lopte
+beards	brade
+bluetooth	bluetooth
+bluetooth hidden	bluetooth skriven
+bluetooth off	bluetooth isključen
+bluetooth on	bluetooth uključen
+body colors	boje tijela
+buy cash	kupi novac
+buy coin	kupi kovanice
+buy locked	kupi zaključano
+buy star	kupi zvijezdu
+car	auto
+car colors	boje auta
+car engine	motor auta
+car models	modeli auta
+car suspensions	suspenzije auta
+car tires	gume auta
+car wheels	kotači auta
+clouds	oblaci
+coin add	dodaj kovanice
+coin big	kovanica velika
+coin med	kovanica srednja
+coin tiny	kovanica mala
+coin xtiny	kovanica sićušna
+coins 5 tiny	5 malih kovanica
+crown	kruna
+dirt	prljavština
+doors	vrata
+empty slot	prazno mjesto
+energy	energija
+eye colors	boje očiju
+eyeglasses	naočale
+eyelashes	trepavice
+eyeliners	olovke za oči
+eyeshadows	sjenila
+fb	fb
+floaters	plutače
+flowers	cvijeće
+friends	prijatelji
+friends option	opcija prijatelja
+fullness	sitost
+fun	zabava
+garage	garaža
+garden	vrt
+giromax	giromax
+go home	idi kući
+goals	golovi
+guestbook	knjiga gostiju
+hats	šeširi
+headbands	trake za glavu
+health	zdravlje
+home	dom
+house	kuća
+icon	ikona
+insta	insta
+lamps	lampe
+lang	jezik
+less	manje
+lipsticks	šminke
+masks	maske
+merchandise	trgovačka roba
+minus	minus
+more	više
+mustaches	brkovi
+name option	opcija imena
+neckwear	ogrlice
+next green	sljedeći zeleni
+next naked	sljedeći goli
+off	isključeno
+on	uključeno
+open door	otvori vrata
+outfits	odjeća
+pack	paket
+password off	lozinka isključena
+password on	lozinka uključena
+pet	ljubimac
+pet body colors	boje tijela ljubimca
+pet feet colors	boje nogu ljubimca
+pet head colors	boje glave ljubimca
+pet kinds	vrste ljubimaca
+pet nose colors	boje nosa ljubimca
+phones	telefoni
+photos	slike
+pillows	jastuci
+playground	igralište
+plus	plus
+pools	bazeni
+potions	napitci
+pou3d	pou3d
+pou3dx	pou3dx
+prev	prethodni
+prev naked	prethodni goli
+privacy	privatnost
+refresh	osvježi
+remove	ukloni
+rename	preimenuj
+rename option	opcija preimenovanja
+roofs	krovovi
+scenes	scene
+search	pretraži
+settings	postavke
+shoes	cipele
+showers	glave tuša
+skateboard	skejtbord
+skateboard deck	daska skejtborda
+skateboard wheels	kotačići skejtborda
+soaps	sapuni
+star	zvijezda
+star L	zvijezda L
+star LR	zvijezda LR
+star R	zvijezda R
+star sm L	zvijezda mala L
+star sm LR	zvijezda mala LR
+star sm R	zvijezda mala R
+stickers	naljepnice
+thermometer	termometar
+toyze	toyze
+twitter X	twitter X
+video	video
+video X	video X
+wallpapers	pozadine
+wifi	wifi
+wifi off	wifi isključen
+wifi on	wifi uključen
+wigs	perike
+windows	prozori
+zazzle	zazzle

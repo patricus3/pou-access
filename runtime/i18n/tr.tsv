@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Oyun alanı
+Menu	Menü
+Direct touch	Doğrudan dokunma
+Pou is hungry	Pou aç
+Pou is sick! Give it a health potion	Pou hasta! Ona bir Sağlık İksiri ver
+Pou is sick	Pou hasta
+Give it a health potion	Ona bir Sağlık İksiri ver
+Pou is dirty	Pou kirli
+Pou is sleepy! Turn off the light	Pou uykulu! Işığı kapat
+Pou is sleepy	Pou uykulu
+Turn off the light	Işığı kapat
+Pou is awake	Pou uyandı
+Kitchen	Mutfak
+Bathroom	Banyo
+Lab	Laboratuvar
+Game Room	Oyun Odası
+Bedroom	Yatak Odası
+Hall	Hol
+Room {0}	Oda {0}
+Button	Düğme
+Close	Kapat
+Back	Geri
+Get coins	Para al
+Next	Sonraki
+Previous	Önceki
+Help	Yardım
+Confirm move	Hamleyi onayla
+Surrender	Teslim ol
+OK	Tamam
+Locked	Kilitli
+Buy	Satın al
+Buy for {0} coins	{0} paraya satın al
+Buy for {0}	{0} karşılığında satın al
+Reward: {0} coins	Ödül: {0} para
+Item {0}	Eşya {0}
+{0} of {1}	{0}, toplam {1}
+Food	Yiyecek
+you have {0}	sende {0} var
+Food {0}	Yiyecek {0}
+health {0}	sağlık {0}
+fun {0}	mutluluk {0}
+{0} coins	{0} para
+Fridge	Buzdolabı
+Double tap to feed Pou	Pou'yu beslemek için iki kez dokun
+Next food	Sonraki yiyecek
+Previous food	Önceki yiyecek
+Soap	Sabun
+Double tap to wash Pou	Pou'yu yıkamak için iki kez dokun
+Shower	Duş
+Double tap to rinse Pou	Pou'yu durulamak için iki kez dokun
+Poop	Kaka
+Double tap to clean	Temizlemek için iki kez dokun
+Shelf	Raf
+Potion	İksir
+Double tap to give it to Pou	Pou'ya vermek için iki kez dokun
+Next potion	Sonraki iksir
+Previous potion	Önceki iksir
+Games	Oyunlar
+Ball	Top
+Lamp	Lamba
+Light on	Işık açık
+Light off	Işık kapalı
+Closet	Dolap
+Go outside	Dışarı çık
+Microphone	Mikrofon
+Microphone: {0}	Mikrofon: {0}
+Previous room: {0}	Önceki oda: {0}
+Next room: {0}	Sonraki oda: {0}
+Shop	Dükkan
+Camera	Kamera
+sleeping	uyuyor
+hungry	aç
+sick	hasta
+dirty	kirli
+tired	yorgun
+bored	sıkılmış
+happy	mutlu
+Status	Durum
+Food {0}%	Yiyecek %{0}
+Health {0}%	Sağlık %{0}
+Fun {0}%	Mutluluk %{0}
+Energy {0}%	Enerji %{0}
+Level {0}	Seviye {0}
+Pou is {0}	Pou {0}
+Coins: {0}. Get more	Para: {0}. Daha fazla al
+Coins: {0}	Para: {0}
+Get more	Daha fazla al
+Game	Oyun
+Pause	Duraklat
+Outside	Dışarı
+Goal	Kale
+Pool	Havuz
+Time almost up	Süre bitmek üzere
+Time low	Süre az
+Nose up	Burun yukarı
+Nose down	Burun aşağı
+Fuel very low	Yakıt çok az
+Fuel low	Yakıt az
+{0} metres	{0} metre
+middle	ortada
+left	solda
+right	sağda
+far left	en solda
+far right	en sağda
+still	duruyor
+moving left	sola gidiyor
+moving right	sağa gidiyor
+Streak {0}	Seri {0}
+Target is {0}	Hedef {0}
+Ring is {0}	Çember {0}
+Kick at the target	Hedefe vur
+Throw at the ring	Çembere at
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Harflerden oluşan CAPTCHA resmi. Başka bir uygulamaya okutmak için aşağıdaki Paylaş düğmesini kullan
+CAPTCHA picture of letters	Harflerden oluşan CAPTCHA resmi
+Use the Share button below to have another app read it	Başka bir uygulamaya okutmak için aşağıdaki Paylaş düğmesini kullan
+Share the CAPTCHA picture to have it read	Okutmak için CAPTCHA resmini paylaş
+The picture hasn't loaded yet	Resim henüz yüklenmedi
+Please read me the letters in this picture	Lütfen bu resimdeki harfleri bana oku
+Have the CAPTCHA read by	CAPTCHA'yı şununla okut
+Couldn't share the picture: {0}	Resim paylaşılamadı: {0}
+black	siyah
+white	beyaz
+grey	gri
+pink	pembe
+red	kırmızı
+brown	kahverengi
+orange	turuncu
+olive	zeytin yeşili
+yellow	sarı
+green	yeşil
+cyan	camgöbeği
+light blue	açık mavi
+blue	mavi
+purple	mor
+dark pink	koyu pembe
+dark red	koyu kırmızı
+dark orange	koyu turuncu
+dark yellow	koyu sarı
+dark green	koyu yeşil
+dark cyan	koyu camgöbeği
+dark light blue	koyu açık mavi
+dark blue	koyu mavi
+dark purple	koyu mor
+dark {0}	koyu {0}
+colour {0}	renk {0}
+row {0}	satır {0}
+column {0}	sütun {0}
+row {0}, column {1}	satır {0}, sütun {1}
+Sad	Üzgün
+{0} sad left	{0} üzgün kaldı
+Your turn	Sıra sende
+{0} colours	{0} renk
+Your turn. {0} colours	Sıra sende. {0} renk
+listen	dinle
+Pou is under cup {0} of {1}	Pou {1} bardaktan {0}. bardağın altında
+Shuffling	Karıştırılıyor
+Which cup	Hangi bardak
+Cup {0}	Bardak {0}
+group of {0}	grup: {0}
+{0} black	{0} siyah
+{0} white	{0} beyaz
+{0} grey	{0} gri
+{0} pink	{0} pembe
+{0} red	{0} kırmızı
+{0} brown	{0} kahverengi
+{0} orange	{0} turuncu
+{0} olive	{0} zeytin yeşili
+{0} yellow	{0} sarı
+{0} green	{0} yeşil
+{0} cyan	{0} camgöbeği
+{0} light blue	{0} açık mavi
+{0} blue	{0} mavi
+{0} purple	{0} mor
+{0} dark pink	{0} koyu pembe
+{0} dark red	{0} koyu kırmızı
+{0} dark orange	{0} koyu turuncu
+{0} dark yellow	{0} koyu sarı
+{0} dark green	{0} koyu yeşil
+{0} dark cyan	{0} koyu camgöbeği
+{0} dark light blue	{0} koyu açık mavi
+{0} dark blue	{0} koyu mavi
+{0} dark purple	{0} koyu mor
+{0} colour {1}	{0} renk {1}
+card	kart
+Matched {0}	Eşleşti: {0}
+Hidden	Gizli
+Number {0}	Sayı {0}
+selected	seçili
+empty	boş
+given	verilen
+notes {0}	notlar {0}
+conflict	çakışma
+block {0}	blok {0}
+you	sen
+opponent	rakip
+Draw path	Yol çiz
+Draw line	Çizgi çiz
+Trace word	Kelimeyi izle
+Connect	Bağla
+Draw path through {0} cells	{0} hücreden yol çiz
+Draw line through {0} cells	{0} hücreden çizgi çiz
+Trace word through {0} cells	{0} hücreden kelimeyi izle
+Connect through {0} cells	{0} hücreyi bağla
+Removed	Kaldırıldı
+{0} picked	{0} seçildi
+Removed. {0} picked	Kaldırıldı. {0} seçildi
+Start	Başlangıç
+Not next to the last one	Sonuncunun yanında değil
+New path started here	Burada yeni yol başladı
+Not next to the last one. New path started here	Sonuncunun yanında değil. Burada yeni yol başladı
+Clear picked cells	Seçili hücreleri temizle
+Cleared	Temizlendi
+picked {0}	seçildi {0}
+picked	seçildi
+Slide row {0} left	{0}. satırı sola kaydır
+Slide row {0} right	{0}. satırı sağa kaydır
+Slide column {0} up	{0}. sütunu yukarı kaydır
+Slide column {0} down	{0}. sütunu aşağı kaydır
+Wait, Pous are falling	Bekle, Pou'lar düşüyor
+Picked. Slide buttons are at the top	Seçildi. Kaydırma düğmeleri üstte
+Slide buttons are at the top	Kaydırma düğmeleri üstte
+Shuffle, {0} left	Karıştır, {0} kaldı
+Shuffle	Karıştır
+{0} Pou	{0} Pou
+{0} line	{0} çizgi
+Find {0}, spelled {1}	{0} kelimesini bul, harfleri {1}
+Word: {0}, {1}	Kelime: {0}, {1}
+{0} touching	{0} temas ediyor
+tomato	domates
+water	su
+broccoli	brokoli
+burger	hamburger
+cupcake	kek
+corn	mısır
+jelly beans	jelibon
+lollipop	lolipop
+colour bomb	renk bombası
+striped	çizgili
+clears row	satırı temizler
+clears column	sütunu temizler
+bomb	bomba
+ice over {0}	{0} üzerinde buz
+double ring	çift halka
+ring	halka
+coin	para
+Rings {0}	Halkalar {0}
+Lollipops {0}	Lolipoplar {0}
+Swap {0} at {1} with {2} at {3}	{1} konumundaki {0} ile {3} konumundaki {2} yer değiştir
+Hint	İpucu
+Wait, foods are moving	Bekle, yiyecekler hareket ediyor
+Shooting {0}, next {1}	Atılan {0}, sonraki {1}
+Shooting {0}	Atılan {0}
+next {0}	sonraki {0}
+Pops {0}	Patlayan {0}
+off the wall	duvardan sekerek
+straight up	dümdüz yukarı
+{0} degrees left	{0} derece sola
+{0} degrees right	{0} derece sağa
+{0} away	{0} uzakta
+No {0} balls on the star. Shoot anywhere: aim buttons below	Yıldızda {0} top yok. İstediğin yere at: nişan düğmeleri aşağıda
+No {0} balls on the star	Yıldızda {0} top yok
+Shoot anywhere	İstediğin yere at
+aim buttons below	nişan düğmeleri aşağıda
+Shoot {0}	At: {0}
+Wait for the ball	Topu bekle
+High throw	Yüksek atış
+Medium throw	Orta atış
+Low throw	Alçak atış
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Bir parmağını ekranın alt kısmında tut ve sağa sola kaydır; Pou onu takip eder
+A tone plays from the side of the next falling food, relative to Pou	Düşen bir sonraki yiyeceğin tarafından, Pou'ya göre bir ses çalar
+slide toward it	ona doğru kaydır
+It turns bright when Pou is right under it	Pou tam altına gelince ses parlaklaşır
+A harsh pulsing buzz is a bad object about to land on Pou	Sert, kesik kesik bir vızıltı, Pou'nun üstüne kötü bir şey düşmek üzere demektir
+slide away	uzaklaş
+Hold anywhere below the top bar to rise, let go to fall	Yükselmek için üst çubuğun altında herhangi bir yere basılı tut, düşmek için bırak
+The tone shows where the gap in the clouds is	Ses, bulutlardaki boşluğun nerede olduğunu gösterir
+higher pitch means the gap is above Pou, so hold; lower means let go	daha ince ses boşluğun Pou'nun üstünde olduğu anlamına gelir, basılı tut; daha kalın ses bırak demektir
+Keep it at the middle pitch	Sesi orta tonda tut
+It pulses when Pou is close to a cloud	Pou bir buluta yaklaşınca ses kesik kesik çalar
+Tap below the top bar to fly up; Pou falls otherwise	Uçmak için üst çubuğun altına dokun; yoksa Pou düşer
+The tone shows where the gap in the next trees is	Ses, sonraki ağaçlardaki boşluğun nerede olduğunu gösterir
+higher pitch means the gap is above Pou, so tap; lower means wait	daha ince ses boşluğun Pou'nun üstünde olduğu anlamına gelir, dokun; daha kalın ses bekle demektir
+It pulses near a trunk	Bir gövdeye yaklaşınca ses kesik kesik çalar
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Zıplamak için üst çubuğun altına dokun; daha yükseğe ve uzağa zıplamak için daha uzun basılı tut; havada çift zıplama için tekrar dokun
+Ticks speed up as Pou nears the edge of the ledge	Pou uçurumun kenarına yaklaştıkça tıkırtılar hızlanır
+Jump at the chime	Çan sesiyle zıpla
+a high chime means the next ledge is higher, a low chime means lower	ince çan sonraki uçurumun daha yüksek, kalın çan daha alçak olduğunu gösterir
+In the air, a pulsing warning means Pou is too low to reach the next ledge	Havadayken kesik kesik bir uyarı, Pou'nun sonraki uçuruma ulaşmak için fazla alçakta olduğu anlamına gelir
+double-jump	çift zıplama
+Swipe up or down below the top bar to change lanes; there are three	Şerit değiştirmek için üst çubuğun altında yukarı ya da aşağı kaydır; üç şerit var
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Yolunda bir şey olduğunda, yükselen iki notalı çan yukarı kaydır, alçalan çan aşağı kaydır demektir
+A deep bell means a pit is coming	Derin bir çan sesi çukur geldiğini gösterir
+the chime then leads you to the lane with the bridge, or above it	sonra çan seni köprülü şeride ya da onun üstüne yönlendirir
+Swipe to clear the next obstacle	Sonraki engeli kaldırmak için kaydır
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	ince yükselen çan bulut için yukarı kaydır, sağdan gelen çan ağaç için sağa kaydır, kalın alçalan çan karınca yuvası için aşağı kaydır demektir
+Wrong swipes cost time	Yanlış kaydırmalar zamana mal olur
+You play on the left	Sen soldasın
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Sola gitmek için ekranın en sol çeyreğini, sağa gitmek için yanındaki çeyreği, zıplamak için sağ yarısını basılı tut
+A tone plays from where the ball will come down, relative to Pou	Topun ineceği yerden, Pou'ya göre bir ses çalar
+move toward it until it is centred and bright	ortalanıp parlaklaşana kadar ona doğru git
+Shoot Pous to make groups of 3 or more of the same colour	Aynı renkte 3 veya daha fazla Pou'dan grup yapmak için Pou fırlat
+The list shows every place your Pou can land, best first, with how many would pop	Liste, Pou'nun inebileceği her yeri, en iyiler önce olmak üzere, kaç tanesinin patlayacağıyla gösterir
+Double tap one to shoot there	Oraya atmak için birine iki kez dokun
+The current and next colour are spoken after each shot	Her atıştan sonra şimdiki ve sonraki renk söylenir
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Aynı renkte 3 veya daha fazla Pou'dan grup yapmak için dönen yıldıza Pou fırlat; siyah çekirdeğin etrafındaki her şeyi temizle
+The list shows balls of your colour you can hit, by direction and group size	Liste, vurabileceğin kendi rengindeki topları yön ve grup boyutuyla gösterir
+Double tap one to shoot at it	Ona atmak için birine iki kez dokun
+Don't let the star reach your launcher	Yıldızın fırlatıcına ulaşmasına izin verme
+Throw the ball into the hoop on the right	Topu sağdaki potaya at
+Choose a high, medium or low throw; each one is aimed at the hoop	Yüksek, orta veya alçak atış seç; hepsi potaya nişanlıdır
+Clean shots that don't touch the rim score more and give more time	Çembere değmeyen temiz atışlar daha çok puan ve süre kazandırır
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Pou platformdan platforma zıplarken onu yönlendirmek için telefonu sağa sola eğ
+A tone plays from the side of the next platform	Sonraki platformun tarafından bir ses çalar
+tilt toward it until the tone turns bright	ses parlaklaşana kadar o tarafa eğ
+Going off one side brings Pou back on the other	Bir kenardan çıkan Pou öbür kenardan geri gelir
+Tilt the phone left and right to dodge the clouds coming up from below	Aşağıdan gelen bulutlardan kaçmak için telefonu sağa sola eğ
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Bir bulut Pou'ya çarpmak üzereyken, gitmen gereken taraftan kesik kesik bir uyarı çalar
+tilt that way until it stops	uyarı durana kadar o tarafa eğ
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Pou'yu sağa sola yuvarlamak ve her kattaki boşluklardan düşürmek için telefonu eğ
+A tone plays from the side of the next gap	Sonraki boşluğun tarafından bir ses çalar
+A pulsing warning means Pou is getting close to the top of the screen	Kesik kesik bir uyarı, Pou'nun ekranın tepesine yaklaştığını gösterir
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Seçmek için bir Pou'ya iki kez dokun; sonra kaydırma düğmeleriyle satırını veya sütununu bir adım kaydır
+Rows and columns wrap around	Satırlar ve sütunlar başa döner
+A move only counts if it lines up 3 or more touching Pous of one colour	Bir hamle yalnızca aynı renkte 3 veya daha fazla bitişik Pou'yu sıraya dizerse sayılır
+Each Pou is labelled with its colour and the size of its group	Her Pou rengi ve grubunun boyutuyla etiketlenir
+Connect the two Pous of each colour with a line, and fill every square	Her rengin iki Pou'sunu bir çizgiyle bağla ve tüm kareleri doldur
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Başlamak için bir Pou'ya iki kez dokun, sonra yol boyunca yan yana karelere iki kez dokun, aynı rengin öbür Pou'sunda bitir ve Çizgi çiz'i seç
+Squares are labelled with their colour	Kareler renkleriyle etiketlenir
+Pou means an end, line means part of a line	Pou uç demektir, çizgi çizginin parçası demektir
+Find the word in the grid of letters	Harf tablosunda kelimeyi bul
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Harflerine sırayla iki kez dokun, her biri bir öncekinin yanında olsun: yukarı, aşağı, sol veya sağ; sonra Kelimeyi izle'yi seç
+The word is the first item	Kelime ilk öğedir
+Connect two or more touching Pous of the same colour to clear them	Temizlemek için aynı renkte 2 veya daha fazla bitişik Pou'yu bağla
+Double tap them one after another, up, down, left or right, then choose Connect	Onlara art arda iki kez dokun, yukarı, aşağı, sol veya sağ; sonra Bağla'yı seç
+End on a Pou you already picked to close a loop	Döngü kapatmak için zaten seçtiğin bir Pou'da bitir
+that clears every Pou of that colour	bu, o renkteki bütün Pou'ları temizler
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Her Pou rengi ve ona kaç tane aynı renk Pou'nun temas ettiğiyle etiketlenir
+Swap two neighbouring foods to make a line of 3 or more of the same food	Aynı yiyecekten 3 veya daha fazlasını sıraya dizmek için yan yana iki yiyeceğin yerini değiştir
+Double tap one food, then a food next to it	Bir yiyeceğe, sonra yanındakine iki kez dokun
+Ring levels	Halka seviyeleri
+clear the foods on rings	halkaların üstündeki yiyecekleri temizle
+Lollipop levels	Lolipop seviyeleri
+bring lollipops down to the bottom row	lolipopları en alt satıra indir
+The Hint item names a good swap	İpucu öğesi iyi bir değişim söyler
+Each time Pou lands, a chime plays on the side to tap	Pou her yere indiğinde, dokunman gereken taraftan bir çan çalar
+Left hops one step, right hops two and jumps over water	Sol bir adım zıplar, sağ iki adım zıplar ve suyun üstünden atlar
+A brighter chime means a coin	Daha parlak çan para demektir
+Each time Pou lands, a chime plays on the side with a real platform	Pou her yere indiğinde, gerçek platformun olduğu taraftan bir çan çalar
+tap that half of the screen	ekranın o yarısına dokun
+A low buzz means neither side is safe	Kalın bir vızıltı hiçbir tarafın güvenli olmadığı demektir
+Swipe through the Pous and double tap the sad ones	Pou'lar arasında kaydır ve üzgün olanlara iki kez dokun
+Each is labelled sad or happy	Her biri üzgün veya mutlu olarak etiketlenir
+Tapping a happy Pou costs time	Mutlu bir Pou'ya dokunmak zamana mal olur
+each colour is spoken as the game plays it	oyun her rengi çalarken o renk söylenir
+When it says your turn, double tap the colours in the same order	Sıra sende denince renklere aynı sırayla iki kez dokun
+Red is top left, green top right, blue bottom left, yellow bottom right	Kırmızı sol üstte, yeşil sağ üstte, mavi sol altta, sarı sağ altta
+Pou hides under a cup and the cups are shuffled	Pou bir bardağın altına saklanır ve bardaklar karıştırılır
+While they move, a tone follows the cup with Pou in it, from left to right	Bardaklar hareket ederken bir ses, soldan sağa, içinde Pou olan bardağı takip eder
+When the tone stops, double tap that cup	Ses durunca o bardağa iki kez dokun
+Cups are numbered from the left	Bardaklar soldan numaralanır
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Her Pou rengi ve bitişik aynı renk Pou'lardan oluşan grubunun boyutuyla etiketlenir
+Double tap any Pou in a group of 3 or more	3 veya daha fazla Pou'dan oluşan bir gruptaki herhangi bir Pou'ya iki kez dokun
+Smaller groups cost time	Daha küçük gruplar zamana mal olur
+Make all Pous the same colour	Bütün Pou'ları aynı renk yap
+Double tapping a Pou switches it between the two colours	Bir Pou'ya iki kez dokunmak onu iki renk arasında değiştirir
+The first item says how many of each colour there are	İlk öğe her renkten kaç tane olduğunu söyler
+flip the smaller group	küçük grubu çevir
+At the start of each level the cards are shown one by one and spoken with their position	Her seviyenin başında kartlar tek tek gösterilir ve konumlarıyla söylenir
+Then double tap two cards to turn them over; matching pairs stay open	Sonra çevirmek için iki karta iki kez dokun; eşleşen çiftler açık kalır
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Önce tahtanın altındaki sayı düğmelerinden bir sayı seç, sonra yazmak için boş hücrelere iki kez dokun
+Double tap a cell that has the selected number to erase it	Silmek için seçili sayının olduğu bir hücreye iki kez dokun
+Writing a second number into a cell adds a note	Bir hücreye ikinci bir sayı yazmak not ekler
+Hold the right half of the screen to drive, the left half to reverse	Sürmek için ekranın sağ yarısını, geri gitmek için sol yarısını basılı tut
+The road tone rises for uphill and falls for downhill	Yol sesi yokuş yukarıda yükselir, yokuş aşağıda alçalır
+A pulsing warning means you are tipping over	Kesik kesik bir uyarı devrilmek üzere olduğun demektir
+low on the left means nose up, let go	solda kalın ses burun yukarı demektir, bırak
+High on the right means nose down	Sağda ince ses burun aşağı demektir
+Chimes are coins, deep bells are fuel	Çanlar para, derin çanlar yakıttır
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	hesap
+account option	hesap seçeneği
+achievements	başarılar
+app ad	uygulama reklamı
+balls	toplar
+beards	sakallar
+bluetooth	bluetooth
+bluetooth hidden	bluetooth gizli
+bluetooth off	bluetooth kapalı
+bluetooth on	bluetooth açık
+body colors	vücut renkleri
+buy cash	parayla satın al
+buy coin	para satın al
+buy locked	satın alma kilitli
+buy star	yıldız satın al
+car	araba
+car colors	araba renkleri
+car engine	araba motoru
+car models	araba modelleri
+car suspensions	araba süspansiyonları
+car tires	araba lastikleri
+car wheels	araba tekerlekleri
+clouds	bulutlar
+coin add	para ekle
+coin big	büyük para
+coin med	orta para
+coin tiny	küçük para
+coin xtiny	minik para
+coins 5 tiny	5 küçük para
+crown	kral tacı
+dirt	kir
+doors	kapılar
+empty slot	boş yuva
+energy	enerji
+eye colors	göz renkleri
+eyeglasses	gözlükler
+eyelashes	kirpikler
+eyeliners	göz kalemi
+eyeshadows	göz farı
+fb	fb
+floaters	simitler
+flowers	çiçekler
+friends	arkadaşlar
+friends option	arkadaş seçeneği
+fullness	tokluk
+fun	mutluluk
+garage	garaj
+garden	bahçe
+giromax	giromax
+go home	eve git
+goals	goller
+guestbook	misafir geçmişi
+hats	şapkalar
+headbands	saç bantları
+health	sağlık
+home	ana sayfa
+house	ev
+icon	simge
+insta	insta
+lamps	lambalar
+lang	dil
+less	daha az
+lipsticks	rujlar
+masks	maskeler
+merchandise	satılık eşyalar
+minus	eksi
+more	daha fazla
+mustaches	bıyıklar
+name option	ad seçeneği
+neckwear	boyun takıları
+next green	sonraki yeşil
+next naked	sonraki çıplak
+off	kapalı
+on	açık
+open door	kapıyı aç
+outfits	kıyafetler
+pack	paket
+password off	şifre kapalı
+password on	şifre açık
+pet	evcil hayvan
+pet body colors	evcil hayvan vücut renkleri
+pet feet colors	evcil hayvan ayak renkleri
+pet head colors	evcil hayvan kafa renkleri
+pet kinds	evcil hayvan türleri
+pet nose colors	evcil hayvan burun renkleri
+phones	telefonlar
+photos	fotoğraflar
+pillows	yastıklar
+playground	oyun alanı
+plus	artı
+pools	yüzme havuzları
+potions	iksirler
+pou3d	pou3d
+pou3dx	pou3dx
+prev	önceki
+prev naked	önceki çıplak
+privacy	gizlilik
+refresh	yenile
+remove	kaldır
+rename	yeniden adlandır
+rename option	yeniden adlandırma seçeneği
+roofs	çatılar
+scenes	manzaralar
+search	ara
+settings	ayarlar
+shoes	ayakkabılar
+showers	duş başlıkları
+skateboard	kaykay
+skateboard deck	kaykay tahtası
+skateboard wheels	kaykay tekerlekleri
+soaps	sabunlar
+star	yıldız
+star L	yıldız sol
+star LR	yıldız sol sağ
+star R	yıldız sağ
+star sm L	küçük yıldız sol
+star sm LR	küçük yıldız sol sağ
+star sm R	küçük yıldız sağ
+stickers	çıkartmalar
+thermometer	termometre
+toyze	toyze
+twitter X	twitter X
+video	video
+video X	video X
+wallpapers	duvar kağıtları
+wifi	wifi
+wifi off	wifi kapalı
+wifi on	wifi açık
+wigs	peruklar
+windows	pencereler
+zazzle	zazzle

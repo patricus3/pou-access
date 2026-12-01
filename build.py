@@ -20,8 +20,8 @@ import subprocess
 import sys
 import zipfile
 
-APP_VERSION = '0.1.1'
-VERSION_CODE = 2  # raise with every release
+APP_VERSION = '0.1.2'
+VERSION_CODE = 3  # raise with every release
 MIN_SDK, TARGET_SDK = 29, 34
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -91,15 +91,41 @@ def gen_build_info():
         f.write('package pouaccess;\nfinal class Version { static final String NAME = "%s"; }\n' % APP_VERSION)
     with open(os.path.join(gen, 'live', 'posix', 'pouaccess', 'BuildInfo.java'), 'w') as f:
         f.write('package live.posix.pouaccess;\npublic final class BuildInfo { public static final String VERSION = "%s"; }\n' % APP_VERSION)
+    gen_i18n(gen)
     return gen
+
+
+def gen_i18n(gen):
+    """runtime/i18n/LANG.tsv ("English TAB translation" lines) -> pouaccess/I18nData.java."""
+    d = os.path.join(HERE, 'runtime', 'i18n')
+    langs = {}
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.endswith('.tsv'):
+                with open(os.path.join(d, f), encoding='utf-8') as fh:
+                    lines = [l.rstrip('\r\n') for l in fh if '\t' in l and not l.startswith('#')]
+                langs[f[:-4]] = '\n'.join(lines)
+    out = ['package pouaccess;', 'final class I18nData {', '    private I18nData() {}', '    static String get(String lang) {', '        switch (lang) {']
+    for i, lang in enumerate(langs):
+        out.append('            case %s: return l%d();' % (json.dumps(lang), i))
+    out += ['            default: return null;', '        }', '    }']
+    for i, (lang, text) in enumerate(langs.items()):
+        # string constants must stay under 64 KB each: join chunks at run time
+        chunks = [text[j:j + 8000] for j in range(0, len(text), 8000)] or ['']
+        out.append('    private static String l%d() {' % i)
+        out.append('        return String.join("", new String[]{%s});' % ', '.join(json.dumps(c) for c in chunks))
+        out.append('    }')
+    out.append('}')
+    with open(os.path.join(gen, 'pouaccess', 'I18nData.java'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
 
 
 def runtime():
     gen = gen_build_info()
     classes = fresh(os.path.join(B, 'runtime-classes'))
-    srcs = java_files(os.path.join(HERE, 'runtime', 'src')) + [os.path.join(gen, 'pouaccess', 'Version.java')]
+    srcs = java_files(os.path.join(HERE, 'runtime', 'src')) + [os.path.join(gen, 'pouaccess', f) for f in ('Version.java', 'I18nData.java')]
     print('runtime: javac', len(srcs), 'files')
-    run(['javac', '-nowarn', '--release', '11', '-d', classes, '-cp', ANDROID_JAR] + srcs)
+    run(['javac', '-nowarn', '-encoding', 'UTF-8', '--release', '11', '-d', classes, '-cp', ANDROID_JAR] + srcs)
     out = fresh(os.path.join(B, 'runtime-dex'))
     print('runtime: d8')
     run([os.path.join(BT, 'd8' + BAT), '--release', '--min-api', '24', '--lib', ANDROID_JAR, '--output', out] + class_files(classes))

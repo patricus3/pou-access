@@ -1,0 +1,538 @@
+Pou	Пу
+Game area	Ігрове поле
+Menu	Меню
+Direct touch	Пряме торкання
+Pou is hungry	Пу голодний
+Pou is sick! Give it a health potion	Пу хворий! Дай йому Зілля Здоров'я
+Pou is sick	Пу хворий
+Give it a health potion	Дай йому Зілля Здоров'я
+Pou is dirty	Пу брудний
+Pou is sleepy! Turn off the light	Пу сонний! Вимкни світло
+Pou is sleepy	Пу сонний
+Turn off the light	Вимкни світло
+Pou is awake	Пу прокинувся
+Kitchen	Кухня
+Bathroom	Ванна
+Lab	Лабораторія
+Game Room	Ігрова
+Bedroom	Спальня
+Hall	Передпокій
+Room {0}	Кімната {0}
+Button	Кнопка
+Close	Закрити
+Back	Назад
+Get coins	Отримати монети
+Next	Наступний
+Previous	Попередній
+Help	Допомога
+Confirm move	Підтвердити хід
+Surrender	Здатися
+OK	OK
+Locked	Заблоковано
+Buy	Купити
+Buy for {0} coins	Купити, монет: {0}
+Buy for {0}	Купити за {0}
+Reward: {0} coins	Нагорода, монет: {0}
+Item {0}	Предмет {0}
+{0} of {1}	{0} з {1}
+Food	Їжа
+you have {0}	у тебе: {0}
+Food {0}	Їжа {0}
+health {0}	здоров'я {0}
+fun {0}	радість {0}
+{0} coins	Монети: {0}
+Fridge	Холодильник
+Double tap to feed Pou	Двічі торкнися, щоб нагодувати Пу
+Next food	Наступна їжа
+Previous food	Попередня їжа
+Soap	Мило
+Double tap to wash Pou	Двічі торкнися, щоб помити Пу
+Shower	Душ
+Double tap to rinse Pou	Двічі торкнися, щоб сполоснути Пу
+Poop	Какашка
+Double tap to clean	Двічі торкнися, щоб прибрати
+Shelf	Полиця
+Potion	Зілля
+Double tap to give it to Pou	Двічі торкнися, щоб дати його Пу
+Next potion	Наступне зілля
+Previous potion	Попереднє зілля
+Games	Ігри
+Ball	М'яч
+Lamp	Лампа
+Light on	Світло увімкнено
+Light off	Світло вимкнено
+Closet	Шафа
+Go outside	Вийти надвір
+Microphone	Мікрофон
+Microphone: {0}	Мікрофон: {0}
+Previous room: {0}	Попередня кімната: {0}
+Next room: {0}	Наступна кімната: {0}
+Shop	Магазин
+Camera	Камера
+sleeping	спить
+hungry	голодний
+sick	хворий
+dirty	брудний
+tired	втомлений
+bored	нудьгує
+happy	щасливий
+Status	Стан
+Food {0}%	Їжа {0}%
+Health {0}%	Здоров'я {0}%
+Fun {0}%	Радість {0}%
+Energy {0}%	Енергія {0}%
+Level {0}	Рівень {0}
+Pou is {0}	Пу {0}
+Coins: {0}. Get more	Монети: {0}. Отримати ще
+Coins: {0}	Монети: {0}
+Get more	Отримати ще
+Game	Гра
+Pause	Пауза
+Outside	Надворі
+Goal	Ворота
+Pool	Басейн
+Time almost up	Час майже вийшов
+Time low	Мало часу
+Nose up	Ніс угору
+Nose down	Ніс униз
+Fuel very low	Пального дуже мало
+Fuel low	Мало пального
+{0} metres	{0} м
+middle	посередині
+left	ліворуч
+right	праворуч
+far left	далеко ліворуч
+far right	далеко праворуч
+still	на місці
+moving left	рухається ліворуч
+moving right	рухається праворуч
+Streak {0}	Серія {0}
+Target is {0}	Ціль {0}
+Ring is {0}	Кільце {0}
+Kick at the target	Бий по цілі
+Throw at the ring	Кидай у кільце
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Картинка CAPTCHA з літерами. Натисни кнопку «Поділитися» нижче, щоб її прочитав інший застосунок
+CAPTCHA picture of letters	Картинка CAPTCHA з літерами
+Use the Share button below to have another app read it	Натисни кнопку «Поділитися» нижче, щоб її прочитав інший застосунок
+Share the CAPTCHA picture to have it read	Поділися картинкою CAPTCHA, щоб її прочитали
+The picture hasn't loaded yet	Картинка ще не завантажилася
+Please read me the letters in this picture	Будь ласка, прочитай мені літери на цій картинці
+Have the CAPTCHA read by	Прочитати CAPTCHA за допомогою
+Couldn't share the picture: {0}	Не вдалося поділитися картинкою: {0}
+black	чорний
+white	білий
+grey	сірий
+pink	рожевий
+red	червоний
+brown	коричневий
+orange	помаранчевий
+olive	оливковий
+yellow	жовтий
+green	зелений
+cyan	бірюзовий
+light blue	блакитний
+blue	синій
+purple	фіолетовий
+dark pink	темно-рожевий
+dark red	темно-червоний
+dark orange	темно-помаранчевий
+dark yellow	темно-жовтий
+dark green	темно-зелений
+dark cyan	темно-бірюзовий
+dark light blue	темно-блакитний
+dark blue	темно-синій
+dark purple	темно-фіолетовий
+dark {0}	темний {0}
+colour {0}	колір {0}
+row {0}	рядок {0}
+column {0}	стовпець {0}
+row {0}, column {1}	рядок {0}, стовпець {1}
+Sad	Сумний
+{0} sad left	Сумних залишилося: {0}
+Your turn	Твій хід
+{0} colours	Кольорів: {0}
+Your turn. {0} colours	Твій хід. Кольорів: {0}
+listen	слухай
+Pou is under cup {0} of {1}	Пу під стаканчиком {0} з {1}
+Shuffling	Перемішування
+Which cup	Який стаканчик
+Cup {0}	Стаканчик {0}
+group of {0}	група з {0}
+{0} black	чорних: {0}
+{0} white	білих: {0}
+{0} grey	сірих: {0}
+{0} pink	рожевих: {0}
+{0} red	червоних: {0}
+{0} brown	коричневих: {0}
+{0} orange	помаранчевих: {0}
+{0} olive	оливкових: {0}
+{0} yellow	жовтих: {0}
+{0} green	зелених: {0}
+{0} cyan	бірюзових: {0}
+{0} light blue	блакитних: {0}
+{0} blue	синіх: {0}
+{0} purple	фіолетових: {0}
+{0} dark pink	темно-рожевих: {0}
+{0} dark red	темно-червоних: {0}
+{0} dark orange	темно-помаранчевих: {0}
+{0} dark yellow	темно-жовтих: {0}
+{0} dark green	темно-зелених: {0}
+{0} dark cyan	темно-бірюзових: {0}
+{0} dark light blue	темно-блакитних: {0}
+{0} dark blue	темно-синіх: {0}
+{0} dark purple	темно-фіолетових: {0}
+{0} colour {1}	колір {1}: {0}
+card	картка
+Matched {0}	Збіг: {0}
+Hidden	Приховано
+Number {0}	Число {0}
+selected	вибрано
+empty	порожньо
+given	задано
+notes {0}	нотатки {0}
+conflict	конфлікт
+block {0}	блок {0}
+you	ти
+opponent	суперник
+Draw path	Провести шлях
+Draw line	Провести лінію
+Trace word	Обвести слово
+Connect	З'єднати
+Draw path through {0} cells	Провести шлях, клітинок: {0}
+Draw line through {0} cells	Провести лінію, клітинок: {0}
+Trace word through {0} cells	Обвести слово, клітинок: {0}
+Connect through {0} cells	З'єднати, клітинок: {0}
+Removed	Прибрано
+{0} picked	Вибрано: {0}
+Removed. {0} picked	Прибрано. Вибрано: {0}
+Start	Початок
+Not next to the last one	Не поруч із попередньою
+New path started here	Тут почато новий шлях
+Not next to the last one. New path started here	Не поруч із попередньою. Тут почато новий шлях
+Clear picked cells	Скинути вибрані клітинки
+Cleared	Скинуто
+picked {0}	вибрано {0}
+picked	вибрано
+Slide row {0} left	Зсунути рядок {0} ліворуч
+Slide row {0} right	Зсунути рядок {0} праворуч
+Slide column {0} up	Зсунути стовпець {0} угору
+Slide column {0} down	Зсунути стовпець {0} униз
+Wait, Pous are falling	Зачекай, Пу падають
+Picked. Slide buttons are at the top	Вибрано. Кнопки зсуву вгорі
+Slide buttons are at the top	Кнопки зсуву вгорі
+Shuffle, {0} left	Перемішати, залишилося {0}
+Shuffle	Перемішати
+{0} Pou	{0} Пу
+{0} line	лінія, {0}
+Find {0}, spelled {1}	Знайди {0}, по літерах: {1}
+Word: {0}, {1}	Слово: {0}, {1}
+{0} touching	поруч: {0}
+tomato	помідор
+water	вода
+broccoli	броколі
+burger	бургер
+cupcake	кекс
+corn	кукурудза
+jelly beans	желейні цукерки
+lollipop	льодяник
+colour bomb	кольорова бомба
+striped	смугастий
+clears row	очищає рядок
+clears column	очищає стовпець
+bomb	бомба
+ice over {0}	{0} під льодом
+double ring	подвійне кільце
+ring	кільце
+coin	монета
+Rings {0}	Кільця {0}
+Lollipops {0}	Льодяники {0}
+Swap {0} at {1} with {2} at {3}	Поміняти: {0} ({1}) і {2} ({3})
+Hint	Підказка
+Wait, foods are moving	Зачекай, їжа рухається
+Shooting {0}, next {1}	Стріляєш: {0}, наступний {1}
+Shooting {0}	Стріляєш: {0}
+next {0}	наступний {0}
+Pops {0}	Лусне {0}
+off the wall	від стіни
+straight up	прямо вгору
+{0} degrees left	ліворуч, градусів: {0}
+{0} degrees right	праворуч, градусів: {0}
+{0} away	відстань {0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	На зірці немає куль твого кольору ({0}). Стріляй куди завгодно: кнопки прицілу нижче
+No {0} balls on the star	На зірці немає куль твого кольору ({0})
+Shoot anywhere	Стріляй куди завгодно
+aim buttons below	кнопки прицілу нижче
+Shoot {0}	Постріл: {0}
+Wait for the ball	Чекай на м'яч
+High throw	Високий кидок
+Medium throw	Середній кидок
+Low throw	Низький кидок
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Тримай палець у нижній частині екрана й веди ним ліворуч і праворуч; Пу рухається за ним
+A tone plays from the side of the next falling food, relative to Pou	Звук лунає з того боку, де падає наступна їжа відносно Пу
+slide toward it	рухайся до нього
+It turns bright when Pou is right under it	Звук стає яскравішим, коли Пу просто під їжею
+A harsh pulsing buzz is a bad object about to land on Pou	Різке пульсуюче дзижчання означає, що поганий предмет ось-ось упаде на Пу
+slide away	відійди вбік
+Hold anywhere below the top bar to rise, let go to fall	Тримай палець будь-де нижче верхньої панелі, щоб підніматися, відпусти, щоб падати
+The tone shows where the gap in the clouds is	Звук показує, де просвіт у хмарах
+higher pitch means the gap is above Pou, so hold; lower means let go	вищий тон — просвіт вище за Пу, тримай; нижчий — відпусти
+Keep it at the middle pitch	Тримай тон посередині
+It pulses when Pou is close to a cloud	Звук пульсує, коли Пу близько до хмари
+Tap below the top bar to fly up; Pou falls otherwise	Торкайся нижче верхньої панелі, щоб злітати; інакше Пу падає
+The tone shows where the gap in the next trees is	Звук показує, де просвіт у наступних деревах
+higher pitch means the gap is above Pou, so tap; lower means wait	вищий тон — просвіт вище за Пу, торкайся; нижчий — чекай
+It pulses near a trunk	Звук пульсує біля стовбура
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Торкнися нижче верхньої панелі, щоб стрибнути; тримай довше, щоб стрибнути вище й далі; торкнися ще раз у повітрі для подвійного стрибка
+Ticks speed up as Pou nears the edge of the ledge	Цокання прискорюється, коли Пу наближається до краю уступу
+Jump at the chime	Стрибай на дзвін
+a high chime means the next ledge is higher, a low chime means lower	високий дзвін — наступний уступ вище, низький — нижче
+In the air, a pulsing warning means Pou is too low to reach the next ledge	У повітрі пульсуюче попередження означає, що Пу надто низько, щоб дістати до наступного уступу
+double-jump	подвійний стрибок
+Swipe up or down below the top bar to change lanes; there are three	Проводь угору або вниз нижче верхньої панелі, щоб змінити доріжку; їх три
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Коли щось на шляху, висхідний дзвін із двох нот означає проведи вгору, низхідний — проведи вниз
+A deep bell means a pit is coming	Низький дзвін означає, що попереду яма
+the chime then leads you to the lane with the bridge, or above it	потім дзвін веде тебе на доріжку з мостом або вище неї
+Swipe to clear the next obstacle	Проведи пальцем, щоб прибрати наступну перешкоду
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	високий висхідний дзвін — проведи вгору для хмари, дзвін праворуч — проведи праворуч для дерева, низький низхідний дзвін — проведи вниз для мурашника
+Wrong swipes cost time	Неправильні рухи забирають час
+You play on the left	Ти граєш ліворуч
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Тримай крайню ліву чверть екрана, щоб іти ліворуч, наступну чверть — щоб іти праворуч, а праву половину — щоб стрибати
+A tone plays from where the ball will come down, relative to Pou	Звук лунає звідти, куди впаде м'яч, відносно Пу
+move toward it until it is centred and bright	рухайся до нього, доки він не буде посередині й не стане яскравим
+Shoot Pous to make groups of 3 or more of the same colour	Стріляй Пу, щоб збирати групи з 3 і більше одного кольору
+The list shows every place your Pou can land, best first, with how many would pop	У списку всі місця, куди може потрапити твій Пу, найкращі першими, і скільки лусне
+Double tap one to shoot there	Двічі торкнися місця, щоб вистрілити туди
+The current and next colour are spoken after each shot	Поточний і наступний колір називаються після кожного пострілу
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Стріляй Пу в зірку, що обертається, щоб збирати групи з 3 і більше одного кольору; очисти все навколо чорного ядра
+The list shows balls of your colour you can hit, by direction and group size	У списку кулі твого кольору, у які можна влучити, з напрямком і розміром групи
+Double tap one to shoot at it	Двічі торкнися кулі, щоб вистрілити в неї
+Don't let the star reach your launcher	Не дай зірці дістатися до гармати
+Throw the ball into the hoop on the right	Кинь м'яч у кільце праворуч
+Choose a high, medium or low throw; each one is aimed at the hoop	Вибери високий, середній або низький кидок; кожен націлений у кільце
+Clean shots that don't touch the rim score more and give more time	Чисті кидки без дотику до обода дають більше очок і більше часу
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Нахиляй телефон ліворуч і праворуч, щоб керувати Пу, поки він стрибає з платформи на платформу
+A tone plays from the side of the next platform	Звук лунає з того боку, де наступна платформа
+tilt toward it until the tone turns bright	нахиляй у той бік, доки звук не стане яскравим
+Going off one side brings Pou back on the other	Вийшовши за один край, Пу з'являється з іншого
+Tilt the phone left and right to dodge the clouds coming up from below	Нахиляй телефон ліворуч і праворуч, щоб ухилятися від хмар, що летять знизу
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Коли хмара ось-ось ударить Пу, пульсуюче попередження лунає з того боку, куди треба зсунутися
+tilt that way until it stops	нахиляй туди, доки воно не стихне
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Нахиляй телефон, щоб котити Пу ліворуч і праворуч і провалюватися у просвіти кожного поверху
+A tone plays from the side of the next gap	Звук лунає з того боку, де наступний просвіт
+A pulsing warning means Pou is getting close to the top of the screen	Пульсуюче попередження означає, що Пу наближається до верху екрана
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Двічі торкнися Пу, щоб вибрати його; потім кнопками зсуву пересувай його рядок або стовпець на один крок
+Rows and columns wrap around	Рядки й стовпці замкнені по колу
+A move only counts if it lines up 3 or more touching Pous of one colour	Хід зараховується, лише якщо вишиковує 3 або більше сусідніх Пу одного кольору
+Each Pou is labelled with its colour and the size of its group	У кожного Пу вказано колір і розмір його групи
+Connect the two Pous of each colour with a line, and fill every square	З'єднай лінією два Пу кожного кольору й заповни всі клітинки
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Двічі торкнися Пу, щоб почати, потім двічі торкайся сусідніх клітинок уздовж шляху, закінчи на іншому Пу того ж кольору й вибери «Провести лінію»
+Squares are labelled with their colour	У клітинок вказано їхній колір
+Pou means an end, line means part of a line	Пу — це кінець, лінія — частина лінії
+Find the word in the grid of letters	Знайди слово в сітці літер
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Двічі торкайся його літер по порядку, кожна поруч із попередньою: угору, униз, ліворуч або праворуч, потім вибери «Обвести слово»
+The word is the first item	Слово — перший елемент
+Connect two or more touching Pous of the same colour to clear them	З'єднай два або більше сусідніх Пу одного кольору, щоб прибрати їх
+Double tap them one after another, up, down, left or right, then choose Connect	Двічі торкайся їх один за одним, угору, униз, ліворуч або праворуч, потім вибери «З'єднати»
+End on a Pou you already picked to close a loop	Закінчи на вже вибраному Пу, щоб замкнути петлю
+that clears every Pou of that colour	це прибирає всіх Пу цього кольору
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	У кожного Пу вказано колір і скільки сусідніх Пу того ж кольору
+Swap two neighbouring foods to make a line of 3 or more of the same food	Міняй місцями дві сусідні їжі, щоб скласти лінію з 3 і більше однакових
+Double tap one food, then a food next to it	Двічі торкнися однієї їжі, потім сусідньої
+Ring levels	Рівні з кільцями
+clear the foods on rings	прибери їжу на кільцях
+Lollipop levels	Рівні з льодяниками
+bring lollipops down to the bottom row	опусти льодяники в нижній рядок
+The Hint item names a good swap	Підказка називає вдалий обмін
+Each time Pou lands, a chime plays on the side to tap	Щоразу, коли Пу приземляється, дзвін лунає з того боку, де треба торкнутися
+Left hops one step, right hops two and jumps over water	Ліворуч — стрибок на один крок, праворуч — на два, через воду
+A brighter chime means a coin	Яскравіший дзвін означає монету
+Each time Pou lands, a chime plays on the side with a real platform	Щоразу, коли Пу приземляється, дзвін лунає з того боку, де справжня платформа
+tap that half of the screen	торкнися цієї половини екрана
+A low buzz means neither side is safe	Низьке дзижчання означає, що жоден бік не безпечний
+Swipe through the Pous and double tap the sad ones	Гортай Пу й двічі торкайся сумних
+Each is labelled sad or happy	У кожного вказано: сумний чи щасливий
+Tapping a happy Pou costs time	Торкання щасливого Пу забирає час
+each colour is spoken as the game plays it	кожен колір називається, коли гра його програє
+When it says your turn, double tap the colours in the same order	Коли прозвучить «твій хід», двічі торкайся кольорів у тому ж порядку
+Red is top left, green top right, blue bottom left, yellow bottom right	Червоний ліворуч угорі, зелений праворуч угорі, синій ліворуч унизу, жовтий праворуч унизу
+Pou hides under a cup and the cups are shuffled	Пу ховається під стаканчиком, і стаканчики перемішуються
+While they move, a tone follows the cup with Pou in it, from left to right	Поки вони рухаються, звук стежить за стаканчиком із Пу зліва направо
+When the tone stops, double tap that cup	Коли звук стихне, двічі торкнися цього стаканчика
+Cups are numbered from the left	Стаканчики пронумеровано зліва
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	У кожного Пу вказано колір і розмір його групи сусідніх Пу того ж кольору
+Double tap any Pou in a group of 3 or more	Двічі торкнися будь-якого Пу в групі з 3 і більше
+Smaller groups cost time	Менші групи забирають час
+Make all Pous the same colour	Зроби всіх Пу одного кольору
+Double tapping a Pou switches it between the two colours	Подвійне торкання перемикає Пу між двома кольорами
+The first item says how many of each colour there are	Перший елемент каже, скільки Пу кожного кольору
+flip the smaller group	перевертай меншу групу
+At the start of each level the cards are shown one by one and spoken with their position	На початку кожного рівня картки показуються по одній і називаються з їхньою позицією
+Then double tap two cards to turn them over; matching pairs stay open	Потім двічі торкайся двох карток, щоб перевернути їх; пари, що збіглися, лишаються відкритими
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Спершу вибери число кнопками під полем, потім двічі торкайся порожніх клітинок, щоб вписати його
+Double tap a cell that has the selected number to erase it	Двічі торкнися клітинки з вибраним числом, щоб стерти його
+Writing a second number into a cell adds a note	Друге число в клітинці додається як нотатка
+Hold the right half of the screen to drive, the left half to reverse	Тримай праву половину екрана, щоб їхати, ліву — щоб їхати назад
+The road tone rises for uphill and falls for downhill	Тон дороги підвищується на підйомі й знижується на спуску
+A pulsing warning means you are tipping over	Пульсуюче попередження означає, що ти перекидаєшся
+low on the left means nose up, let go	низький ліворуч означає ніс угору, відпусти
+High on the right means nose down	Високий праворуч означає ніс униз
+Chimes are coins, deep bells are fuel	Дзвін — це монети, низький дзвін — пальне
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	акаунт
+account option	налаштування акаунта
+achievements	досягнення
+app ad	реклама застосунку
+balls	м'ячі
+beards	бороди
+bluetooth	Bluetooth
+bluetooth hidden	Bluetooth прихований
+bluetooth off	Bluetooth вимк
+bluetooth on	Bluetooth увімк
+body colors	кольори тіла
+buy cash	купити за гроші
+buy coin	купити монети
+buy locked	покупку заблоковано
+buy star	купити зірку
+car	авто
+car colors	кольори авто
+car engine	двигун
+car models	моделі авто
+car suspensions	підвіска
+car tires	шини
+car wheels	колеса
+clouds	хмари
+coin add	додати монети
+coin big	велика монета
+coin med	середня монета
+coin tiny	маленька монета
+coin xtiny	крихітна монета
+coins 5 tiny	5 маленьких монет
+crown	корона
+dirt	бруд
+doors	двері
+empty slot	порожній слот
+energy	енергія
+eye colors	кольори очей
+eyeglasses	окуляри
+eyelashes	вії
+eyeliners	підводка
+eyeshadows	тіні для повік
+fb	fb
+floaters	круги
+flowers	квіти
+friends	друзі
+friends option	налаштування друзів
+fullness	ситість
+fun	радість
+garage	гараж
+garden	садок
+giromax	giromax
+go home	додому
+goals	голи
+guestbook	книга гостей
+hats	головні убори
+headbands	пов'язки
+health	здоров'я
+home	головна
+house	будинок
+icon	значок
+insta	insta
+lamps	лампи
+lang	мова
+less	менше
+lipsticks	помади
+masks	маски
+merchandise	сувеніри
+minus	мінус
+more	більше
+mustaches	вуса
+name option	налаштування імені
+neckwear	для шиї
+next green	наступний зелений
+next naked	наступний без одягу
+off	вимк
+on	увімк
+open door	відчинити двері
+outfits	одяг
+pack	набір
+password off	пароль вимк
+password on	пароль увімк
+pet	улюбленець
+pet body colors	кольори тіла улюбленця
+pet feet colors	кольори ніг улюбленця
+pet head colors	кольори голови улюбленця
+pet kinds	види улюбленців
+pet nose colors	кольори носа улюбленця
+phones	телефони
+photos	фото
+pillows	подушки
+playground	ігровий майданчик
+plus	плюс
+pools	басейни
+potions	зілля
+pou3d	pou3d
+pou3dx	pou3dx
+prev	попередній
+prev naked	попередній без одягу
+privacy	приватність
+refresh	оновити
+remove	видалити
+rename	перейменувати
+rename option	налаштування перейменування
+roofs	дахи
+scenes	пейзажі
+search	пошук
+settings	налаштування
+shoes	взуття
+showers	душ
+skateboard	скейтборд
+skateboard deck	дошка скейтборда
+skateboard wheels	колеса скейтборда
+soaps	мила
+star	зірка
+star L	зірка ліворуч
+star LR	зірка ліворуч і праворуч
+star R	зірка праворуч
+star sm L	мала зірка ліворуч
+star sm LR	мала зірка ліворуч і праворуч
+star sm R	мала зірка праворуч
+stickers	наліпки
+thermometer	термометр
+toyze	toyze
+twitter X	twitter X
+video	відео
+video X	відео X
+wallpapers	шпалери
+wifi	wifi
+wifi off	wifi вимк
+wifi on	wifi увімк
+wigs	перуки
+windows	вікна
+zazzle	zazzle

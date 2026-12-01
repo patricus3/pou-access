@@ -43,8 +43,31 @@ public final class Init extends ContentProvider {
         return true;
     }
 
-    @Override public Cursor query(Uri u, String[] p, String s, String[] a, String o) { return null; }
-    @Override public String getType(Uri u) { return null; }
+    // Serves only the CAPTCHA picture the player chose to share (see CaptchaImage), read-only.
+    private java.io.File shared(Uri u) {
+        if (u == null || !CaptchaImage.FILE.equals(u.getLastPathSegment()) || getContext() == null) return null;
+        java.io.File f = CaptchaImage.file(getContext());
+        return f.isFile() ? f : null;
+    }
+
+    @Override
+    public android.os.ParcelFileDescriptor openFile(Uri u, String mode) throws java.io.FileNotFoundException {
+        java.io.File f = shared(u);
+        if (f == null || (mode != null && !mode.equals("r"))) throw new java.io.FileNotFoundException(String.valueOf(u));
+        return android.os.ParcelFileDescriptor.open(f, android.os.ParcelFileDescriptor.MODE_READ_ONLY);
+    }
+
+    @Override
+    public Cursor query(Uri u, String[] p, String s, String[] a, String o) {
+        java.io.File f = shared(u);
+        if (f == null) return null;
+        android.database.MatrixCursor c = new android.database.MatrixCursor(
+                new String[]{android.provider.OpenableColumns.DISPLAY_NAME, android.provider.OpenableColumns.SIZE});
+        c.addRow(new Object[]{CaptchaImage.FILE, f.length()});
+        return c;
+    }
+
+    @Override public String getType(Uri u) { return shared(u) != null ? "image/png" : null; }
     @Override public Uri insert(Uri u, ContentValues v) { return null; }
     @Override public int delete(Uri u, String s, String[] a) { return 0; }
     @Override public int update(Uri u, ContentValues v, String s, String[] a) { return 0; }

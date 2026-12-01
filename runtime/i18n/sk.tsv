@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Herná plocha
+Menu	Menu
+Direct touch	Priamy dotyk
+Pou is hungry	Pou je hladný
+Pou is sick! Give it a health potion	Pou je chorý! Daj mu elixír zdravia
+Pou is sick	Pou je chorý
+Give it a health potion	Daj mu elixír zdravia
+Pou is dirty	Pou je špinavý
+Pou is sleepy! Turn off the light	Pou je ospalý! Zhasni svetlo
+Pou is sleepy	Pou je ospalý
+Turn off the light	Zhasni svetlo
+Pou is awake	Pou je hore
+Kitchen	Kuchyňa
+Bathroom	Kúpeľňa
+Lab	Laboratórium
+Game Room	Hracia miestnosť
+Bedroom	Spálňa
+Hall	Hala
+Room {0}	Miestnosť {0}
+Button	Tlačidlo
+Close	Zavrieť
+Back	Späť
+Get coins	Získaj mince
+Next	Ďalej
+Previous	Predchádzajúce
+Help	Pomoc
+Confirm move	Potvrdiť ťah
+Surrender	Vzdať sa
+OK	OK
+Locked	Zamknuté
+Buy	Kúp
+Buy for {0} coins	Kúp za {0} mincí
+Buy for {0}	Kúp za {0}
+Reward: {0} coins	Odmena: {0} mincí
+Item {0}	Predmet {0}
+{0} of {1}	{0} z {1}
+Food	Jedlo
+you have {0}	máš {0}
+Food {0}	Jedlo {0}
+health {0}	zdravie {0}
+fun {0}	zábava {0}
+{0} coins	{0} mincí
+Fridge	Chladnička
+Double tap to feed Pou	Dvojitým ťuknutím nakŕmiš Poua
+Next food	Ďalšie jedlo
+Previous food	Predchádzajúce jedlo
+Soap	Mydlo
+Double tap to wash Pou	Dvojitým ťuknutím umyješ Poua
+Shower	Sprcha
+Double tap to rinse Pou	Dvojitým ťuknutím opláchneš Poua
+Poop	Kakanec
+Double tap to clean	Dvojitým ťuknutím upraceš
+Shelf	Polica
+Potion	Elixír
+Double tap to give it to Pou	Dvojitým ťuknutím ho dáš Pouovi
+Next potion	Ďalší elixír
+Previous potion	Predchádzajúci elixír
+Games	Hry
+Ball	Lopta
+Lamp	Lampa
+Light on	Svetlo zapnuté
+Light off	Svetlo vypnuté
+Closet	Skriňa
+Go outside	Ísť von
+Microphone	Mikrofón
+Microphone: {0}	Mikrofón: {0}
+Previous room: {0}	Predchádzajúca miestnosť: {0}
+Next room: {0}	Ďalšia miestnosť: {0}
+Shop	Obchod
+Camera	Fotoaparát
+sleeping	spiaci
+hungry	hladný
+sick	chorý
+dirty	špinavý
+tired	unavený
+bored	znudený
+happy	šťastný
+Status	Stav
+Food {0}%	Jedlo {0}%
+Health {0}%	Zdravie {0}%
+Fun {0}%	Zábava {0}%
+Energy {0}%	Energia {0}%
+Level {0}	Úroveň {0}
+Pou is {0}	Pou je {0}
+Coins: {0}. Get more	Mince: {0}. Získaj viac
+Coins: {0}	Mince: {0}
+Get more	Získaj viac
+Game	Hra
+Pause	Pauza
+Outside	Vonku
+Goal	Bránka
+Pool	Bazén
+Time almost up	Čas takmer vypršal
+Time low	Málo času
+Nose up	Nos hore
+Nose down	Nos dole
+Fuel very low	Veľmi málo paliva
+Fuel low	Málo paliva
+{0} metres	{0} metrov
+middle	v strede
+left	vľavo
+right	vpravo
+far left	úplne vľavo
+far right	úplne vpravo
+still	stojí
+moving left	pohyb doľava
+moving right	pohyb doprava
+Streak {0}	Séria {0}
+Target is {0}	Cieľ je {0}
+Ring is {0}	Obruč je {0}
+Kick at the target	Kopni na cieľ
+Throw at the ring	Hoď do obruče
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Obrázok CAPTCHA s písmenami. Tlačidlom Zdieľať nižšie ho nechaj prečítať inou aplikáciou
+CAPTCHA picture of letters	Obrázok CAPTCHA s písmenami
+Use the Share button below to have another app read it	Tlačidlom Zdieľať nižšie ho nechaj prečítať inou aplikáciou
+Share the CAPTCHA picture to have it read	Zdieľaj obrázok CAPTCHA, aby ti ho niekto prečítal
+The picture hasn't loaded yet	Obrázok sa ešte nenačítal
+Please read me the letters in this picture	Prečítaj mi, prosím, písmená na tomto obrázku
+Have the CAPTCHA read by	Nechať CAPTCHA prečítať pomocou
+Couldn't share the picture: {0}	Obrázok sa nepodarilo zdieľať: {0}
+black	čierna
+white	biela
+grey	sivá
+pink	ružová
+red	červená
+brown	hnedá
+orange	oranžová
+olive	olivová
+yellow	žltá
+green	zelená
+cyan	azúrová
+light blue	svetlomodrá
+blue	modrá
+purple	fialová
+dark pink	tmavoružová
+dark red	tmavočervená
+dark orange	tmavooranžová
+dark yellow	tmavožltá
+dark green	tmavozelená
+dark cyan	tmavoazúrová
+dark light blue	tmavá svetlomodrá
+dark blue	tmavomodrá
+dark purple	tmavofialová
+dark {0}	tmavá {0}
+colour {0}	farba {0}
+row {0}	riadok {0}
+column {0}	stĺpec {0}
+row {0}, column {1}	riadok {0}, stĺpec {1}
+Sad	Smutný
+{0} sad left	zostáva smutných: {0}
+Your turn	Si na rade
+{0} colours	farieb: {0}
+Your turn. {0} colours	Si na rade. Farieb: {0}
+listen	počúvaj
+Pou is under cup {0} of {1}	Pou je pod pohárom {0} z {1}
+Shuffling	Miešanie
+Which cup	Ktorý pohár
+Cup {0}	Pohár {0}
+group of {0}	skupina {0}
+{0} black	{0} čierna
+{0} white	{0} biela
+{0} grey	{0} sivá
+{0} pink	{0} ružová
+{0} red	{0} červená
+{0} brown	{0} hnedá
+{0} orange	{0} oranžová
+{0} olive	{0} olivová
+{0} yellow	{0} žltá
+{0} green	{0} zelená
+{0} cyan	{0} azúrová
+{0} light blue	{0} svetlomodrá
+{0} blue	{0} modrá
+{0} purple	{0} fialová
+{0} dark pink	{0} tmavoružová
+{0} dark red	{0} tmavočervená
+{0} dark orange	{0} tmavooranžová
+{0} dark yellow	{0} tmavožltá
+{0} dark green	{0} tmavozelená
+{0} dark cyan	{0} tmavoazúrová
+{0} dark light blue	{0} tmavá svetlomodrá
+{0} dark blue	{0} tmavomodrá
+{0} dark purple	{0} tmavofialová
+{0} colour {1}	{0} farba {1}
+card	karta
+Matched {0}	Spárované {0}
+Hidden	Skrytá
+Number {0}	Číslo {0}
+selected	vybrané
+empty	prázdne
+given	zadané
+notes {0}	poznámky {0}
+conflict	konflikt
+block {0}	blok {0}
+you	ty
+opponent	súper
+Draw path	Nakresliť cestu
+Draw line	Nakresliť čiaru
+Trace word	Obtiahnuť slovo
+Connect	Spojiť
+Draw path through {0} cells	Nakresliť cestu cez políčka: {0}
+Draw line through {0} cells	Nakresliť čiaru cez políčka: {0}
+Trace word through {0} cells	Obtiahnuť slovo cez políčka: {0}
+Connect through {0} cells	Spojiť cez políčka: {0}
+Removed	Odobraté
+{0} picked	vybrané: {0}
+Removed. {0} picked	Odobraté. Vybrané: {0}
+Start	Štart
+Not next to the last one	Nesusedí s posledným
+New path started here	Tu začala nová cesta
+Not next to the last one. New path started here	Nesusedí s posledným. Tu začala nová cesta
+Clear picked cells	Zrušiť vybrané políčka
+Cleared	Zrušené
+picked {0}	vybrané {0}
+picked	vybrané
+Slide row {0} left	Posunúť riadok {0} doľava
+Slide row {0} right	Posunúť riadok {0} doprava
+Slide column {0} up	Posunúť stĺpec {0} hore
+Slide column {0} down	Posunúť stĺpec {0} dole
+Wait, Pous are falling	Počkaj, Pouovia padajú
+Picked. Slide buttons are at the top	Vybrané. Posúvacie tlačidlá sú hore
+Slide buttons are at the top	Posúvacie tlačidlá sú hore
+Shuffle, {0} left	Zamiešať, zostáva {0}
+Shuffle	Zamiešať
+{0} Pou	{0} Pou
+{0} line	{0} čiara
+Find {0}, spelled {1}	Nájdi {0}, hláskuje sa {1}
+Word: {0}, {1}	Slovo: {0}, {1}
+{0} touching	susedných: {0}
+tomato	paradajka
+water	voda
+broccoli	brokolica
+burger	hamburger
+cupcake	košíček
+corn	kukurica
+jelly beans	želé fazuľky
+lollipop	lízanka
+colour bomb	farebná bomba
+striped	pruhovaný
+clears row	vymaže riadok
+clears column	vymaže stĺpec
+bomb	bomba
+ice over {0}	ľad na {0}
+double ring	dvojitý prsteň
+ring	prsteň
+coin	minca
+Rings {0}	Prstene {0}
+Lollipops {0}	Lízanky {0}
+Swap {0} at {1} with {2} at {3}	Vymeniť {0} na {1} s {2} na {3}
+Hint	Nápoveda
+Wait, foods are moving	Počkaj, jedlá sa hýbu
+Shooting {0}, next {1}	Strieľaš {0}, ďalšia {1}
+Shooting {0}	Strieľaš {0}
+next {0}	ďalšia {0}
+Pops {0}	Prasknutia {0}
+off the wall	od steny
+straight up	rovno hore
+{0} degrees left	{0} stupňov vľavo
+{0} degrees right	{0} stupňov vpravo
+{0} away	vzdialenosť {0}
+No {0} balls on the star. Shoot anywhere: aim buttons below	Na hviezde nie sú žiadne loptičky farby {0}. Strieľaj kamkoľvek: tlačidlá na mierenie sú nižšie
+No {0} balls on the star	Na hviezde nie sú žiadne loptičky farby {0}
+Shoot anywhere	Strieľaj kamkoľvek
+aim buttons below	tlačidlá na mierenie sú nižšie
+Shoot {0}	Vystreliť {0}
+Wait for the ball	Počkaj na loptičku
+High throw	Vysoký hod
+Medium throw	Stredný hod
+Low throw	Nízky hod
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Drž prst na spodnej časti obrazovky a posúvaj ho doľava a doprava; Pou ho nasleduje
+A tone plays from the side of the next falling food, relative to Pou	Tón hrá zo strany, kam padá ďalšie jedlo, vzhľadom na Poua
+slide toward it	posuň sa k nemu
+It turns bright when Pou is right under it	Zjasní sa, keď je Pou presne pod ním
+A harsh pulsing buzz is a bad object about to land on Pou	Drsné pulzujúce bzučanie znamená, že na Poua čoskoro dopadne zlý predmet
+slide away	uhni
+Hold anywhere below the top bar to rise, let go to fall	Drž kdekoľvek pod hornou lištou a stúpaš, pusti a padáš
+The tone shows where the gap in the clouds is	Tón ukazuje, kde je medzera v oblakoch
+higher pitch means the gap is above Pou, so hold; lower means let go	vyšší tón znamená, že medzera je nad Pouom, tak drž; nižší znamená pusti
+Keep it at the middle pitch	Udržuj tón v strednej výške
+It pulses when Pou is close to a cloud	Pulzuje, keď je Pou blízko oblaku
+Tap below the top bar to fly up; Pou falls otherwise	Ťukni pod hornou lištou a vyletíš hore; inak Pou padá
+The tone shows where the gap in the next trees is	Tón ukazuje, kde je medzera v ďalších stromoch
+higher pitch means the gap is above Pou, so tap; lower means wait	vyšší tón znamená, že medzera je nad Pouom, tak ťukni; nižší znamená počkaj
+It pulses near a trunk	Pulzuje blízko kmeňa
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Ťukni pod hornou lištou a skočíš; drž dlhšie pre vyšší a dlhší skok; ťukni znova vo vzduchu pre dvojskok
+Ticks speed up as Pou nears the edge of the ledge	Tikanie sa zrýchľuje, ako sa Pou blíži k okraju útesu
+Jump at the chime	Skoč pri zazvonení
+a high chime means the next ledge is higher, a low chime means lower	vysoké zazvonenie znamená, že ďalší útes je vyššie, nízke znamená nižšie
+In the air, a pulsing warning means Pou is too low to reach the next ledge	Pulzujúce varovanie vo vzduchu znamená, že Pou je príliš nízko na ďalší útes
+double-jump	dvojskok
+Swipe up or down below the top bar to change lanes; there are three	Potiahni hore alebo dole pod hornou lištou a zmeníš dráhu; sú tri
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Keď ti niečo stojí v ceste, stúpajúce dvojtónové zazvonenie znamená potiahni hore, klesajúce znamená potiahni dole
+A deep bell means a pit is coming	Hlboký zvon znamená, že sa blíži jama
+the chime then leads you to the lane with the bridge, or above it	zazvonenie ťa potom navedie na dráhu s mostom alebo nad ňu
+Swipe to clear the next obstacle	Potiahnutím prekonaj ďalšiu prekážku
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	vysoké stúpajúce zazvonenie znamená potiahni hore kvôli oblaku, zazvonenie vpravo znamená potiahni doprava kvôli stromu, nízke klesajúce zazvonenie znamená potiahni dole kvôli mravenisku
+Wrong swipes cost time	Nesprávne potiahnutia stoja čas
+You play on the left	Hráš vľavo
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Drž úplne ľavú štvrtinu obrazovky pre pohyb doľava, ďalšiu štvrtinu pre pohyb doprava a pravú polovicu pre skok
+A tone plays from where the ball will come down, relative to Pou	Tón hrá z miesta, kam lopta dopadne, vzhľadom na Poua
+move toward it until it is centred and bright	pohybuj sa k nemu, kým neznie v strede a jasne
+Shoot Pous to make groups of 3 or more of the same colour	Strieľaj Pouov a vytváraj skupiny 3 a viac rovnakej farby
+The list shows every place your Pou can land, best first, with how many would pop	Zoznam ukazuje každé miesto, kam môže tvoj Pou dopadnúť, od najlepšieho, aj koľko ich praskne
+Double tap one to shoot there	Dvojitým ťuknutím na položku tam vystrelíš
+The current and next colour are spoken after each shot	Aktuálna a ďalšia farba sa ohlási po každom výstrele
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Strieľaj Pouov na otáčajúcu sa hviezdu a vytváraj skupiny 3 a viac rovnakej farby; vyčisti všetko okolo čierneho jadra
+The list shows balls of your colour you can hit, by direction and group size	Zoznam ukazuje loptičky tvojej farby, ktoré môžeš zasiahnuť, podľa smeru a veľkosti skupiny
+Double tap one to shoot at it	Dvojitým ťuknutím na položku na ňu vystrelíš
+Don't let the star reach your launcher	Nenechaj hviezdu dosiahnuť tvoj odpaľovač
+Throw the ball into the hoop on the right	Hoď loptu do koša vpravo
+Choose a high, medium or low throw; each one is aimed at the hoop	Vyber vysoký, stredný alebo nízky hod; každý mieri na kôš
+Clean shots that don't touch the rim score more and give more time	Čisté hody, ktoré sa nedotknú obruče, dávajú viac bodov a viac času
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Nakláňaj telefón doľava a doprava a riaď Poua, ako skáče hore z plošiny na plošinu
+A tone plays from the side of the next platform	Tón hrá zo strany ďalšej plošiny
+tilt toward it until the tone turns bright	nakláňaj k nej, kým sa tón nezjasní
+Going off one side brings Pou back on the other	Keď Pou vyjde z jednej strany, vráti sa z druhej
+Tilt the phone left and right to dodge the clouds coming up from below	Nakláňaj telefón doľava a doprava a uhýbaj oblakom, ktoré prichádzajú zdola
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Keď má do Poua naraziť oblak, pulzujúce varovanie hrá zo strany, kam sa máš posunúť
+tilt that way until it stops	nakláňaj tým smerom, kým neprestane
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Nakláňaj telefón, kotúľaj Poua doľava a doprava a prepadávaj medzerami v každom poschodí
+A tone plays from the side of the next gap	Tón hrá zo strany ďalšej medzery
+A pulsing warning means Pou is getting close to the top of the screen	Pulzujúce varovanie znamená, že sa Pou blíži k hornej časti obrazovky
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Dvojitým ťuknutím vyber Poua; potom posúvacími tlačidlami posuň jeho riadok alebo stĺpec o jeden krok
+Rows and columns wrap around	Riadky a stĺpce sa pretáčajú dokola
+A move only counts if it lines up 3 or more touching Pous of one colour	Ťah sa počíta, len ak zoradí 3 alebo viac susediacich Pouov jednej farby
+Each Pou is labelled with its colour and the size of its group	Každý Pou má popis s farbou a veľkosťou svojej skupiny
+Connect the two Pous of each colour with a line, and fill every square	Spoj čiarou dvoch Pouov každej farby a vyplň každé políčko
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Dvojitým ťuknutím začni na Pouovi, potom dvakrát ťukaj na susedné políčka po ceste až k druhému Pouovi tej farby a zvoľ Nakresliť čiaru
+Squares are labelled with their colour	Políčka majú popis so svojou farbou
+Pou means an end, line means part of a line	Pou znamená koniec, čiara znamená časť čiary
+Find the word in the grid of letters	Nájdi slovo v mriežke písmen
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Dvakrát ťukni na jeho písmená v poradí, každé vedľa predchádzajúceho, hore, dole, doľava alebo doprava, potom zvoľ Obtiahnuť slovo
+The word is the first item	Slovo je prvá položka
+Connect two or more touching Pous of the same colour to clear them	Spoj dvoch alebo viac susediacich Pouov rovnakej farby a odstráň ich
+Double tap them one after another, up, down, left or right, then choose Connect	Dvakrát na ne ťukni jeden po druhom, hore, dole, doľava alebo doprava, potom zvoľ Spojiť
+End on a Pou you already picked to close a loop	Skonči na Pouovi, ktorého si už vybral, a uzavri slučku
+that clears every Pou of that colour	to odstráni všetkých Pouov tej farby
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Každý Pou má popis s farbou a počtom susediacich Pouov rovnakej farby
+Swap two neighbouring foods to make a line of 3 or more of the same food	Vymeň dve susedné jedlá a vytvor rad 3 alebo viac rovnakých jedál
+Double tap one food, then a food next to it	Dvakrát ťukni na jedno jedlo, potom na susedné
+Ring levels	Úrovne s prsteňmi
+clear the foods on rings	odstráň jedlá na prsteňoch
+Lollipop levels	Úrovne s lízankami
+bring lollipops down to the bottom row	dostaň lízanky do spodného radu
+The Hint item names a good swap	Položka Nápoveda ukáže dobrú výmenu
+Each time Pou lands, a chime plays on the side to tap	Zakaždým, keď Pou dopadne, zaznie zazvonenie na strane, kam máš ťuknúť
+Left hops one step, right hops two and jumps over water	Vľavo skočí o jeden krok, vpravo o dva a preskočí vodu
+A brighter chime means a coin	Jasnejšie zazvonenie znamená mincu
+Each time Pou lands, a chime plays on the side with a real platform	Zakaždým, keď Pou dopadne, zaznie zazvonenie na strane so skutočnou plošinou
+tap that half of the screen	ťukni na tú polovicu obrazovky
+A low buzz means neither side is safe	Nízke bzučanie znamená, že žiadna strana nie je bezpečná
+Swipe through the Pous and double tap the sad ones	Prechádzaj Pouov potiahnutím a dvakrát ťukaj na smutných
+Each is labelled sad or happy	Každý má popis smutný alebo šťastný
+Tapping a happy Pou costs time	Ťuknutie na šťastného Poua stojí čas
+each colour is spoken as the game plays it	každá farba sa ohlási, keď ju hra zahrá
+When it says your turn, double tap the colours in the same order	Keď zaznie Si na rade, dvakrát ťukaj na farby v rovnakom poradí
+Red is top left, green top right, blue bottom left, yellow bottom right	Červená je vľavo hore, zelená vpravo hore, modrá vľavo dole, žltá vpravo dole
+Pou hides under a cup and the cups are shuffled	Pou sa schová pod pohár a poháre sa zamiešajú
+While they move, a tone follows the cup with Pou in it, from left to right	Počas pohybu tón sleduje pohár s Pouom, zľava doprava
+When the tone stops, double tap that cup	Keď tón prestane, dvakrát ťukni na ten pohár
+Cups are numbered from the left	Poháre sú očíslované zľava
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Každý Pou má popis s farbou a veľkosťou svojej skupiny susediacich Pouov rovnakej farby
+Double tap any Pou in a group of 3 or more	Dvakrát ťukni na ktoréhokoľvek Poua v skupine 3 a viac
+Smaller groups cost time	Menšie skupiny stoja čas
+Make all Pous the same colour	Urob všetkých Pouov rovnakej farby
+Double tapping a Pou switches it between the two colours	Dvojité ťuknutie prepne Poua medzi dvoma farbami
+The first item says how many of each colour there are	Prvá položka hovorí, koľko je ktorej farby
+flip the smaller group	prepni menšiu skupinu
+At the start of each level the cards are shown one by one and spoken with their position	Na začiatku každej úrovne sa karty ukážu jedna po druhej a ohlásia sa s pozíciou
+Then double tap two cards to turn them over; matching pairs stay open	Potom dvakrát ťukni na dve karty a otoč ich; zhodné páry zostanú otočené
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Najprv vyber číslo z číselných tlačidiel pod plochou, potom dvakrát ťukaj na prázdne políčka a zapíš ho
+Double tap a cell that has the selected number to erase it	Dvojitým ťuknutím na políčko s vybraným číslom ho vymažeš
+Writing a second number into a cell adds a note	Zapísanie druhého čísla do políčka pridá poznámku
+Hold the right half of the screen to drive, the left half to reverse	Drž pravú polovicu obrazovky na jazdu, ľavú na cúvanie
+The road tone rises for uphill and falls for downhill	Tón cesty stúpa do kopca a klesá z kopca
+A pulsing warning means you are tipping over	Pulzujúce varovanie znamená, že sa prevraciaš
+low on the left means nose up, let go	nízko vľavo znamená nos hore, pusti
+High on the right means nose down	Vysoko vpravo znamená nos dole
+Chimes are coins, deep bells are fuel	Zazvonenia sú mince, hlboké zvony sú palivo
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	účet
+account option	možnosť účtu
+achievements	úspechy
+app ad	reklama na aplikáciu
+balls	lopty
+beards	brady
+bluetooth	bluetooth
+bluetooth hidden	bluetooth skryté
+bluetooth off	bluetooth vypnuté
+bluetooth on	bluetooth zapnuté
+body colors	farby tela
+buy cash	kúpiť peniaze
+buy coin	kúpiť mince
+buy locked	kúpiť zamknuté
+buy star	kúpiť hviezdu
+car	auto
+car colors	farby auta
+car engine	motor auta
+car models	modely áut
+car suspensions	zavesenia auta
+car tires	gumy auta
+car wheels	kolesá auta
+clouds	oblaky
+coin add	pridať mince
+coin big	minca veľká
+coin med	minca stredná
+coin tiny	minca malá
+coin xtiny	minca veľmi malá
+coins 5 tiny	5 malých mincí
+crown	koruna
+dirt	špina
+doors	dvere
+empty slot	prázdne miesto
+energy	energia
+eye colors	farby očí
+eyeglasses	okuliare
+eyelashes	mihalnice
+eyeliners	očné linky
+eyeshadows	očné tiene
+fb	fb
+floaters	nafukovačky
+flowers	kvety
+friends	kamaráti
+friends option	možnosť kamarátov
+fullness	sýtosť
+fun	zábava
+garage	garáž
+garden	záhrada
+giromax	giromax
+go home	choď domov
+goals	bránky
+guestbook	kniha návštev
+hats	klobúky
+headbands	čelenky
+health	zdravie
+home	domov
+house	dom
+icon	ikona
+insta	insta
+lamps	lampy
+lang	jazyk
+less	menej
+lipsticks	rúže
+masks	masky
+merchandise	obchod Pou
+minus	mínus
+more	viac
+mustaches	fúzy
+name option	možnosť mena
+neckwear	okolo krku
+next green	ďalší zelený
+next naked	ďalší nahý
+off	vypnuté
+on	zapnuté
+open door	otvoriť dvere
+outfits	oblečenie
+pack	balíček
+password off	heslo vypnuté
+password on	heslo zapnuté
+pet	zvieratko
+pet body colors	farby tela zvieratka
+pet feet colors	farby nôh zvieratka
+pet head colors	farby hlavy zvieratka
+pet kinds	druhy zvieratiek
+pet nose colors	farby nosa zvieratka
+phones	telefóny
+photos	fotky
+pillows	vankúše
+playground	ihrisko
+plus	plus
+pools	bazény
+potions	elixíry
+pou3d	pou3d
+pou3dx	pou3dx
+prev	predchádzajúci
+prev naked	predchádzajúci nahý
+privacy	súkromie
+refresh	obnoviť
+remove	odstrániť
+rename	premenovať
+rename option	možnosť premenovania
+roofs	strechy
+scenes	scény
+search	hľadať
+settings	nastavenia
+shoes	topánky
+showers	sprchy
+skateboard	skateboard
+skateboard deck	doska skateboardu
+skateboard wheels	kolieska skateboardu
+soaps	mydlá
+star	hviezda
+star L	hviezda L
+star LR	hviezda LR
+star R	hviezda R
+star sm L	hviezda malá L
+star sm LR	hviezda malá LR
+star sm R	hviezda malá R
+stickers	nálepky
+thermometer	teplomer
+toyze	toyze
+twitter X	twitter X
+video	video
+video X	video X
+wallpapers	tapety
+wifi	wifi
+wifi off	wifi vypnuté
+wifi on	wifi zapnuté
+wigs	parochne
+windows	okná
+zazzle	zazzle

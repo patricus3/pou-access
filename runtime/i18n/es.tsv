@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Área de juego
+Menu	Menú
+Direct touch	Toque directo
+Pou is hungry	Pou tiene hambre
+Pou is sick! Give it a health potion	¡Pou está enfermo! Dale una poción de salud
+Pou is sick	Pou está enfermo
+Give it a health potion	Dale una poción de salud
+Pou is dirty	Pou está sucio
+Pou is sleepy! Turn off the light	¡Pou tiene sueño! Apaga la luz
+Pou is sleepy	Pou tiene sueño
+Turn off the light	Apaga la luz
+Pou is awake	Pou está despierto
+Kitchen	Cocina
+Bathroom	Baño
+Lab	Laboratorio
+Game Room	Cuarto de juegos
+Bedroom	Dormitorio
+Hall	Pasillo
+Room {0}	Habitación {0}
+Button	Botón
+Close	Cerrar
+Back	Atrás
+Get coins	Conseguir monedas
+Next	Siguiente
+Previous	Anterior
+Help	Ayuda
+Confirm move	Confirmar movimiento
+Surrender	Rendirse
+OK	Aceptar
+Locked	Bloqueado
+Buy	Comprar
+Buy for {0} coins	Comprar por {0} monedas
+Buy for {0}	Comprar por {0}
+Reward: {0} coins	Recompensa: {0} monedas
+Item {0}	Objeto {0}
+{0} of {1}	{0} de {1}
+Food	Comida
+you have {0}	tienes {0}
+Food {0}	Comida {0}
+health {0}	salud {0}
+fun {0}	diversión {0}
+{0} coins	{0} monedas
+Fridge	Nevera
+Double tap to feed Pou	Toca dos veces para alimentar a Pou
+Next food	Comida siguiente
+Previous food	Comida anterior
+Soap	Jabón
+Double tap to wash Pou	Toca dos veces para lavar a Pou
+Shower	Ducha
+Double tap to rinse Pou	Toca dos veces para aclarar a Pou
+Poop	Caca
+Double tap to clean	Toca dos veces para limpiar
+Shelf	Estante
+Potion	Poción
+Double tap to give it to Pou	Toca dos veces para dársela a Pou
+Next potion	Poción siguiente
+Previous potion	Poción anterior
+Games	Juegos
+Ball	Pelota
+Lamp	Lámpara
+Light on	Luz encendida
+Light off	Luz apagada
+Closet	Armario
+Go outside	Ir afuera
+Microphone	Micrófono
+Microphone: {0}	Micrófono: {0}
+Previous room: {0}	Habitación anterior: {0}
+Next room: {0}	Habitación siguiente: {0}
+Shop	Tienda
+Camera	Cámara
+sleeping	durmiendo
+hungry	hambriento
+sick	enfermo
+dirty	sucio
+tired	cansado
+bored	aburrido
+happy	feliz
+Status	Estado
+Food {0}%	Comida {0}%
+Health {0}%	Salud {0}%
+Fun {0}%	Diversión {0}%
+Energy {0}%	Energía {0}%
+Level {0}	Nivel {0}
+Pou is {0}	Pou está {0}
+Coins: {0}. Get more	Monedas: {0}. Consigue más
+Coins: {0}	Monedas: {0}
+Get more	Consigue más
+Game	Juego
+Pause	Pausa
+Outside	Afuera
+Goal	Arco
+Pool	Piscina
+Time almost up	Casi se acaba el tiempo
+Time low	Queda poco tiempo
+Nose up	Morro arriba
+Nose down	Morro abajo
+Fuel very low	Combustible muy bajo
+Fuel low	Combustible bajo
+{0} metres	{0} metros
+middle	centro
+left	izquierda
+right	derecha
+far left	muy a la izquierda
+far right	muy a la derecha
+still	quieto
+moving left	moviéndose a la izquierda
+moving right	moviéndose a la derecha
+Streak {0}	Racha {0}
+Target is {0}	Objetivo: {0}
+Ring is {0}	Aro: {0}
+Kick at the target	Chuta hacia el objetivo
+Throw at the ring	Lanza al aro
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Imagen CAPTCHA con letras. Usa el botón Compartir de abajo para que otra app la lea
+CAPTCHA picture of letters	Imagen CAPTCHA con letras
+Use the Share button below to have another app read it	Usa el botón Compartir de abajo para que otra app la lea
+Share the CAPTCHA picture to have it read	Comparte la imagen CAPTCHA para que te la lean
+The picture hasn't loaded yet	La imagen aún no se ha cargado
+Please read me the letters in this picture	Por favor, léeme las letras de esta imagen
+Have the CAPTCHA read by	Leer el CAPTCHA con
+Couldn't share the picture: {0}	No se pudo compartir la imagen: {0}
+black	negro
+white	blanco
+grey	gris
+pink	rosa
+red	rojo
+brown	marrón
+orange	naranja
+olive	oliva
+yellow	amarillo
+green	verde
+cyan	cian
+light blue	celeste
+blue	azul
+purple	morado
+dark pink	rosa oscuro
+dark red	rojo oscuro
+dark orange	naranja oscuro
+dark yellow	amarillo oscuro
+dark green	verde oscuro
+dark cyan	cian oscuro
+dark light blue	celeste oscuro
+dark blue	azul oscuro
+dark purple	morado oscuro
+dark {0}	{0} oscuro
+colour {0}	color {0}
+row {0}	fila {0}
+column {0}	columna {0}
+row {0}, column {1}	fila {0}, columna {1}
+Sad	Triste
+{0} sad left	quedan {0} tristes
+Your turn	Tu turno
+{0} colours	{0} colores
+Your turn. {0} colours	Tu turno. {0} colores
+listen	escucha
+Pou is under cup {0} of {1}	Pou está bajo el vaso {0} de {1}
+Shuffling	Mezclando
+Which cup	Elige un vaso
+Cup {0}	Vaso {0}
+group of {0}	grupo de {0}
+{0} black	{0} negro
+{0} white	{0} blanco
+{0} grey	{0} gris
+{0} pink	{0} rosa
+{0} red	{0} rojo
+{0} brown	{0} marrón
+{0} orange	{0} naranja
+{0} olive	{0} oliva
+{0} yellow	{0} amarillo
+{0} green	{0} verde
+{0} cyan	{0} cian
+{0} light blue	{0} celeste
+{0} blue	{0} azul
+{0} purple	{0} morado
+{0} dark pink	{0} rosa oscuro
+{0} dark red	{0} rojo oscuro
+{0} dark orange	{0} naranja oscuro
+{0} dark yellow	{0} amarillo oscuro
+{0} dark green	{0} verde oscuro
+{0} dark cyan	{0} cian oscuro
+{0} dark light blue	{0} celeste oscuro
+{0} dark blue	{0} azul oscuro
+{0} dark purple	{0} morado oscuro
+{0} colour {1}	{0} color {1}
+card	carta
+Matched {0}	Emparejada {0}
+Hidden	Oculta
+Number {0}	Número {0}
+selected	seleccionado
+empty	vacía
+given	fija
+notes {0}	notas {0}
+conflict	conflicto
+block {0}	bloque {0}
+you	tú
+opponent	rival
+Draw path	Dibujar camino
+Draw line	Dibujar línea
+Trace word	Trazar palabra
+Connect	Conectar
+Draw path through {0} cells	Dibujar camino por {0} casillas
+Draw line through {0} cells	Dibujar línea por {0} casillas
+Trace word through {0} cells	Trazar palabra por {0} casillas
+Connect through {0} cells	Conectar por {0} casillas
+Removed	Quitada
+{0} picked	{0} elegidas
+Removed. {0} picked	Quitada. {0} elegidas
+Start	Inicio
+Not next to the last one	No está junto a la anterior
+New path started here	Nuevo camino empezado aquí
+Not next to the last one. New path started here	No está junto a la anterior. Nuevo camino empezado aquí
+Clear picked cells	Borrar casillas elegidas
+Cleared	Borradas
+picked {0}	elegida {0}
+picked	elegida
+Slide row {0} left	Deslizar fila {0} a la izquierda
+Slide row {0} right	Deslizar fila {0} a la derecha
+Slide column {0} up	Deslizar columna {0} hacia arriba
+Slide column {0} down	Deslizar columna {0} hacia abajo
+Wait, Pous are falling	Espera, los Pous están cayendo
+Picked. Slide buttons are at the top	Elegido. Los botones de deslizar están arriba
+Slide buttons are at the top	Los botones de deslizar están arriba
+Shuffle, {0} left	Mezclar, quedan {0}
+Shuffle	Mezclar
+{0} Pou	Pou {0}
+{0} line	línea {0}
+Find {0}, spelled {1}	Busca {0}, se deletrea {1}
+Word: {0}, {1}	Palabra: {0}, {1}
+{0} touching	{0} juntos
+tomato	tomate
+water	agua
+broccoli	brócoli
+burger	hamburguesa
+cupcake	magdalena
+corn	maíz
+jelly beans	gominolas
+lollipop	piruleta
+colour bomb	bomba de color
+striped	a rayas
+clears row	borra la fila
+clears column	borra la columna
+bomb	bomba
+ice over {0}	hielo sobre {0}
+double ring	anillo doble
+ring	anillo
+coin	moneda
+Rings {0}	Anillos {0}
+Lollipops {0}	Piruletas {0}
+Swap {0} at {1} with {2} at {3}	Cambiar {0} en {1} por {2} en {3}
+Hint	Pista
+Wait, foods are moving	Espera, las comidas se están moviendo
+Shooting {0}, next {1}	Disparando {0}, siguiente {1}
+Shooting {0}	Disparando {0}
+next {0}	siguiente {0}
+Pops {0}	Explotan {0}
+off the wall	rebotando en la pared
+straight up	recto hacia arriba
+{0} degrees left	{0} grados a la izquierda
+{0} degrees right	{0} grados a la derecha
+{0} away	a {0} de distancia
+No {0} balls on the star. Shoot anywhere: aim buttons below	No hay bolas {0} en la estrella. Dispara a cualquier sitio: botones de apuntar abajo
+No {0} balls on the star	No hay bolas {0} en la estrella
+Shoot anywhere	Dispara a cualquier sitio
+aim buttons below	botones de apuntar abajo
+Shoot {0}	Disparar {0}
+Wait for the ball	Espera a la bola
+High throw	Tiro alto
+Medium throw	Tiro medio
+Low throw	Tiro bajo
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Mantén un dedo en la parte inferior de la pantalla y deslízalo a izquierda y derecha; Pou lo sigue
+A tone plays from the side of the next falling food, relative to Pou	Suena un tono desde el lado de la próxima comida que cae, respecto a Pou
+slide toward it	desliza hacia él
+It turns bright when Pou is right under it	Se vuelve brillante cuando Pou está justo debajo
+A harsh pulsing buzz is a bad object about to land on Pou	Un zumbido áspero y pulsante es un objeto malo a punto de caer sobre Pou
+slide away	aléjate
+Hold anywhere below the top bar to rise, let go to fall	Mantén pulsado en cualquier sitio bajo la barra superior para subir, suelta para caer
+The tone shows where the gap in the clouds is	El tono indica dónde está el hueco entre las nubes
+higher pitch means the gap is above Pou, so hold; lower means let go	un tono más agudo significa que el hueco está por encima de Pou, así que mantén; más grave significa que sueltes
+Keep it at the middle pitch	Mantenlo en el tono medio
+It pulses when Pou is close to a cloud	Suena a pulsos cuando Pou está cerca de una nube
+Tap below the top bar to fly up; Pou falls otherwise	Toca bajo la barra superior para volar hacia arriba; si no, Pou cae
+The tone shows where the gap in the next trees is	El tono indica dónde está el hueco de los próximos árboles
+higher pitch means the gap is above Pou, so tap; lower means wait	un tono más agudo significa que el hueco está por encima de Pou, así que toca; más grave significa que esperes
+It pulses near a trunk	Suena a pulsos cerca de un tronco
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Toca bajo la barra superior para saltar; mantén más tiempo para saltar más alto y más lejos; toca otra vez en el aire para hacer doble salto
+Ticks speed up as Pou nears the edge of the ledge	Los tics se aceleran cuando Pou se acerca al borde de la cornisa
+Jump at the chime	Salta al oír el timbre
+a high chime means the next ledge is higher, a low chime means lower	un timbre agudo significa que la próxima cornisa está más alta, uno grave que está más baja
+In the air, a pulsing warning means Pou is too low to reach the next ledge	En el aire, un aviso pulsante significa que Pou está demasiado bajo para llegar a la próxima cornisa
+double-jump	doble salto
+Swipe up or down below the top bar to change lanes; there are three	Desliza hacia arriba o abajo bajo la barra superior para cambiar de carril; hay tres
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Cuando algo te bloquea, un timbre de dos notas ascendente significa desliza hacia arriba, y uno descendente desliza hacia abajo
+A deep bell means a pit is coming	Una campana grave significa que viene un hoyo
+the chime then leads you to the lane with the bridge, or above it	el timbre te lleva entonces al carril con el puente, o por encima
+Swipe to clear the next obstacle	Desliza para quitar el próximo obstáculo
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	un timbre agudo ascendente significa desliza hacia arriba para una nube, un timbre a la derecha desliza a la derecha para un árbol, un timbre grave descendente desliza hacia abajo para un hormiguero
+Wrong swipes cost time	Los deslizamientos erróneos cuestan tiempo
+You play on the left	Juegas a la izquierda
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Mantén pulsado el cuarto izquierdo de la pantalla para ir a la izquierda, el siguiente cuarto para ir a la derecha y la mitad derecha para saltar
+A tone plays from where the ball will come down, relative to Pou	Suena un tono desde donde caerá la pelota, respecto a Pou
+move toward it until it is centred and bright	muévete hacia él hasta que esté centrado y brillante
+Shoot Pous to make groups of 3 or more of the same colour	Dispara Pous para formar grupos de 3 o más del mismo color
+The list shows every place your Pou can land, best first, with how many would pop	La lista muestra todos los sitios donde puede caer tu Pou, los mejores primero, con cuántos explotarían
+Double tap one to shoot there	Toca dos veces uno para disparar ahí
+The current and next colour are spoken after each shot	El color actual y el siguiente se anuncian tras cada disparo
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Dispara Pous a la estrella giratoria para formar grupos de 3 o más del mismo color; despeja todo alrededor del núcleo negro
+The list shows balls of your colour you can hit, by direction and group size	La lista muestra las bolas de tu color que puedes alcanzar, por dirección y tamaño de grupo
+Double tap one to shoot at it	Toca dos veces una para dispararle
+Don't let the star reach your launcher	No dejes que la estrella llegue a tu lanzador
+Throw the ball into the hoop on the right	Lanza la pelota al aro de la derecha
+Choose a high, medium or low throw; each one is aimed at the hoop	Elige un tiro alto, medio o bajo; todos apuntan al aro
+Clean shots that don't touch the rim score more and give more time	Los tiros limpios que no tocan el aro puntúan más y dan más tiempo
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Inclina el teléfono a izquierda y derecha para guiar a Pou mientras rebota de plataforma en plataforma
+A tone plays from the side of the next platform	Suena un tono desde el lado de la próxima plataforma
+tilt toward it until the tone turns bright	inclínalo hacia él hasta que el tono se vuelva brillante
+Going off one side brings Pou back on the other	Si sale por un lado, Pou vuelve por el otro
+Tilt the phone left and right to dodge the clouds coming up from below	Inclina el teléfono a izquierda y derecha para esquivar las nubes que suben desde abajo
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Cuando una nube está a punto de chocar con Pou, suena un aviso pulsante desde el lado hacia el que debes moverte
+tilt that way until it stops	inclina hacia ese lado hasta que pare
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Inclina el teléfono para hacer rodar a Pou a izquierda y derecha y caer por los huecos de cada piso
+A tone plays from the side of the next gap	Suena un tono desde el lado del próximo hueco
+A pulsing warning means Pou is getting close to the top of the screen	Un aviso pulsante significa que Pou se acerca a la parte superior de la pantalla
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Toca dos veces un Pou para elegirlo; luego usa los botones de deslizar para mover su fila o columna un paso
+Rows and columns wrap around	Las filas y columnas dan la vuelta
+A move only counts if it lines up 3 or more touching Pous of one colour	Un movimiento solo cuenta si alinea 3 o más Pous juntos de un mismo color
+Each Pou is labelled with its colour and the size of its group	Cada Pou indica su color y el tamaño de su grupo
+Connect the two Pous of each colour with a line, and fill every square	Une con una línea los dos Pous de cada color y llena todas las casillas
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Toca dos veces un Pou para empezar, luego toca dos veces las casillas contiguas por el camino, terminando en el otro Pou de ese color, y elige Dibujar línea
+Squares are labelled with their colour	Las casillas indican su color
+Pou means an end, line means part of a line	Pou significa un extremo, línea significa parte de una línea
+Find the word in the grid of letters	Encuentra la palabra en la cuadrícula de letras
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Toca dos veces sus letras en orden, cada una junto a la anterior, arriba, abajo, izquierda o derecha, y luego elige Trazar palabra
+The word is the first item	La palabra es el primer elemento
+Connect two or more touching Pous of the same colour to clear them	Conecta dos o más Pous juntos del mismo color para eliminarlos
+Double tap them one after another, up, down, left or right, then choose Connect	Tócalos dos veces uno tras otro, arriba, abajo, izquierda o derecha, y luego elige Conectar
+End on a Pou you already picked to close a loop	Termina en un Pou que ya hayas elegido para cerrar un bucle
+that clears every Pou of that colour	eso elimina todos los Pous de ese color
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Cada Pou indica su color y cuántos Pous del mismo color lo tocan
+Swap two neighbouring foods to make a line of 3 or more of the same food	Intercambia dos comidas vecinas para formar una línea de 3 o más de la misma comida
+Double tap one food, then a food next to it	Toca dos veces una comida y luego otra a su lado
+Ring levels	Niveles de anillos
+clear the foods on rings	elimina las comidas sobre anillos
+Lollipop levels	Niveles de piruletas
+bring lollipops down to the bottom row	baja las piruletas hasta la fila inferior
+The Hint item names a good swap	El elemento Pista indica un buen intercambio
+Each time Pou lands, a chime plays on the side to tap	Cada vez que Pou aterriza, suena un timbre en el lado que debes tocar
+Left hops one step, right hops two and jumps over water	Izquierda salta un paso, derecha salta dos y pasa por encima del agua
+A brighter chime means a coin	Un timbre más brillante significa una moneda
+Each time Pou lands, a chime plays on the side with a real platform	Cada vez que Pou aterriza, suena un timbre en el lado con una plataforma de verdad
+tap that half of the screen	toca esa mitad de la pantalla
+A low buzz means neither side is safe	Un zumbido grave significa que ningún lado es seguro
+Swipe through the Pous and double tap the sad ones	Recorre los Pous y toca dos veces los tristes
+Each is labelled sad or happy	Cada uno indica si está triste o feliz
+Tapping a happy Pou costs time	Tocar un Pou feliz cuesta tiempo
+each colour is spoken as the game plays it	cada color se anuncia mientras el juego lo toca
+When it says your turn, double tap the colours in the same order	Cuando diga tu turno, toca dos veces los colores en el mismo orden
+Red is top left, green top right, blue bottom left, yellow bottom right	Rojo está arriba a la izquierda, verde arriba a la derecha, azul abajo a la izquierda, amarillo abajo a la derecha
+Pou hides under a cup and the cups are shuffled	Pou se esconde bajo un vaso y los vasos se mezclan
+While they move, a tone follows the cup with Pou in it, from left to right	Mientras se mueven, un tono sigue al vaso con Pou dentro, de izquierda a derecha
+When the tone stops, double tap that cup	Cuando pare el tono, toca dos veces ese vaso
+Cups are numbered from the left	Los vasos se numeran desde la izquierda
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Cada Pou indica su color y el tamaño de su grupo de Pous juntos del mismo color
+Double tap any Pou in a group of 3 or more	Toca dos veces cualquier Pou de un grupo de 3 o más
+Smaller groups cost time	Los grupos más pequeños cuestan tiempo
+Make all Pous the same colour	Haz que todos los Pous sean del mismo color
+Double tapping a Pou switches it between the two colours	Tocar dos veces un Pou lo cambia entre los dos colores
+The first item says how many of each colour there are	El primer elemento dice cuántos hay de cada color
+flip the smaller group	voltea el grupo más pequeño
+At the start of each level the cards are shown one by one and spoken with their position	Al empezar cada nivel, las cartas se muestran una a una y se anuncian con su posición
+Then double tap two cards to turn them over; matching pairs stay open	Luego toca dos veces dos cartas para darles la vuelta; las parejas iguales quedan abiertas
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Primero elige un número con los botones de números bajo el tablero y luego toca dos veces casillas vacías para escribirlo
+Double tap a cell that has the selected number to erase it	Toca dos veces una casilla que tenga el número elegido para borrarlo
+Writing a second number into a cell adds a note	Escribir un segundo número en una casilla añade una nota
+Hold the right half of the screen to drive, the left half to reverse	Mantén pulsada la mitad derecha de la pantalla para avanzar y la mitad izquierda para retroceder
+The road tone rises for uphill and falls for downhill	El tono de la carretera sube en las subidas y baja en las bajadas
+A pulsing warning means you are tipping over	Un aviso pulsante significa que vas a volcar
+low on the left means nose up, let go	grave a la izquierda significa morro arriba, suelta
+High on the right means nose down	Agudo a la derecha significa morro abajo
+Chimes are coins, deep bells are fuel	Los timbres son monedas, las campanas graves son combustible
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	cuenta
+account option	opción de cuenta
+achievements	logros
+app ad	anuncio de app
+balls	bolas
+beards	barbas
+bluetooth	bluetooth
+bluetooth hidden	bluetooth oculto
+bluetooth off	bluetooth desactivado
+bluetooth on	bluetooth activado
+body colors	color de piel
+buy cash	comprar dinero
+buy coin	comprar monedas
+buy locked	compra bloqueada
+buy star	comprar estrella
+car	auto
+car colors	colores del auto
+car engine	motor del auto
+car models	modelos de auto
+car suspensions	suspensiones del auto
+car tires	neumáticos del auto
+car wheels	ruedas del auto
+clouds	nubes
+coin add	añadir monedas
+coin big	moneda grande
+coin med	moneda mediana
+coin tiny	moneda pequeña
+coin xtiny	moneda muy pequeña
+coins 5 tiny	5 monedas pequeñas
+crown	corona
+dirt	suciedad
+doors	puertas
+empty slot	hueco vacío
+energy	energía
+eye colors	color de ojos
+eyeglasses	gafas
+eyelashes	pestañas
+eyeliners	delineador
+eyeshadows	sombra de ojos
+fb	fb
+floaters	flotadores
+flowers	flores
+friends	amigos
+friends option	opción de amigos
+fullness	saciedad
+fun	diversión
+garage	garaje
+garden	jardín
+giromax	giromax
+go home	ir a casa
+goals	arcos
+guestbook	libro de visitas
+hats	sombreros
+headbands	diademas
+health	salud
+home	inicio
+house	casa
+icon	icono
+insta	insta
+lamps	lámparas
+lang	idioma
+less	menos
+lipsticks	pintalabios
+masks	máscaras
+merchandise	mercancía
+minus	menos
+more	más
+mustaches	bigotes
+name option	opción de nombre
+neckwear	accesorios de cuello
+next green	siguiente verde
+next naked	siguiente sin ropa
+off	desactivado
+on	activado
+open door	puerta abierta
+outfits	trajes
+pack	paquete
+password off	contraseña desactivada
+password on	contraseña activada
+pet	mascota
+pet body colors	color del cuerpo de la mascota
+pet feet colors	color de las patas de la mascota
+pet head colors	color de la cabeza de la mascota
+pet kinds	especies de mascota
+pet nose colors	color de la nariz de la mascota
+phones	teléfonos
+photos	fotos
+pillows	almohadas
+playground	patio
+plus	más
+pools	piscinas
+potions	pociones
+pou3d	pou3d
+pou3dx	pou3dx
+prev	anterior
+prev naked	anterior sin ropa
+privacy	privacidad
+refresh	actualizar
+remove	quitar
+rename	renombrar
+rename option	opción de renombrar
+roofs	tejados
+scenes	escenas
+search	buscar
+settings	ajustes
+shoes	zapatos
+showers	duchas
+skateboard	patineta
+skateboard deck	tabla de patineta
+skateboard wheels	ruedas de patineta
+soaps	jabones
+star	estrella
+star L	estrella izquierda
+star LR	estrella izquierda y derecha
+star R	estrella derecha
+star sm L	estrella pequeña izquierda
+star sm LR	estrella pequeña izquierda y derecha
+star sm R	estrella pequeña derecha
+stickers	pegatinas
+thermometer	termómetro
+toyze	toyze
+twitter X	twitter X
+video	vídeo
+video X	vídeo X
+wallpapers	papeles tapiz
+wifi	wifi
+wifi off	wifi desactivado
+wifi on	wifi activado
+wigs	pelucas
+windows	ventanas
+zazzle	zazzle

@@ -27,6 +27,9 @@ final class Screens {
         final RectF r;
         Runnable action;
         boolean heading;
+        /** For a list row scrolled out of view: where to show it (the list's edge) and how to scroll to it. */
+        RectF place;
+        Runnable reveal;
         Item(String key, String label, RectF r) { this.key = key; this.label = label; this.r = r; }
         int id() { int h = key.hashCode() & 0x3fffffff; return h == 0 ? 1 : h; }
     }
@@ -90,9 +93,40 @@ final class Screens {
 
     static String text(Object g04) {
         Object s = Ref.get(g04, "a");
+        if (!(s instanceof String) && Ref.is(g04, "i04")) { // wrapped text: the string is in its StaticLayout
+            Object layout = Ref.get(g04, "f");
+            if (layout instanceof android.text.Layout) s = ((android.text.Layout) layout).getText().toString();
+        }
         if (!(s instanceof String)) return null;
-        String t = ((String) s).trim();
+        String t = ((String) s).replace('\n', ' ').trim();
         return t.isEmpty() ? null : t;
+    }
+
+    /** Where a text (g04: anchor b,c on the baseline; i04: top-left a,b) sits, as its centre-bottom. */
+    static float textX(Object g) {
+        if (Ref.is(g, "i04")) {
+            Object layout = Ref.get(g, "f");
+            float w = layout instanceof android.text.Layout ? ((android.text.Layout) layout).getWidth() : 0;
+            return Ref.f(g, "a", 0) + w / 2;
+        }
+        return Ref.f(g, "b", 0);
+    }
+
+    static float textY(Object g) {
+        if (Ref.is(g, "i04")) {
+            Object layout = Ref.get(g, "f");
+            float h = layout instanceof android.text.Layout ? ((android.text.Layout) layout).getHeight() : 0;
+            return Ref.f(g, "b", 0) + h;
+        }
+        return Ref.f(g, "c", 0);
+    }
+
+    /** Text fields of obj's class (both kinds of text widget), down to stop. */
+    static List<Field> textFields(Class<?> c, Class<?> stop) {
+        List<Field> l = new ArrayList<>(Ref.fieldsOfType(c, Ref.cls("g04"), stop));
+        Class<?> i04 = Ref.cls("i04");
+        if (i04 != null) l.addAll(Ref.fieldsOfType(c, i04, stop));
+        return l;
     }
 
     private static boolean usable(RectF r) {
@@ -126,7 +160,7 @@ final class Screens {
         Object best = null;
         float bestD = Float.MAX_VALUE;
         for (Object g : texts) {
-            float gx = Ref.f(g, "b", -1e9f), gy = Ref.f(g, "c", -1e9f);
+            float gx = textX(g), gy = textY(g);
             if (gx < r.left - r.width() * 0.15f || gx > r.right + r.width() * 0.15f) continue;
             if (gy < r.top || gy > r.bottom + Math.max(r.height() * 0.8f, 90)) continue;
             float d = Math.abs(gx - r.centerX()) + Math.abs(gy - r.bottom) * 0.5f;
@@ -144,7 +178,7 @@ final class Screens {
         Class<?> h04 = Ref.cls("h04"), f04 = Ref.cls("f04"), g04 = Ref.cls("g04");
         List<Object> texts = new ArrayList<>();
         List<String> textNames = new ArrayList<>();
-        for (Field f : Ref.fieldsOfType(obj.getClass(), g04, stop)) {
+        for (Field f : textFields(obj.getClass(), stop)) {
             try {
                 Object g = f.get(obj);
                 if (g != null && text(g) != null && !skip.contains(f.getName())) { texts.add(g); textNames.add(f.getName()); }
@@ -185,7 +219,7 @@ final class Screens {
         for (int i = 0; i < texts.size(); i++) {
             Object g = texts.get(i);
             if (usedTexts.contains(g)) continue;
-            float gx = Ref.f(g, "b", 0), gy = Ref.f(g, "c", 0);
+            float gx = textX(g), gy = textY(g);
             textItem(keyPrefix + "t:" + textNames.get(i), text(g), new RectF(gx - 200, gy - 60, gx + 200, gy + 10));
         }
     }
@@ -222,7 +256,16 @@ final class Screens {
             else buy = "Buy" + (price != null ? " for " + price + (bitmap != null && bitmap.contains("cash") ? "" : " coins") : "");
             known.put("I", buy);
         }
+        if (Ref.is(p, "p2")) { // achievement: its reward is a number next to a coin picture
+            skip.add("F"); skip.add("J");
+        }
         scanWidgets(p, "vh0", "p:", known, skip);
+        if (Ref.is(p, "p2")) {
+            String coins = text(Ref.get(p, "F"));
+            Object coinIcon = Ref.get(p, "J");
+            if (coins != null) textItem("p:reward", "Reward: " + coins + " coins",
+                    coinIcon != null && rectOf(coinIcon) != null ? rectOf(coinIcon) : new RectF(0, 0, 10, 10));
+        }
         if (title.isEmpty()) {
             for (Item it : items) if (it.action == null) { title = it.label; break; }
         }
@@ -246,23 +289,52 @@ final class Screens {
             Item it = new Item("m:" + i + ":" + x.getClass().getName(), label == null ? "Item " + (i + 1) : label, r);
             it.state = (i + 1) + " of " + n;
             boolean onScreen = r.top >= top && r.bottom <= bottom + 1;
+            if (!onScreen) {
+                final float g = Ref.f(x, "g", 0), h = Ref.f(x, "i", 100);
+                final boolean below = r.top >= top;
+                final float lTop = top, lBottom = bottom;
+                it.place = below ? new RectF(r.left, bottom - 4, r.right, bottom) : new RectF(r.left, top, r.right, top + 4);
+                it.reveal = () -> scrollMenu(of2, below ? lBottom - h - Ref.f(of2, "I", 0) - g : lTop - Ref.f(of2, "I", 0) - g);
+            }
             // rows with their own button (e.g. Buy in the shop) only react to that button
             Object own = ownButton(x);
             RectF br = own == null ? null : rectOf(own);
+            // Click the row the way the menu does after its own hit test (of2.n): row.c(local x, local y).
+            // No screen coordinates, so it works whether the row is on screen, half visible or scrolled away.
+            final float lx, ly;
             if (br != null) {
-                final float lx = br.centerX(), ly = br.centerY();
-                final float ax = left + lx, ay = y + ly;
-                if (onScreen) it.action = () -> Touch.tap(view, ax, ay);
-                else it.action = () -> Ref.call(x, "c", lx, ly);
+                lx = br.centerX(); ly = br.centerY(); // the row's own button (e.g. Buy)
                 String b = text(Ref.get(own, "k"));
                 if (b != null && !it.label.contains(b)) it.label += ". " + b;
-            } else if (onScreen) {
-                tapItem(it);
             } else {
-                it.action = () -> Ref.call(x, "c", 0f, 0f); // scrolled away: click it directly
+                lx = Ref.f(x, "h", 100) / 2; ly = Ref.f(x, "i", 100) / 2;
             }
+            it.action = () -> Ref.call(x, "c", lx, ly);
             items.add(it);
         }
+    }
+
+    /** Sets a menu's (of2) scroll: R runs from P (scrolled to the end) to 0 (the top); T is its fling speed. */
+    static void scrollMenu(Object of2, float want) {
+        float min = Ref.f(of2, "P", 0);
+        Ref.set(of2, "R", Math.min(0f, Math.max(want, min)));
+        Ref.set(of2, "Q", Math.min(0f, Math.max(want, min)));
+        Ref.set(of2, "T", 0f);
+    }
+
+    /** Scrolls the open menu by about a page; false if there is none or it can't move that way. */
+    boolean scrollPage(boolean forward) {
+        if (panel == null || !Ref.is(panel, "of2")) return false;
+        float R = Ref.f(panel, "R", 0), P = Ref.f(panel, "P", 0);
+        float page = (Ref.f(panel, "q", vh()) - Ref.f(panel, "o", 0)) * 0.8f;
+        float want = forward ? R - page : R + page;
+        if ((forward && R <= P + 0.5f) || (!forward && R >= -0.5f)) return false;
+        scrollMenu(panel, want);
+        return true;
+    }
+
+    boolean scrollable() {
+        return panel != null && Ref.is(panel, "of2") && Ref.f(panel, "P", 0) < -1;
     }
 
     /** The first enabled text button (f04) a menu row has, in row-local coordinates. */
@@ -315,15 +387,14 @@ final class Screens {
             if (name instanceof String) return name + (count != null ? ", " + numberOf(count) : "");
         }
         // all the row's texts, top to bottom
-        Class<?> g04 = Ref.cls("g04");
         List<Object> texts = new ArrayList<>();
-        for (Field f : Ref.fieldsOfType(x.getClass(), g04, Ref.cls("xh0"))) {
+        for (Field f : textFields(x.getClass(), Ref.cls("xh0"))) {
             try { Object g = f.get(x); if (text(g) != null) texts.add(g); } catch (Throwable ignored) {}
         }
         if (!texts.isEmpty()) {
             texts.sort((a, b) -> {
-                float ya = Ref.f(a, "c", 0), yb = Ref.f(b, "c", 0);
-                return Math.abs(ya - yb) > 10 ? Float.compare(ya, yb) : Float.compare(Ref.f(a, "b", 0), Ref.f(b, "b", 0));
+                float ya = textY(a), yb = textY(b);
+                return Math.abs(ya - yb) > 10 ? Float.compare(ya, yb) : Float.compare(textX(a), textX(b));
             });
             StringBuilder sb = new StringBuilder();
             for (Object g : texts) { if (sb.length() > 0) sb.append(", "); sb.append(text(g)); }

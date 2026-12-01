@@ -1,0 +1,538 @@
+Pou	Pou
+Game area	Àrea de joc
+Menu	Menú
+Direct touch	Toc directe
+Pou is hungry	En Pou té gana
+Pou is sick! Give it a health potion	En Pou està malalt! Dona-li una poció de salut
+Pou is sick	En Pou està malalt
+Give it a health potion	Dona-li una poció de salut
+Pou is dirty	En Pou està brut
+Pou is sleepy! Turn off the light	En Pou té son! Apaga el llum
+Pou is sleepy	En Pou té son
+Turn off the light	Apaga el llum
+Pou is awake	En Pou està despert
+Kitchen	Cuina
+Bathroom	Bany
+Lab	Laboratori
+Game Room	Sala de jocs
+Bedroom	Dormitori
+Hall	Saló
+Room {0}	Habitació {0}
+Button	Botó
+Close	Tanca
+Back	Enrere
+Get coins	Aconsegueix monedes
+Next	Següent
+Previous	Anterior
+Help	Ajuda
+Confirm move	Confirma el moviment
+Surrender	Rendeix-te
+OK	D'acord
+Locked	Bloquejat
+Buy	Compra
+Buy for {0} coins	Compra per {0} monedes
+Buy for {0}	Compra per {0}
+Reward: {0} coins	Recompensa: {0} monedes
+Item {0}	Objecte {0}
+{0} of {1}	{0} de {1}
+Food	Menjar
+you have {0}	en tens {0}
+Food {0}	Menjar {0}
+health {0}	salut {0}
+fun {0}	diversió {0}
+{0} coins	{0} monedes
+Fridge	Nevera
+Double tap to feed Pou	Toca dues vegades per donar menjar a en Pou
+Next food	Menjar següent
+Previous food	Menjar anterior
+Soap	Sabó
+Double tap to wash Pou	Toca dues vegades per rentar en Pou
+Shower	Dutxa
+Double tap to rinse Pou	Toca dues vegades per esbandir en Pou
+Poop	Caca
+Double tap to clean	Toca dues vegades per netejar
+Shelf	Prestatge
+Potion	Poció
+Double tap to give it to Pou	Toca dues vegades per donar-la a en Pou
+Next potion	Poció següent
+Previous potion	Poció anterior
+Games	Jocs
+Ball	Pilota
+Lamp	Llum
+Light on	Llum encès
+Light off	Llum apagat
+Closet	Armari
+Go outside	Surt a fora
+Microphone	Micròfon
+Microphone: {0}	Micròfon: {0}
+Previous room: {0}	Habitació anterior: {0}
+Next room: {0}	Habitació següent: {0}
+Shop	Botiga
+Camera	Càmera
+sleeping	dormint
+hungry	afamat
+sick	malalt
+dirty	brut
+tired	cansat
+bored	avorrit
+happy	feliç
+Status	Estat
+Food {0}%	Menjar {0}%
+Health {0}%	Salut {0}%
+Fun {0}%	Diversió {0}%
+Energy {0}%	Energia {0}%
+Level {0}	Nivell {0}
+Pou is {0}	En Pou està {0}
+Coins: {0}. Get more	Monedes: {0}. Aconsegueix-ne més
+Coins: {0}	Monedes: {0}
+Get more	Aconsegueix-ne més
+Game	Joc
+Pause	Pausa
+Outside	Fora
+Goal	Porteria
+Pool	Piscina
+Time almost up	Gairebé no queda temps
+Time low	Queda poc temps
+Nose up	Morro amunt
+Nose down	Morro avall
+Fuel very low	Combustible molt baix
+Fuel low	Combustible baix
+{0} metres	{0} metres
+middle	centre
+left	esquerra
+right	dreta
+far left	molt a l'esquerra
+far right	molt a la dreta
+still	quiet
+moving left	movent-se cap a l'esquerra
+moving right	movent-se cap a la dreta
+Streak {0}	Ratxa {0}
+Target is {0}	Objectiu: {0}
+Ring is {0}	Cèrcol: {0}
+Kick at the target	Xuta cap a l'objectiu
+Throw at the ring	Llança al cèrcol
+CAPTCHA picture of letters. Use the Share button below to have another app read it	Imatge CAPTCHA amb lletres. Fes servir el botó Comparteix de sota perquè una altra app la llegeixi
+CAPTCHA picture of letters	Imatge CAPTCHA amb lletres
+Use the Share button below to have another app read it	Fes servir el botó Comparteix de sota perquè una altra app la llegeixi
+Share the CAPTCHA picture to have it read	Comparteix la imatge CAPTCHA perquè te la llegeixin
+The picture hasn't loaded yet	La imatge encara no s'ha carregat
+Please read me the letters in this picture	Si us plau, llegeix-me les lletres d'aquesta imatge
+Have the CAPTCHA read by	Llegeix el CAPTCHA amb
+Couldn't share the picture: {0}	No s'ha pogut compartir la imatge: {0}
+black	negre
+white	blanc
+grey	gris
+pink	rosa
+red	vermell
+brown	marró
+orange	taronja
+olive	oliva
+yellow	groc
+green	verd
+cyan	cian
+light blue	blau cel
+blue	blau
+purple	lila
+dark pink	rosa fosc
+dark red	vermell fosc
+dark orange	taronja fosc
+dark yellow	groc fosc
+dark green	verd fosc
+dark cyan	cian fosc
+dark light blue	blau cel fosc
+dark blue	blau fosc
+dark purple	lila fosc
+dark {0}	{0} fosc
+colour {0}	color {0}
+row {0}	fila {0}
+column {0}	columna {0}
+row {0}, column {1}	fila {0}, columna {1}
+Sad	Trist
+{0} sad left	en queden {0} de tristos
+Your turn	El teu torn
+{0} colours	{0} colors
+Your turn. {0} colours	El teu torn. {0} colors
+listen	escolta
+Pou is under cup {0} of {1}	En Pou és sota el got {0} de {1}
+Shuffling	Barrejant
+Which cup	Tria un got
+Cup {0}	Got {0}
+group of {0}	grup de {0}
+{0} black	{0} negre
+{0} white	{0} blanc
+{0} grey	{0} gris
+{0} pink	{0} rosa
+{0} red	{0} vermell
+{0} brown	{0} marró
+{0} orange	{0} taronja
+{0} olive	{0} oliva
+{0} yellow	{0} groc
+{0} green	{0} verd
+{0} cyan	{0} cian
+{0} light blue	{0} blau cel
+{0} blue	{0} blau
+{0} purple	{0} lila
+{0} dark pink	{0} rosa fosc
+{0} dark red	{0} vermell fosc
+{0} dark orange	{0} taronja fosc
+{0} dark yellow	{0} groc fosc
+{0} dark green	{0} verd fosc
+{0} dark cyan	{0} cian fosc
+{0} dark light blue	{0} blau cel fosc
+{0} dark blue	{0} blau fosc
+{0} dark purple	{0} lila fosc
+{0} colour {1}	{0} color {1}
+card	carta
+Matched {0}	Aparellada {0}
+Hidden	Amagada
+Number {0}	Número {0}
+selected	seleccionat
+empty	buida
+given	fixa
+notes {0}	notes {0}
+conflict	conflicte
+block {0}	bloc {0}
+you	tu
+opponent	rival
+Draw path	Dibuixa el camí
+Draw line	Dibuixa la línia
+Trace word	Traça la paraula
+Connect	Connecta
+Draw path through {0} cells	Dibuixa el camí per {0} caselles
+Draw line through {0} cells	Dibuixa la línia per {0} caselles
+Trace word through {0} cells	Traça la paraula per {0} caselles
+Connect through {0} cells	Connecta per {0} caselles
+Removed	Treta
+{0} picked	{0} triades
+Removed. {0} picked	Treta. {0} triades
+Start	Inici
+Not next to the last one	No és al costat de l'anterior
+New path started here	Camí nou començat aquí
+Not next to the last one. New path started here	No és al costat de l'anterior. Camí nou començat aquí
+Clear picked cells	Esborra les caselles triades
+Cleared	Esborrades
+picked {0}	triada {0}
+picked	triada
+Slide row {0} left	Llisca la fila {0} a l'esquerra
+Slide row {0} right	Llisca la fila {0} a la dreta
+Slide column {0} up	Llisca la columna {0} amunt
+Slide column {0} down	Llisca la columna {0} avall
+Wait, Pous are falling	Espera, els Pous estan caient
+Picked. Slide buttons are at the top	Triat. Els botons per lliscar són a dalt
+Slide buttons are at the top	Els botons per lliscar són a dalt
+Shuffle, {0} left	Barreja, en queden {0}
+Shuffle	Barreja
+{0} Pou	Pou {0}
+{0} line	línia {0}
+Find {0}, spelled {1}	Busca {0}, es lletreja {1}
+Word: {0}, {1}	Paraula: {0}, {1}
+{0} touching	{0} en contacte
+tomato	tomàquet
+water	aigua
+broccoli	bròquil
+burger	hamburguesa
+cupcake	magdalena
+corn	blat de moro
+jelly beans	caramels de goma
+lollipop	piruleta
+colour bomb	bomba de color
+striped	a ratlles
+clears row	neteja la fila
+clears column	neteja la columna
+bomb	bomba
+ice over {0}	gel sobre {0}
+double ring	anella doble
+ring	anella
+coin	moneda
+Rings {0}	Anelles {0}
+Lollipops {0}	Piruletes {0}
+Swap {0} at {1} with {2} at {3}	Intercanvia {0} a {1} amb {2} a {3}
+Hint	Pista
+Wait, foods are moving	Espera, els menjars s'estan movent
+Shooting {0}, next {1}	Disparant {0}, següent {1}
+Shooting {0}	Disparant {0}
+next {0}	següent {0}
+Pops {0}	N'esclaten {0}
+off the wall	rebotant a la paret
+straight up	recte amunt
+{0} degrees left	{0} graus a l'esquerra
+{0} degrees right	{0} graus a la dreta
+{0} away	a {0} de distància
+No {0} balls on the star. Shoot anywhere: aim buttons below	No hi ha boles {0} a l'estrella. Dispara on vulguis: botons d'apuntar a sota
+No {0} balls on the star	No hi ha boles {0} a l'estrella
+Shoot anywhere	Dispara on vulguis
+aim buttons below	botons d'apuntar a sota
+Shoot {0}	Dispara {0}
+Wait for the ball	Espera la bola
+High throw	Tir alt
+Medium throw	Tir mitjà
+Low throw	Tir baix
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	Mantén un dit a la part de baix de la pantalla i llisca'l a esquerra i dreta; en Pou el segueix
+A tone plays from the side of the next falling food, relative to Pou	Sona un to des del costat del proper menjar que cau, respecte d'en Pou
+slide toward it	llisca cap a ell
+It turns bright when Pou is right under it	Es torna brillant quan en Pou és just a sota
+A harsh pulsing buzz is a bad object about to land on Pou	Un brunzit aspre i polsant és un objecte dolent a punt de caure sobre en Pou
+slide away	aparta't
+Hold anywhere below the top bar to rise, let go to fall	Mantén premut on vulguis sota la barra superior per pujar, deixa anar per caure
+The tone shows where the gap in the clouds is	El to indica on és el forat entre els núvols
+higher pitch means the gap is above Pou, so hold; lower means let go	un to més agut vol dir que el forat és per sobre d'en Pou, així que mantén; més greu vol dir que deixis anar
+Keep it at the middle pitch	Mantén-lo al to del mig
+It pulses when Pou is close to a cloud	Sona a polsos quan en Pou és a prop d'un núvol
+Tap below the top bar to fly up; Pou falls otherwise	Toca sota la barra superior per volar amunt; si no, en Pou cau
+The tone shows where the gap in the next trees is	El to indica on és el forat dels propers arbres
+higher pitch means the gap is above Pou, so tap; lower means wait	un to més agut vol dir que el forat és per sobre d'en Pou, així que toca; més greu vol dir que esperis
+It pulses near a trunk	Sona a polsos a prop d'un tronc
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	Toca sota la barra superior per saltar; mantén més estona per saltar més alt i més lluny; torna a tocar a l'aire per fer un doble salt
+Ticks speed up as Pou nears the edge of the ledge	Els tics s'acceleren quan en Pou s'acosta a la vora del cingle
+Jump at the chime	Salta quan sentis el carilló
+a high chime means the next ledge is higher, a low chime means lower	un carilló agut vol dir que el proper cingle és més alt, un de greu que és més baix
+In the air, a pulsing warning means Pou is too low to reach the next ledge	A l'aire, un avís polsant vol dir que en Pou és massa baix per arribar al proper cingle
+double-jump	doble salt
+Swipe up or down below the top bar to change lanes; there are three	Llisca amunt o avall sota la barra superior per canviar de carril; n'hi ha tres
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	Quan alguna cosa et barra el pas, un carilló de dues notes ascendent vol dir llisca amunt, i un de descendent llisca avall
+A deep bell means a pit is coming	Una campana greu vol dir que s'acosta un forat
+the chime then leads you to the lane with the bridge, or above it	llavors el carilló et porta al carril amb el pont, o per sobre
+Swipe to clear the next obstacle	Llisca per treure el proper obstacle
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	un carilló agut ascendent vol dir llisca amunt per a un núvol, un carilló a la dreta llisca a la dreta per a un arbre, un carilló greu descendent llisca avall per a un formiguer
+Wrong swipes cost time	Els lliscaments equivocats costen temps
+You play on the left	Jugues a l'esquerra
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	Mantén premut el quart esquerre de la pantalla per anar a l'esquerra, el quart següent per anar a la dreta i la meitat dreta per saltar
+A tone plays from where the ball will come down, relative to Pou	Sona un to des d'on baixarà la pilota, respecte d'en Pou
+move toward it until it is centred and bright	mou-te cap a ell fins que quedi centrat i brillant
+Shoot Pous to make groups of 3 or more of the same colour	Dispara Pous per fer grups de 3 o més del mateix color
+The list shows every place your Pou can land, best first, with how many would pop	La llista mostra tots els llocs on pot anar a parar el teu Pou, els millors primer, amb quants n'esclatarien
+Double tap one to shoot there	Toca'n un dues vegades per disparar-hi
+The current and next colour are spoken after each shot	El color actual i el següent es diuen després de cada tret
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	Dispara Pous a l'estrella giratòria per fer grups de 3 o més del mateix color; neteja-ho tot al voltant del nucli negre
+The list shows balls of your colour you can hit, by direction and group size	La llista mostra les boles del teu color que pots tocar, per direcció i mida del grup
+Double tap one to shoot at it	Toca'n una dues vegades per disparar-hi
+Don't let the star reach your launcher	No deixis que l'estrella arribi al teu llançador
+Throw the ball into the hoop on the right	Llança la pilota al cèrcol de la dreta
+Choose a high, medium or low throw; each one is aimed at the hoop	Tria un tir alt, mitjà o baix; tots apunten al cèrcol
+Clean shots that don't touch the rim score more and give more time	Els tirs nets que no toquen la vora puntuen més i donen més temps
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	Inclina el telèfon a esquerra i dreta per guiar en Pou mentre bota de plataforma en plataforma
+A tone plays from the side of the next platform	Sona un to des del costat de la propera plataforma
+tilt toward it until the tone turns bright	inclina'l cap a ell fins que el to es torni brillant
+Going off one side brings Pou back on the other	Si en Pou surt per un costat, torna per l'altre
+Tilt the phone left and right to dodge the clouds coming up from below	Inclina el telèfon a esquerra i dreta per esquivar els núvols que pugen des de baix
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	Quan un núvol està a punt de xocar amb en Pou, sona un avís polsant des del costat cap on t'has de moure
+tilt that way until it stops	inclina cap a aquell costat fins que pari
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	Inclina el telèfon per fer rodar en Pou a esquerra i dreta i baixar pels forats de cada pis
+A tone plays from the side of the next gap	Sona un to des del costat del proper forat
+A pulsing warning means Pou is getting close to the top of the screen	Un avís polsant vol dir que en Pou s'acosta a la part de dalt de la pantalla
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	Toca dues vegades un Pou per triar-lo; després fes servir els botons per lliscar per moure la seva fila o columna un pas
+Rows and columns wrap around	Les files i columnes donen la volta
+A move only counts if it lines up 3 or more touching Pous of one colour	Un moviment només compta si alinea 3 o més Pous en contacte d'un mateix color
+Each Pou is labelled with its colour and the size of its group	Cada Pou diu el seu color i la mida del seu grup
+Connect the two Pous of each colour with a line, and fill every square	Uneix amb una línia els dos Pous de cada color i omple totes les caselles
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	Toca dues vegades un Pou per començar, després toca dues vegades les caselles del costat pel camí, acabant a l'altre Pou d'aquell color, i tria Dibuixa la línia
+Squares are labelled with their colour	Les caselles diuen el seu color
+Pou means an end, line means part of a line	Pou vol dir un extrem, línia vol dir part d'una línia
+Find the word in the grid of letters	Troba la paraula a la graella de lletres
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	Toca dues vegades les lletres en ordre, cadascuna al costat de l'anterior, amunt, avall, esquerra o dreta, i després tria Traça la paraula
+The word is the first item	La paraula és el primer element
+Connect two or more touching Pous of the same colour to clear them	Connecta dos o més Pous en contacte del mateix color per eliminar-los
+Double tap them one after another, up, down, left or right, then choose Connect	Toca'ls dues vegades un darrere l'altre, amunt, avall, esquerra o dreta, i després tria Connecta
+End on a Pou you already picked to close a loop	Acaba en un Pou que ja hagis triat per tancar un bucle
+that clears every Pou of that colour	això elimina tots els Pous d'aquell color
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	Cada Pou diu el seu color i quants Pous del mateix color el toquen
+Swap two neighbouring foods to make a line of 3 or more of the same food	Intercanvia dos menjars veïns per fer una línia de 3 o més del mateix menjar
+Double tap one food, then a food next to it	Toca dues vegades un menjar i després un del costat
+Ring levels	Nivells d'anelles
+clear the foods on rings	elimina els menjars sobre anelles
+Lollipop levels	Nivells de piruletes
+bring lollipops down to the bottom row	baixa les piruletes fins a la fila de baix
+The Hint item names a good swap	L'element Pista indica un bon intercanvi
+Each time Pou lands, a chime plays on the side to tap	Cada cop que en Pou aterra, sona un carilló al costat que has de tocar
+Left hops one step, right hops two and jumps over water	L'esquerra salta un pas, la dreta en salta dos i passa per sobre de l'aigua
+A brighter chime means a coin	Un carilló més brillant vol dir una moneda
+Each time Pou lands, a chime plays on the side with a real platform	Cada cop que en Pou aterra, sona un carilló al costat on hi ha una plataforma de veritat
+tap that half of the screen	toca aquella meitat de la pantalla
+A low buzz means neither side is safe	Un brunzit greu vol dir que cap costat és segur
+Swipe through the Pous and double tap the sad ones	Recorre els Pous i toca dues vegades els tristos
+Each is labelled sad or happy	Cadascun diu si està trist o feliç
+Tapping a happy Pou costs time	Tocar un Pou feliç costa temps
+each colour is spoken as the game plays it	cada color es diu mentre el joc el toca
+When it says your turn, double tap the colours in the same order	Quan digui el teu torn, toca dues vegades els colors en el mateix ordre
+Red is top left, green top right, blue bottom left, yellow bottom right	El vermell és a dalt a l'esquerra, el verd a dalt a la dreta, el blau a baix a l'esquerra, el groc a baix a la dreta
+Pou hides under a cup and the cups are shuffled	En Pou s'amaga sota un got i els gots es barregen
+While they move, a tone follows the cup with Pou in it, from left to right	Mentre es mouen, un to segueix el got amb en Pou a dins, d'esquerra a dreta
+When the tone stops, double tap that cup	Quan el to pari, toca dues vegades aquell got
+Cups are numbered from the left	Els gots es numeren des de l'esquerra
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	Cada Pou diu el seu color i la mida del seu grup de Pous en contacte del mateix color
+Double tap any Pou in a group of 3 or more	Toca dues vegades qualsevol Pou d'un grup de 3 o més
+Smaller groups cost time	Els grups més petits costen temps
+Make all Pous the same colour	Fes que tots els Pous siguin del mateix color
+Double tapping a Pou switches it between the two colours	Tocar dues vegades un Pou el canvia entre els dos colors
+The first item says how many of each colour there are	El primer element diu quants n'hi ha de cada color
+flip the smaller group	gira el grup més petit
+At the start of each level the cards are shown one by one and spoken with their position	A l'inici de cada nivell, les cartes es mostren una per una i es diuen amb la seva posició
+Then double tap two cards to turn them over; matching pairs stay open	Després toca dues vegades dues cartes per girar-les; les parelles iguals queden obertes
+First pick a number from the number buttons below the board, then double tap empty cells to write it	Primer tria un número amb els botons de números sota el tauler i després toca dues vegades caselles buides per escriure'l
+Double tap a cell that has the selected number to erase it	Toca dues vegades una casella que tingui el número seleccionat per esborrar-lo
+Writing a second number into a cell adds a note	Escriure un segon número en una casella hi afegeix una nota
+Hold the right half of the screen to drive, the left half to reverse	Mantén premuda la meitat dreta de la pantalla per avançar i la meitat esquerra per anar enrere
+The road tone rises for uphill and falls for downhill	El to de la carretera puja a les pujades i baixa a les baixades
+A pulsing warning means you are tipping over	Un avís polsant vol dir que estàs a punt de bolcar
+low on the left means nose up, let go	greu a l'esquerra vol dir morro amunt, deixa anar
+High on the right means nose down	Agut a la dreta vol dir morro avall
+Chimes are coins, deep bells are fuel	Els carillons són monedes, les campanes greus són combustible
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	compte
+account option	opció de compte
+achievements	assoliments
+app ad	anunci d'app
+balls	boles
+beards	barbes
+bluetooth	bluetooth
+bluetooth hidden	bluetooth amagat
+bluetooth off	bluetooth desactivat
+bluetooth on	bluetooth activat
+body colors	colors corporals
+buy cash	compra diners
+buy coin	compra monedes
+buy locked	compra bloquejada
+buy star	compra estrella
+car	cotxe
+car colors	colors del cotxe
+car engine	motor del cotxe
+car models	models de cotxe
+car suspensions	suspensions del cotxe
+car tires	pneumàtics del cotxe
+car wheels	rodes del cotxe
+clouds	núvols
+coin add	afegeix monedes
+coin big	moneda gran
+coin med	moneda mitjana
+coin tiny	moneda petita
+coin xtiny	moneda molt petita
+coins 5 tiny	5 monedes petites
+crown	corona
+dirt	brutícia
+doors	portes
+empty slot	espai buit
+energy	energia
+eye colors	colors dels ulls
+eyeglasses	ulleres
+eyelashes	pestanyes
+eyeliners	delineador
+eyeshadows	ombres
+fb	fb
+floaters	flotadors
+flowers	flors
+friends	amics
+friends option	opció d'amics
+fullness	sacietat
+fun	diversió
+garage	garatge
+garden	jardí
+giromax	giromax
+go home	torna a casa
+goals	porteries
+guestbook	llibre de missatges
+hats	barrets
+headbands	diademes
+health	salut
+home	inici
+house	casa
+icon	icona
+insta	insta
+lamps	llums
+lang	idioma
+less	menys
+lipsticks	pintallavis
+masks	màscares
+merchandise	botiga del Pou
+minus	menys
+more	més
+mustaches	bigotis
+name option	opció de nom
+neckwear	coll
+next green	següent verd
+next naked	següent sense roba
+off	desactivat
+on	activat
+open door	porta oberta
+outfits	robes
+pack	paquet
+password off	contrasenya desactivada
+password on	contrasenya activada
+pet	mascota
+pet body colors	color del cos de la mascota
+pet feet colors	color dels peus de la mascota
+pet head colors	color del cap de la mascota
+pet kinds	tipus de mascota
+pet nose colors	color del nas de la mascota
+phones	telèfons
+photos	fotografies
+pillows	coixins
+playground	parc
+plus	més
+pools	piscines
+potions	pocions
+pou3d	pou3d
+pou3dx	pou3dx
+prev	anterior
+prev naked	anterior sense roba
+privacy	privadesa
+refresh	actualitza
+remove	elimina
+rename	canvia el nom
+rename option	opció de canviar el nom
+roofs	teulades
+scenes	escenaris
+search	cerca
+settings	configuració
+shoes	sabates
+showers	dutxes
+skateboard	monopatí
+skateboard deck	taula del monopatí
+skateboard wheels	rodes del monopatí
+soaps	sabons
+star	estrella
+star L	estrella esquerra
+star LR	estrella esquerra i dreta
+star R	estrella dreta
+star sm L	estrella petita esquerra
+star sm LR	estrella petita esquerra i dreta
+star sm R	estrella petita dreta
+stickers	figuretes
+thermometer	termòmetre
+toyze	toyze
+twitter X	twitter X
+video	vídeo
+video X	vídeo X
+wallpapers	fons
+wifi	wifi
+wifi off	wifi desactivat
+wifi on	wifi activat
+wigs	perruques
+windows	finestres
+zazzle	zazzle

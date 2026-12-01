@@ -1,0 +1,538 @@
+Pou	포우
+Game area	게임 영역
+Menu	메뉴
+Direct touch	직접 터치
+Pou is hungry	포우가 배고파해요
+Pou is sick! Give it a health potion	포우가 아파요. 체력약을 주세요
+Pou is sick	포우가 아파요
+Give it a health potion	체력약을 주세요
+Pou is dirty	포우가 지저분해요
+Pou is sleepy! Turn off the light	포우가 졸려해요. 불을 꺼 주세요
+Pou is sleepy	포우가 졸려해요
+Turn off the light	불을 꺼 주세요
+Pou is awake	포우가 일어났어요
+Kitchen	주방
+Bathroom	목욕탕
+Lab	약품실
+Game Room	놀이방
+Bedroom	침실
+Hall	복도
+Room {0}	방 {0}
+Button	버튼
+Close	닫기
+Back	뒤로
+Get coins	코인 얻기
+Next	다음
+Previous	이전
+Help	도움말
+Confirm move	이동 확정
+Surrender	항복
+OK	확인
+Locked	잠김
+Buy	구매
+Buy for {0} coins	{0}코인에 구매
+Buy for {0}	{0}에 구매
+Reward: {0} coins	보상: {0}코인
+Item {0}	아이템 {0}
+{0} of {1}	{1}개 중 {0}번째
+Food	음식
+you have {0}	{0}개 보유
+Food {0}	음식 {0}
+health {0}	건강 {0}
+fun {0}	재미 {0}
+{0} coins	{0}코인
+Fridge	냉장고
+Double tap to feed Pou	두 번 탭하면 포우에게 먹여요
+Next food	다음 음식
+Previous food	이전 음식
+Soap	비누
+Double tap to wash Pou	두 번 탭하면 포우를 씻겨요
+Shower	샤워
+Double tap to rinse Pou	두 번 탭하면 포우를 헹궈요
+Poop	똥
+Double tap to clean	두 번 탭하면 치워요
+Shelf	선반
+Potion	약
+Double tap to give it to Pou	두 번 탭하면 포우에게 줘요
+Next potion	다음 약
+Previous potion	이전 약
+Games	게임
+Ball	공
+Lamp	램프
+Light on	불 켜짐
+Light off	불 꺼짐
+Closet	옷장
+Go outside	밖으로
+Microphone	마이크
+Microphone: {0}	마이크: {0}
+Previous room: {0}	이전 방: {0}
+Next room: {0}	다음 방: {0}
+Shop	상점
+Camera	카메라
+sleeping	자는 중
+hungry	배고픔
+sick	아픔
+dirty	지저분함
+tired	피곤함
+bored	심심함
+happy	행복함
+Status	상태
+Food {0}%	음식 {0}%
+Health {0}%	건강 {0}%
+Fun {0}%	재미 {0}%
+Energy {0}%	에너지 {0}%
+Level {0}	레벨 {0}
+Pou is {0}	포우 상태: {0}
+Coins: {0}. Get more	코인: {0}. 더 얻기
+Coins: {0}	코인: {0}
+Get more	더 얻기
+Game	게임
+Pause	일시정지
+Outside	밖
+Goal	골
+Pool	당구
+Time almost up	시간이 거의 다 됐어요
+Time low	시간이 얼마 안 남았어요
+Nose up	앞이 들림
+Nose down	앞이 숙여짐
+Fuel very low	연료가 아주 부족해요
+Fuel low	연료가 부족해요
+{0} metres	{0}미터
+middle	가운데
+left	왼쪽
+right	오른쪽
+far left	맨 왼쪽
+far right	맨 오른쪽
+still	정지
+moving left	왼쪽으로 이동 중
+moving right	오른쪽으로 이동 중
+Streak {0}	연속 {0}
+Target is {0}	목표는 {0}
+Ring is {0}	링은 {0}
+Kick at the target	목표를 향해 차기
+Throw at the ring	링을 향해 던지기
+CAPTCHA picture of letters. Use the Share button below to have another app read it	글자가 담긴 CAPTCHA 그림. 아래 공유 버튼으로 다른 앱이 읽게 하세요
+CAPTCHA picture of letters	글자가 담긴 CAPTCHA 그림
+Use the Share button below to have another app read it	아래 공유 버튼으로 다른 앱이 읽게 하세요
+Share the CAPTCHA picture to have it read	CAPTCHA 그림을 공유해서 읽게 하기
+The picture hasn't loaded yet	그림이 아직 안 불러와졌어요
+Please read me the letters in this picture	이 그림에 있는 글자를 읽어 주세요
+Have the CAPTCHA read by	CAPTCHA를 읽어 줄 앱
+Couldn't share the picture: {0}	그림을 공유하지 못했어요: {0}
+black	검정
+white	하양
+grey	회색
+pink	분홍
+red	빨강
+brown	갈색
+orange	주황
+olive	녹갈색
+yellow	노랑
+green	초록
+cyan	청록
+light blue	하늘색
+blue	파랑
+purple	자주
+dark pink	진분홍
+dark red	진빨강
+dark orange	진주황
+dark yellow	진노랑
+dark green	진초록
+dark cyan	진청록
+dark light blue	진하늘색
+dark blue	진파랑
+dark purple	진자주
+dark {0}	진한 {0}
+colour {0}	색 {0}
+row {0}	{0}행
+column {0}	{0}열
+row {0}, column {1}	{0}행 {1}열
+Sad	슬픔
+{0} sad left	슬픈 포우 {0}마리 남음
+Your turn	나의 차례
+{0} colours	{0}가지 색
+Your turn. {0} colours	나의 차례. {0}가지 색
+listen	잘 들어요
+Pou is under cup {0} of {1}	포우는 컵 {1}개 중 {0}번 컵 아래에 있어요
+Shuffling	섞는 중
+Which cup	어느 컵일까요
+Cup {0}	컵 {0}
+group of {0}	{0}개 그룹
+{0} black	검정 {0}
+{0} white	하양 {0}
+{0} grey	회색 {0}
+{0} pink	분홍 {0}
+{0} red	빨강 {0}
+{0} brown	갈색 {0}
+{0} orange	주황 {0}
+{0} olive	녹갈색 {0}
+{0} yellow	노랑 {0}
+{0} green	초록 {0}
+{0} cyan	청록 {0}
+{0} light blue	하늘색 {0}
+{0} blue	파랑 {0}
+{0} purple	자주 {0}
+{0} dark pink	진분홍 {0}
+{0} dark red	진빨강 {0}
+{0} dark orange	진주황 {0}
+{0} dark yellow	진노랑 {0}
+{0} dark green	진초록 {0}
+{0} dark cyan	진청록 {0}
+{0} dark light blue	진하늘색 {0}
+{0} dark blue	진파랑 {0}
+{0} dark purple	진자주 {0}
+{0} colour {1}	색 {1} {0}
+card	카드
+Matched {0}	짝 맞춤 {0}
+Hidden	숨김
+Number {0}	숫자 {0}
+selected	선택됨
+empty	빈칸
+given	고정
+notes {0}	메모 {0}
+conflict	충돌
+block {0}	블록 {0}
+you	나
+opponent	상대
+Draw path	경로 그리기
+Draw line	선 그리기
+Trace word	단어 따라가기
+Connect	연결
+Draw path through {0} cells	{0}칸을 지나는 경로 그리기
+Draw line through {0} cells	{0}칸을 지나는 선 그리기
+Trace word through {0} cells	{0}칸으로 단어 따라가기
+Connect through {0} cells	{0}칸 연결
+Removed	제거됨
+{0} picked	{0}개 선택
+Removed. {0} picked	제거됨. {0}개 선택
+Start	시작
+Not next to the last one	마지막 칸 옆이 아니에요
+New path started here	여기서 새 경로 시작
+Not next to the last one. New path started here	마지막 칸 옆이 아니에요. 여기서 새 경로 시작
+Clear picked cells	선택한 칸 지우기
+Cleared	지워짐
+picked {0}	{0} 선택됨
+picked	선택됨
+Slide row {0} left	{0}행 왼쪽으로 밀기
+Slide row {0} right	{0}행 오른쪽으로 밀기
+Slide column {0} up	{0}열 위로 밀기
+Slide column {0} down	{0}열 아래로 밀기
+Wait, Pous are falling	잠깐, 포우가 떨어지는 중이에요
+Picked. Slide buttons are at the top	선택했어요. 밀기 버튼은 위쪽에 있어요
+Slide buttons are at the top	밀기 버튼은 위쪽에 있어요
+Shuffle, {0} left	섞기, {0}번 남음
+Shuffle	섞기
+{0} Pou	{0} 포우
+{0} line	{0} 선
+Find {0}, spelled {1}	{0} 찾기, 철자는 {1}
+Word: {0}, {1}	단어: {0}, {1}
+{0} touching	{0}개 맞닿음
+tomato	토마토
+water	물
+broccoli	브로콜리
+burger	햄버거
+cupcake	컵케이크
+corn	옥수수
+jelly beans	젤리빈
+lollipop	롤리팝
+colour bomb	컬러 폭탄
+striped	줄무늬
+clears row	가로줄 제거
+clears column	세로줄 제거
+bomb	폭탄
+ice over {0}	{0} 위에 얼음
+double ring	이중 링
+ring	링
+coin	코인
+Rings {0}	링 {0}
+Lollipops {0}	롤리팝 {0}
+Swap {0} at {1} with {2} at {3}	{1}의 {0}와 {3}의 {2} 바꾸기
+Hint	힌트
+Wait, foods are moving	잠깐, 음식이 움직이는 중이에요
+Shooting {0}, next {1}	발사: {0}, 다음: {1}
+Shooting {0}	발사: {0}
+next {0}	다음: {0}
+Pops {0}	터지는 수 {0}
+off the wall	벽에 튕기기
+straight up	똑바로 위
+{0} degrees left	왼쪽 {0}도
+{0} degrees right	오른쪽 {0}도
+{0} away	{0} 거리
+No {0} balls on the star. Shoot anywhere: aim buttons below	별에 {0} 공이 없어요. 아무 데나 쏘세요: 조준 버튼은 아래에 있어요
+No {0} balls on the star	별에 {0} 공이 없어요
+Shoot anywhere	아무 데나 쏘세요
+aim buttons below	조준 버튼은 아래에 있어요
+Shoot {0}	{0} 쏘기
+Wait for the ball	공을 기다리세요
+High throw	높게 던지기
+Medium throw	중간으로 던지기
+Low throw	낮게 던지기
+Keep a finger on the lower part of the screen and slide it left and right; Pou follows it	화면 아래쪽에 손가락을 댄 채로 좌우로 미세요. 포우가 따라와요
+A tone plays from the side of the next falling food, relative to Pou	다음에 떨어질 음식 쪽에서 포우 기준으로 소리가 나요
+slide toward it	그쪽으로 미세요
+It turns bright when Pou is right under it	포우가 바로 아래에 있으면 소리가 밝아져요
+A harsh pulsing buzz is a bad object about to land on Pou	거칠게 울리는 진동음은 나쁜 물건이 포우 위로 떨어진다는 뜻이에요
+slide away	피해서 미세요
+Hold anywhere below the top bar to rise, let go to fall	위쪽 막대 아래 아무 곳이나 누르고 있으면 올라가고, 떼면 떨어져요
+The tone shows where the gap in the clouds is	소리로 구름 사이 빈틈 위치를 알려 줘요
+higher pitch means the gap is above Pou, so hold; lower means let go	높은 음이면 빈틈이 포우보다 위에 있으니 누르고, 낮은 음이면 떼세요
+Keep it at the middle pitch	가운데 음높이를 유지하세요
+It pulses when Pou is close to a cloud	포우가 구름에 가까워지면 소리가 맥박처럼 울려요
+Tap below the top bar to fly up; Pou falls otherwise	위쪽 막대 아래를 탭하면 위로 날아요. 안 그러면 떨어져요
+The tone shows where the gap in the next trees is	소리로 다음 나무 사이 빈틈 위치를 알려 줘요
+higher pitch means the gap is above Pou, so tap; lower means wait	높은 음이면 빈틈이 포우보다 위에 있으니 탭하고, 낮은 음이면 기다리세요
+It pulses near a trunk	나무 기둥 가까이에서 소리가 맥박처럼 울려요
+Tap below the top bar to jump; hold longer to jump higher and further; tap again in the air to double-jump	위쪽 막대 아래를 탭하면 점프해요. 길게 누르면 더 높고 멀리 뛰어요. 공중에서 한 번 더 탭하면 2단 점프
+Ticks speed up as Pou nears the edge of the ledge	포우가 절벽 끝에 가까워질수록 째깍 소리가 빨라져요
+Jump at the chime	차임이 울리면 점프
+a high chime means the next ledge is higher, a low chime means lower	높은 차임은 다음 절벽이 더 높다는 뜻, 낮은 차임은 더 낮다는 뜻이에요
+In the air, a pulsing warning means Pou is too low to reach the next ledge	공중에서 맥박 같은 경고음은 너무 낮아서 다음 절벽에 닿지 못한다는 뜻이에요
+double-jump	2단 점프
+Swipe up or down below the top bar to change lanes; there are three	위쪽 막대 아래에서 위나 아래로 스와이프해서 차선을 바꾸세요. 차선은 3개예요
+When something is in your way, a rising two-note chime means swipe up, a falling one means swipe down	앞에 장애물이 있을 때, 올라가는 두 음 차임은 위로 스와이프, 내려가는 차임은 아래로 스와이프
+A deep bell means a pit is coming	낮은 종소리는 구덩이가 다가온다는 뜻이에요
+the chime then leads you to the lane with the bridge, or above it	그다음 차임이 다리가 있는 차선이나 그 위로 안내해 줘요
+Swipe to clear the next obstacle	스와이프해서 다음 장애물을 넘으세요
+a high rising chime means swipe up for a cloud, a chime on the right means swipe right for a tree, a low falling chime means swipe down for an anthill	높이 올라가는 차임은 구름이니 위로, 오른쪽에서 나는 차임은 나무니 오른쪽으로, 낮게 내려가는 차임은 개미집이니 아래로 스와이프
+Wrong swipes cost time	잘못 스와이프하면 시간이 줄어요
+You play on the left	나는 왼쪽에서 플레이해요
+Hold the far left quarter of the screen to move left, the next quarter to move right, and the right half to jump	화면 맨 왼쪽 4분의 1을 누르면 왼쪽으로, 그다음 4분의 1은 오른쪽으로, 오른쪽 절반은 점프
+A tone plays from where the ball will come down, relative to Pou	공이 떨어질 곳에서 포우 기준으로 소리가 나요
+move toward it until it is centred and bright	소리가 가운데에서 밝아질 때까지 그쪽으로 움직이세요
+Shoot Pous to make groups of 3 or more of the same colour	포우를 쏴서 같은 색을 3개 이상 모으세요
+The list shows every place your Pou can land, best first, with how many would pop	목록에는 포우가 닿을 수 있는 모든 자리가 터지는 수와 함께 좋은 순서로 나와요
+Double tap one to shoot there	하나를 두 번 탭하면 그곳으로 쏴요
+The current and next colour are spoken after each shot	쏠 때마다 지금 색과 다음 색을 읽어 줘요
+Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core	도는 별에 포우를 쏴서 같은 색을 3개 이상 모으세요. 검은 중심 주변을 모두 없애세요
+The list shows balls of your colour you can hit, by direction and group size	목록에는 맞힐 수 있는 내 색 공이 방향과 그룹 크기별로 나와요
+Double tap one to shoot at it	하나를 두 번 탭하면 그 공을 향해 쏴요
+Don't let the star reach your launcher	별이 발사대에 닿지 않게 하세요
+Throw the ball into the hoop on the right	오른쪽 골대에 공을 던져 넣으세요
+Choose a high, medium or low throw; each one is aimed at the hoop	높게, 중간, 낮게 던지기 중 고르세요. 모두 골대를 향해요
+Clean shots that don't touch the rim score more and give more time	림에 닿지 않은 깔끔한 슛은 점수와 시간을 더 줘요
+Tilt the phone left and right to steer Pou as it bounces up from platform to platform	휴대폰을 좌우로 기울여서 발판에서 발판으로 튀어 오르는 포우를 움직이세요
+A tone plays from the side of the next platform	다음 발판 쪽에서 소리가 나요
+tilt toward it until the tone turns bright	소리가 밝아질 때까지 그쪽으로 기울이세요
+Going off one side brings Pou back on the other	한쪽 끝으로 나가면 반대쪽에서 다시 나와요
+Tilt the phone left and right to dodge the clouds coming up from below	휴대폰을 좌우로 기울여서 아래에서 올라오는 구름을 피하세요
+When a cloud is about to hit Pou, a pulsing warning plays from the side to move to	구름이 포우에 부딪히려 하면 피할 방향에서 맥박 같은 경고음이 나요
+tilt that way until it stops	멈출 때까지 그쪽으로 기울이세요
+Tilt the phone to roll Pou left and right and drop through the gaps in each floor	휴대폰을 기울여 포우를 좌우로 굴리고 각 층의 빈틈으로 떨어지세요
+A tone plays from the side of the next gap	다음 빈틈 쪽에서 소리가 나요
+A pulsing warning means Pou is getting close to the top of the screen	맥박 같은 경고음은 포우가 화면 위쪽에 가까워졌다는 뜻이에요
+Double tap a Pou to pick it; then use the slide buttons to move its row or column by one step	포우를 두 번 탭해서 고른 다음, 밀기 버튼으로 그 행이나 열을 한 칸씩 움직이세요
+Rows and columns wrap around	행과 열은 끝에서 반대쪽으로 이어져요
+A move only counts if it lines up 3 or more touching Pous of one colour	같은 색 포우가 3개 이상 맞닿아 줄을 이룰 때만 이동이 인정돼요
+Each Pou is labelled with its colour and the size of its group	각 포우에는 색과 그룹 크기가 표시돼요
+Connect the two Pous of each colour with a line, and fill every square	같은 색 포우 두 개를 선으로 잇고 모든 칸을 채우세요
+Double tap a Pou to start, then double tap the squares next to each other along the way, ending on the other Pou of that colour, and choose Draw line	포우를 두 번 탭해서 시작하고, 이웃한 칸을 차례로 두 번 탭해서 같은 색의 다른 포우에서 끝낸 다음 선 그리기를 고르세요
+Squares are labelled with their colour	칸에는 색이 표시돼요
+Pou means an end, line means part of a line	포우는 끝점, 선은 선의 일부라는 뜻이에요
+Find the word in the grid of letters	글자판에서 단어를 찾으세요
+Double tap its letters in order, each one next to the last, up, down, left or right, then choose Trace word	글자를 순서대로 두 번 탭하세요. 각 글자는 앞 글자의 위, 아래, 왼쪽, 오른쪽 옆이에요. 그다음 단어 따라가기를 고르세요
+The word is the first item	단어는 첫 번째 항목에 있어요
+Connect two or more touching Pous of the same colour to clear them	맞닿은 같은 색 포우를 2개 이상 연결해서 없애세요
+Double tap them one after another, up, down, left or right, then choose Connect	위, 아래, 왼쪽, 오른쪽으로 하나씩 차례로 두 번 탭한 다음 연결을 고르세요
+End on a Pou you already picked to close a loop	이미 고른 포우에서 끝내면 고리가 만들어져요
+that clears every Pou of that colour	그러면 그 색 포우가 모두 사라져요
+Each Pou is labelled with its colour and how many same-coloured Pous touch it	각 포우에는 색과 맞닿은 같은 색 포우의 수가 표시돼요
+Swap two neighbouring foods to make a line of 3 or more of the same food	이웃한 음식 두 개를 바꿔서 같은 음식을 3개 이상 한 줄로 만드세요
+Double tap one food, then a food next to it	음식 하나를 두 번 탭하고, 그 옆 음식을 두 번 탭하세요
+Ring levels	링 레벨
+clear the foods on rings	링 위의 음식을 없애세요
+Lollipop levels	롤리팝 레벨
+bring lollipops down to the bottom row	롤리팝을 맨 아래 줄까지 내리세요
+The Hint item names a good swap	힌트 아이템이 좋은 바꾸기를 알려 줘요
+Each time Pou lands, a chime plays on the side to tap	포우가 착지할 때마다 탭할 쪽에서 차임이 울려요
+Left hops one step, right hops two and jumps over water	왼쪽은 한 칸, 오른쪽은 두 칸 뛰어서 물을 건너요
+A brighter chime means a coin	더 밝은 차임은 코인이라는 뜻이에요
+Each time Pou lands, a chime plays on the side with a real platform	포우가 착지할 때마다 진짜 발판이 있는 쪽에서 차임이 울려요
+tap that half of the screen	화면의 그쪽 절반을 탭하세요
+A low buzz means neither side is safe	낮은 진동음은 양쪽 다 위험하다는 뜻이에요
+Swipe through the Pous and double tap the sad ones	포우들을 스와이프해서 살펴보고 슬픈 포우를 두 번 탭하세요
+Each is labelled sad or happy	각각 슬픔 또는 행복함으로 표시돼요
+Tapping a happy Pou costs time	행복한 포우를 탭하면 시간이 줄어요
+each colour is spoken as the game plays it	게임이 들려주는 색을 하나씩 읽어 줘요
+When it says your turn, double tap the colours in the same order	나의 차례라고 하면 같은 순서로 색을 두 번 탭하세요
+Red is top left, green top right, blue bottom left, yellow bottom right	빨강은 왼쪽 위, 초록은 오른쪽 위, 파랑은 왼쪽 아래, 노랑은 오른쪽 아래
+Pou hides under a cup and the cups are shuffled	포우가 컵 아래에 숨고 컵이 섞여요
+While they move, a tone follows the cup with Pou in it, from left to right	컵이 움직이는 동안 포우가 든 컵을 소리가 왼쪽에서 오른쪽으로 따라가요
+When the tone stops, double tap that cup	소리가 멈추면 그 컵을 두 번 탭하세요
+Cups are numbered from the left	컵은 왼쪽부터 번호가 매겨져 있어요
+Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous	각 포우에는 색과 맞닿은 같은 색 포우 그룹의 크기가 표시돼요
+Double tap any Pou in a group of 3 or more	3개 이상인 그룹의 포우를 아무거나 두 번 탭하세요
+Smaller groups cost time	작은 그룹은 시간이 줄어요
+Make all Pous the same colour	모든 포우를 같은 색으로 만드세요
+Double tapping a Pou switches it between the two colours	포우를 두 번 탭하면 두 색이 서로 바뀌어요
+The first item says how many of each colour there are	첫 번째 항목에 색별 개수가 나와요
+flip the smaller group	작은 쪽 그룹을 뒤집으세요
+At the start of each level the cards are shown one by one and spoken with their position	각 레벨이 시작될 때 카드가 한 장씩 보여지고 위치와 함께 읽어 줘요
+Then double tap two cards to turn them over; matching pairs stay open	그다음 카드 두 장을 두 번 탭해서 뒤집으세요. 짝이 맞으면 열린 채로 있어요
+First pick a number from the number buttons below the board, then double tap empty cells to write it	먼저 판 아래 숫자 버튼에서 숫자를 고르고, 빈칸을 두 번 탭해서 쓰세요
+Double tap a cell that has the selected number to erase it	선택한 숫자가 있는 칸을 두 번 탭하면 지워져요
+Writing a second number into a cell adds a note	칸에 두 번째 숫자를 쓰면 메모가 추가돼요
+Hold the right half of the screen to drive, the left half to reverse	화면 오른쪽 절반을 누르면 앞으로, 왼쪽 절반은 후진
+The road tone rises for uphill and falls for downhill	오르막에서는 도로 소리가 올라가고 내리막에서는 내려가요
+A pulsing warning means you are tipping over	맥박 같은 경고음은 뒤집히려 한다는 뜻이에요
+low on the left means nose up, let go	왼쪽에서 낮은 음은 앞이 들렸다는 뜻이니 손을 떼세요
+High on the right means nose down	오른쪽에서 높은 음은 앞이 숙여졌다는 뜻이에요
+Chimes are coins, deep bells are fuel	차임은 코인, 낮은 종소리는 연료예요
+Beach Volley	Beach Volley
+Cliff Dash	Cliff Dash
+Cliff Jump	Cliff Jump
+Cloud Pass	Cloud Pass
+Color Match	Color Match
+Color Tap	Color Tap
+Find Pou	Find Pou
+Food Drop	Food Drop
+Food Swap	Food Swap
+Four Pous	Four Pous
+Free Fall	Free Fall
+Hill Drive	Hill Drive
+Hoops	Hoops
+Jet Pou	Jet Pou
+Match Tap	Match Tap
+Memory	Memory
+Pet Walk	Pet Walk
+Pou Popper	Pou Popper
+Pou Sounds	Pou Sounds
+Sad Tap	Sad Tap
+Sky Hop	Sky Hop
+Sky Jump	Sky Jump
+Star Popper	Star Popper
+Sudoku	Sudoku
+Tic Tac Pou	Tic Tac Pou
+Tumble	Tumble
+Water Hop	Water Hop
+Word Find	Word Find
+account	계정
+account option	계정 옵션
+achievements	업적
+app ad	앱 광고
+balls	공
+beards	턱수염
+bluetooth	블루투스
+bluetooth hidden	블루투스 숨김
+bluetooth off	블루투스 꺼짐
+bluetooth on	블루투스 켜짐
+body colors	몸 색깔
+buy cash	현금으로 구매
+buy coin	코인 구매
+buy locked	구매 잠김
+buy star	별 구매
+car	차
+car colors	차 색상
+car engine	엔진
+car models	차 종류
+car suspensions	용수철
+car tires	타이어
+car wheels	바퀴
+clouds	구름
+coin add	코인 추가
+coin big	큰 코인
+coin med	중간 코인
+coin tiny	작은 코인
+coin xtiny	아주 작은 코인
+coins 5 tiny	작은 코인 5개
+crown	왕관
+dirt	먼지
+doors	문
+empty slot	빈 슬롯
+energy	에너지
+eye colors	눈 색깔
+eyeglasses	안경
+eyelashes	속눈썹
+eyeliners	아이라이너
+eyeshadows	아이섀도우
+fb	fb
+floaters	튜브
+flowers	꽃
+friends	친구들
+friends option	친구 옵션
+fullness	포만감
+fun	재미
+garage	차고
+garden	정원
+giromax	giromax
+go home	집으로 가기
+goals	골대
+guestbook	방명록
+hats	모자
+headbands	머리띠
+health	건강
+home	홈
+house	집
+icon	아이콘
+insta	insta
+lamps	램프
+lang	언어
+less	줄이기
+lipsticks	립스틱
+masks	가면
+merchandise	포우 상점
+minus	빼기
+more	더 보기
+mustaches	콧수염
+name option	이름 옵션
+neckwear	목
+next green	다음 초록
+next naked	다음 벗은 모습
+off	꺼짐
+on	켜짐
+open door	문 열기
+outfits	복장
+pack	팩
+password off	비밀번호 끔
+password on	비밀번호 켬
+pet	펫
+pet body colors	펫 몸 색깔
+pet feet colors	펫 발 색깔
+pet head colors	펫 머리 색깔
+pet kinds	펫 종류
+pet nose colors	펫 코 색깔
+phones	폰
+photos	사진
+pillows	베개
+playground	운동장
+plus	더하기
+pools	수영장
+potions	약
+pou3d	pou3d
+pou3dx	pou3dx
+prev	이전
+prev naked	이전 벗은 모습
+privacy	개인정보
+refresh	새로고침
+remove	제거
+rename	이름 바꾸기
+rename option	이름 바꾸기 옵션
+roofs	지붕
+scenes	배경
+search	찾기
+settings	설정
+shoes	신발
+showers	샤워기
+skateboard	스케이트보드
+skateboard deck	스케이트보드 데크
+skateboard wheels	스케이트보드 바퀴
+soaps	비누
+star	별
+star L	별 왼쪽
+star LR	별 양쪽
+star R	별 오른쪽
+star sm L	작은 별 왼쪽
+star sm LR	작은 별 양쪽
+star sm R	작은 별 오른쪽
+stickers	스티커
+thermometer	체온계
+toyze	toyze
+twitter X	twitter X
+video	동영상
+video X	동영상 X
+wallpapers	벽지
+wifi	와이파이
+wifi off	와이파이 꺼짐
+wifi on	와이파이 켜짐
+wigs	가발
+windows	창문
+zazzle	zazzle
