@@ -536,3 +536,46 @@ wifi on
 wigs
 windows
 zazzle
+light orange
+{0} light orange
+top left
+top right
+bottom left
+bottom right
+Solved
+{0} by {1}
+{0} left
+Cleared {0}
+frenzy
+Too small, time lost
+Slide row {0} left {1}
+Slide row {0} right {1}
+Slide column {0} up {1}
+Slide column {0} down {1}
+matches {0}
+Matched
+No match
+No matching moves
+Start on a Pou or line
+Can't start here
+Reached {0} Pou
+Choose Draw line
+Connected
+{0} of {1} connected
+{0} empty
+Loop closed
+Choose Connect
+Loop
+clears all {0} {1}
+Chain of {0} {1}
+smaller group first
+Matching groups of 3 or more same-coloured Pous are listed first, largest first: double tap one to clear it
+The full grid is below
+Tapping a group smaller than 3 costs time
+The first item says how many of each colour there are, smaller group first: flip the smaller group
+Matching slides are listed at the top, best first: double tap one to slide that row or column
+You can also double tap any Pou below to pick it, then use the slide buttons at the top to move its row or column
+Loops and best chains are listed at the top: double tap one to connect it
+You can also build your own path by double tapping touching Pous of the same colour below, then choosing Connect
+Closing a loop clears every Pou of that colour
+The list shows balls of your colour you can hit, best first, by group size and direction

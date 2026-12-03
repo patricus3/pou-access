@@ -536,3 +536,36 @@ wifi on	وای‌فای روشن
 wigs	کلاه گیس
 windows	پنجره ها
 zazzle	zazzle
+light orange	نارنجی روشن
+{0} light orange	{0} نارنجی روشن
+top left	بالا چپ
+top right	بالا راست
+bottom left	پایین چپ
+bottom right	پایین راست
+Solved	حل شد
+{0} by {1}	{0} در {1}
+{0} left	{0} باقی‌مانده
+Cleared {0}	{0} پاک شد
+frenzy	هیجان
+Too small, time lost	خیلی کوچک، وقت کم شد
+Slide row {0} left {1}	ردیف {0} را {1} به چپ بکش
+Slide row {0} right {1}	ردیف {0} را {1} به راست بکش
+Slide column {0} up {1}	ستون {0} را {1} به بالا بکش
+Slide column {0} down {1}	ستون {0} را {1} به پایین بکش
+matches {0}	{0} جور می‌شود
+Matched	جور شد
+No match	جور نشد
+No matching moves	حرکت جوری نیست
+Start on a Pou or line	از یک پو یا خط شروع کن
+Can't start here	اینجا نمی‌شود شروع کرد
+Reached {0} Pou	به پو {0} رسیدی
+Choose Draw line	رسم خط را انتخاب کن
+Connected	وصل شد
+{0} of {1} connected	{0} از {1} وصل شده
+{0} empty	{0} خالی
+Loop closed	حلقه بسته شد
+Choose Connect	اتصال را انتخاب کن
+Loop	حلقه
+clears all {0} {1}	همه {0} {1} را پاک می‌کند
+Chain of {0} {1}	زنجیره {0} {1}
+smaller group first	گروه کوچک‌تر اول

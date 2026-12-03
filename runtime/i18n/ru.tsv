@@ -536,3 +536,36 @@ wifi on	wifi вкл
 wigs	парики
 windows	окна
 zazzle	zazzle
+light orange	светло-оранжевый
+{0} light orange	{0} светло-оранжевый
+top left	сверху слева
+top right	сверху справа
+bottom left	снизу слева
+bottom right	снизу справа
+Solved	Решено
+{0} by {1}	{0} на {1}
+{0} left	осталось {0}
+Cleared {0}	Убрано {0}
+frenzy	безумие
+Too small, time lost	Слишком мало, потеря времени
+Slide row {0} left {1}	Сдвинуть ряд {0} влево на {1}
+Slide row {0} right {1}	Сдвинуть ряд {0} вправо на {1}
+Slide column {0} up {1}	Сдвинуть столбец {0} вверх на {1}
+Slide column {0} down {1}	Сдвинуть столбец {0} вниз на {1}
+matches {0}	совпадает {0}
+Matched	Совпадение
+No match	Нет совпадения
+No matching moves	Нет доступных ходов
+Start on a Pou or line	Начните с Поу или линии
+Can't start here	Здесь нельзя начать
+Reached {0} Pou	Достигнут {0} Поу
+Choose Draw line	Выберите Провести линию
+Connected	Соединено
+{0} of {1} connected	{0} из {1} соединено
+{0} empty	{0} пустых
+Loop closed	Петля замкнута
+Choose Connect	Выберите Соединить
+Loop	Петля
+clears all {0} {1}	убирает все {0} {1}
+Chain of {0} {1}	Цепочка из {0} {1}
+smaller group first	сначала меньшая группа

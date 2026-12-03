@@ -536,3 +536,36 @@ wifi on	wifi be
 wigs	parókák
 windows	ablakok
 zazzle	zazzle
+light orange	világosnarancs
+{0} light orange	{0} világosnarancs
+top left	bal felső
+top right	jobb felső
+bottom left	bal alsó
+bottom right	jobb alsó
+Solved	Megoldva
+{0} by {1}	{0} szor {1}
+{0} left	{0} maradt
+Cleared {0}	{0} eltávolítva
+frenzy	őrület
+Too small, time lost	Túl kicsi, időveszteség
+Slide row {0} left {1}	{0}. sor balra {1}
+Slide row {0} right {1}	{0}. sor jobbra {1}
+Slide column {0} up {1}	{0}. oszlop fel {1}
+Slide column {0} down {1}	{0}. oszlop le {1}
+matches {0}	{0} találat
+Matched	Találat
+No match	Nincs találat
+No matching moves	Nincs érvényes lépés
+Start on a Pou or line	Kezdj egy Pou-n vagy vonalon
+Can't start here	Itt nem lehet kezdeni
+Reached {0} Pou	Elérted a {0} Pou-t
+Choose Draw line	Válaszd a Vonal rajzolása gombot
+Connected	Összekötve
+{0} of {1} connected	{0} / {1} összekötve
+{0} empty	{0} üres
+Loop closed	Hurok bezárva
+Choose Connect	Válaszd az Összekötés gombot
+Loop	Hurok
+clears all {0} {1}	törli mind a {0} {1} elemet
+Chain of {0} {1}	{0} {1} lánc
+smaller group first	kisebb csoport elöl

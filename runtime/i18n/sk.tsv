@@ -536,3 +536,36 @@ wifi on	wifi zapnuté
 wigs	parochne
 windows	okná
 zazzle	zazzle
+light orange	svetlooranžová
+{0} light orange	{0} svetlooranžová
+top left	vľavo hore
+top right	vpravo hore
+bottom left	vľavo dole
+bottom right	vpravo dole
+Solved	Vyriešené
+{0} by {1}	{0} krát {1}
+{0} left	zostáva {0}
+Cleared {0}	Odstránených {0}
+frenzy	šialenstvo
+Too small, time lost	Príliš malé, strata času
+Slide row {0} left {1}	Posuň riadok {0} doľava o {1}
+Slide row {0} right {1}	Posuň riadok {0} doprava o {1}
+Slide column {0} up {1}	Posuň stĺpec {0} hore o {1}
+Slide column {0} down {1}	Posuň stĺpec {0} dole o {1}
+matches {0}	spojí {0}
+Matched	Spojené
+No match	Žiadna zhoda
+No matching moves	Žiadne platné ťahy
+Start on a Pou or line	Začni na Pou alebo čiare
+Can't start here	Tu sa nedá začať
+Reached {0} Pou	Dosiahnutý {0} Pou
+Choose Draw line	Zvoľ Nakresliť čiaru
+Connected	Spojené
+{0} of {1} connected	{0} z {1} spojených
+{0} empty	{0} prázdnych
+Loop closed	Slučka uzavretá
+Choose Connect	Zvoľ Spojiť
+Loop	Slučka
+clears all {0} {1}	odstráni všetkých {0} {1}
+Chain of {0} {1}	Reťaz {0} {1}
+smaller group first	menšia skupina prvá

@@ -72,7 +72,7 @@ final class T {
             re.append(Pattern.quote(en.substring(last)));
             int[] o = new int[order.size()];
             for (int i = 0; i < o.length; i++) o[i] = order.get(i);
-            patterns.add(new Object[]{Pattern.compile(re.toString(), Pattern.DOTALL), tr, o, en.length()});
+            patterns.add(new Object[]{Pattern.compile(re.toString(), Pattern.DOTALL), tr, o, en.length(), en.startsWith("{")});
         }
         // most specific (longest) templates first
         patterns.sort((a, b) -> Integer.compare((Integer) b[3], (Integer) a[3]));
@@ -142,8 +142,12 @@ final class T {
         for (Object[] p : patterns) {
             Matcher m = ((Pattern) p[0]).matcher(core);
             if (!m.matches()) continue;
-            boolean spans = false; // a placeholder never covers several sentences: those are split instead
-            for (int i = 1; i <= m.groupCount() && !spans; i++) spans = SENTENCE.matcher(m.group(i)).find();
+            boolean noComma = (Boolean) p[4];
+            boolean spans = false; // a placeholder never covers several sentences (or commas for leading-placeholder templates)
+            for (int i = 1; i <= m.groupCount() && !spans; i++) {
+                String g = m.group(i);
+                spans = SENTENCE.matcher(g).find() || (noComma && COMMA.matcher(g).find());
+            }
             if (spans) continue;
             String tr = (String) p[1];
             int[] order = (int[]) p[2];

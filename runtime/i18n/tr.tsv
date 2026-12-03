@@ -536,3 +536,36 @@ wifi on	wifi açık
 wigs	peruklar
 windows	pencereler
 zazzle	zazzle
+light orange	açık turuncu
+{0} light orange	{0} açık turuncu
+top left	sol üst
+top right	sağ üst
+bottom left	sol alt
+bottom right	sağ alt
+Solved	Çözüldü
+{0} by {1}	{0} çarpı {1}
+{0} left	{0} kaldı
+Cleared {0}	{0} temizlendi
+frenzy	çılgınlık
+Too small, time lost	Çok küçük, süre azaldı
+Slide row {0} left {1}	{0}. satırı sola {1} kaydır
+Slide row {0} right {1}	{0}. satırı sağa {1} kaydır
+Slide column {0} up {1}	{0}. sütunu yukarı {1} kaydır
+Slide column {0} down {1}	{0}. sütunu aşağı {1} kaydır
+matches {0}	{0} eşleştirir
+Matched	Eşleşti
+No match	Eşleşme yok
+No matching moves	Eşleşen hamle yok
+Start on a Pou or line	Bir Pou veya çizgiden başla
+Can't start here	Buradan başlanamaz
+Reached {0} Pou	{0} Pou'ya ulaşıldı
+Choose Draw line	Çizgi çiz'i seç
+Connected	Bağlandı
+{0} of {1} connected	{1} taneden {0} bağlı
+{0} empty	{0} boş
+Loop closed	Döngü kapandı
+Choose Connect	Bağla'yı seç
+Loop	Döngü
+clears all {0} {1}	tüm {0} {1} temizler
+Chain of {0} {1}	{0} {1} zinciri
+smaller group first	önce küçük grup

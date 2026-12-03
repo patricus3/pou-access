@@ -536,3 +536,36 @@ wifi on	wifi ενεργό
 wigs	περούκες
 windows	παράθυρα
 zazzle	zazzle
+light orange	ανοιχτό πορτοκαλί
+{0} light orange	{0} ανοιχτό πορτοκαλί
+top left	πάνω αριστερά
+top right	πάνω δεξιά
+bottom left	κάτω αριστερά
+bottom right	κάτω δεξιά
+Solved	Λύθηκε
+{0} by {1}	{0} επί {1}
+{0} left	μένουν {0}
+Cleared {0}	Καθαρίστηκαν {0}
+frenzy	φρενίτιδα
+Too small, time lost	Πολύ μικρό, χάθηκε χρόνος
+Slide row {0} left {1}	Σύρε τη σειρά {0} αριστερά {1}
+Slide row {0} right {1}	Σύρε τη σειρά {0} δεξιά {1}
+Slide column {0} up {1}	Σύρε τη στήλη {0} πάνω {1}
+Slide column {0} down {1}	Σύρε τη στήλη {0} κάτω {1}
+matches {0}	ταιριάζει {0}
+Matched	Ταιριάστηκε
+No match	Κανένα ταίριασμα
+No matching moves	Καμία κίνηση ταιριάσματος
+Start on a Pou or line	Ξεκίνα από ένα Pou ή γραμμή
+Can't start here	Δεν μπορείς να ξεκινήσεις εδώ
+Reached {0} Pou	Έφτασες στο {0} Pou
+Choose Draw line	Επίλεξε Σχεδίαση γραμμής
+Connected	Συνδέθηκε
+{0} of {1} connected	{0} από {1} συνδεδεμένα
+{0} empty	{0} κενά
+Loop closed	Ο βρόχος έκλεισε
+Choose Connect	Επίλεξε Σύνδεση
+Loop	Βρόχος
+clears all {0} {1}	καθαρίζει όλα τα {0} {1}
+Chain of {0} {1}	Αλυσίδα {0} {1}
+smaller group first	μικρότερη ομάδα πρώτα

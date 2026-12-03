@@ -536,3 +536,36 @@ wifi on	wifi włączone
 wigs	fryzury
 windows	okna
 zazzle	zazzle
+light orange	jasnopomarańczowy
+{0} light orange	{0} jasnopomarańczowy
+top left	lewy górny
+top right	prawy górny
+bottom left	lewy dolny
+bottom right	prawy dolny
+Solved	Rozwiązane
+{0} by {1}	{0} na {1}
+{0} left	zostało {0}
+Cleared {0}	Usunięto {0}
+frenzy	szał
+Too small, time lost	Za mało, strata czasu
+Slide row {0} left {1}	Przesuń wiersz {0} w lewo o {1}
+Slide row {0} right {1}	Przesuń wiersz {0} w prawo o {1}
+Slide column {0} up {1}	Przesuń kolumnę {0} w górę o {1}
+Slide column {0} down {1}	Przesuń kolumnę {0} w dół o {1}
+matches {0}	dopasowuje {0}
+Matched	Dopasowano
+No match	Brak dopasowania
+No matching moves	Brak pasujących ruchów
+Start on a Pou or line	Zacznij na Pou lub linii
+Can't start here	Nie można tu zacząć
+Reached {0} Pou	Osiągnięto {0} Pou
+Choose Draw line	Wybierz Narysuj linię
+Connected	Połączono
+{0} of {1} connected	{0} z {1} połączonych
+{0} empty	{0} pustych
+Loop closed	Pętla zamknięta
+Choose Connect	Wybierz Połącz
+Loop	Pętla
+clears all {0} {1}	usuwa wszystkie {0} {1}
+Chain of {0} {1}	Łańcuch {0} {1}
+smaller group first	mniejsza grupa najpierw

@@ -536,3 +536,36 @@ wifi on	wifi attivato
 wigs	parrucche
 windows	finestre
 zazzle	zazzle
+light orange	arancione chiaro
+{0} light orange	{0} arancione chiaro
+top left	in alto a sinistra
+top right	in alto a destra
+bottom left	in basso a sinistra
+bottom right	in basso a destra
+Solved	Risolto
+{0} by {1}	{0} per {1}
+{0} left	{0} rimasti
+Cleared {0}	Rimossi {0}
+frenzy	frenesia
+Too small, time lost	Troppo piccolo, tempo perso
+Slide row {0} left {1}	Scorri riga {0} a sinistra di {1}
+Slide row {0} right {1}	Scorri riga {0} a destra di {1}
+Slide column {0} up {1}	Scorri colonna {0} su di {1}
+Slide column {0} down {1}	Scorri colonna {0} giù di {1}
+matches {0}	abbina {0}
+Matched	Abbinato
+No match	Nessun abbinamento
+No matching moves	Nessuna mossa valida
+Start on a Pou or line	Inizia su un Pou o una linea
+Can't start here	Non puoi iniziare qui
+Reached {0} Pou	Raggiunto Pou {0}
+Choose Draw line	Scegli Disegna linea
+Connected	Collegato
+{0} of {1} connected	{0} di {1} collegati
+{0} empty	{0} vuote
+Loop closed	Anello chiuso
+Choose Connect	Scegli Collega
+Loop	Anello
+clears all {0} {1}	elimina tutti i {0} {1}
+Chain of {0} {1}	Catena di {0} {1}
+smaller group first	gruppo più piccolo prima

@@ -536,3 +536,36 @@ wifi on	wifi uključen
 wigs	perike
 windows	prozori
 zazzle	zazzle
+light orange	svijetlonarančasta
+{0} light orange	{0} svijetlonarančasta
+top left	gore lijevo
+top right	gore desno
+bottom left	dolje lijevo
+bottom right	dolje desno
+Solved	Riješeno
+{0} by {1}	{0} puta {1}
+{0} left	preostalo {0}
+Cleared {0}	Uklonjeno {0}
+frenzy	ludilo
+Too small, time lost	Premalo, izgubljeno vrijeme
+Slide row {0} left {1}	Pomakni red {0} lijevo za {1}
+Slide row {0} right {1}	Pomakni red {0} desno za {1}
+Slide column {0} up {1}	Pomakni stupac {0} gore za {1}
+Slide column {0} down {1}	Pomakni stupac {0} dolje za {1}
+matches {0}	spaja {0}
+Matched	Spojeno
+No match	Nema podudaranja
+No matching moves	Nema mogućih poteza
+Start on a Pou or line	Počni na Pou ili liniji
+Can't start here	Ne možeš početi ovdje
+Reached {0} Pou	Dosegnut {0} Pou
+Choose Draw line	Odaberi Nacrtaj liniju
+Connected	Povezano
+{0} of {1} connected	{0} od {1} povezano
+{0} empty	{0} prazno
+Loop closed	Petlja zatvorena
+Choose Connect	Odaberi Poveži
+Loop	Petlja
+clears all {0} {1}	uklanja svih {0} {1}
+Chain of {0} {1}	Lanac od {0} {1}
+smaller group first	manja skupina prva

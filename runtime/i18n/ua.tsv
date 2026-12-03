@@ -536,3 +536,36 @@ wifi on	wifi увімк
 wigs	перуки
 windows	вікна
 zazzle	zazzle
+light orange	світло-помаранчевий
+{0} light orange	{0} світло-помаранчевий
+top left	зверху зліва
+top right	зверху справа
+bottom left	знизу зліва
+bottom right	знизу справа
+Solved	Вирішено
+{0} by {1}	{0} на {1}
+{0} left	залишилось {0}
+Cleared {0}	Прибрано {0}
+frenzy	шаленство
+Too small, time lost	Замало, втрачено час
+Slide row {0} left {1}	Зсунути рядок {0} вліво на {1}
+Slide row {0} right {1}	Зсунути рядок {0} вправо на {1}
+Slide column {0} up {1}	Зсунути стовпець {0} вгору на {1}
+Slide column {0} down {1}	Зсунути стовпець {0} вниз на {1}
+matches {0}	збігається {0}
+Matched	Збіг
+No match	Немає збігу
+No matching moves	Немає доступних ходів
+Start on a Pou or line	Почніть з Поу або лінії
+Can't start here	Тут не можна почати
+Reached {0} Pou	Досягнуто {0} Поу
+Choose Draw line	Виберіть Провести лінію
+Connected	З'єднано
+{0} of {1} connected	{0} з {1} з'єднано
+{0} empty	{0} порожніх
+Loop closed	Петлю замкнуто
+Choose Connect	Виберіть З'єднати
+Loop	Петля
+clears all {0} {1}	прибирає всі {0} {1}
+Chain of {0} {1}	Ланцюжок із {0} {1}
+smaller group first	спочатку менша група

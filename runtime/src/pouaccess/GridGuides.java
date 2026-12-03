@@ -39,16 +39,17 @@ final class GridGuides {
         if (v < 0.2f) return "black";
         if (s < 0.15f) return v > 0.85f ? "white" : "grey";
         String name;
-        if (h < 12 || h >= 340) name = s < 0.55f ? "pink" : "red";
-        else if (h < 40) name = v < 0.6f ? "brown" : "orange";
-        else if (h < 70) name = v < 0.6f ? "olive" : "yellow";
+        if (h < 12 || h >= 332) name = s < 0.65f ? "pink" : "red";
+        else if (h < 40) name = v < 0.55f ? "brown" : (s < 0.6f ? "light orange" : "orange");
+        else if (h < 70) name = (v < 0.6f || (v < 0.75f && s < 0.65f)) ? "olive" : "yellow";
         else if (h < 160) name = "green";
-        else if (h < 200) name = "cyan";
+        else if (h < 198) name = "cyan";
         else if (h < 225) name = s < 0.7f ? "light blue" : "blue";
         else if (h < 260) name = "blue";
-        else if (h < 300) name = "purple";
+        else if (h < 305) name = "purple";
         else name = "pink";
-        if (v < 0.55f && !name.equals("brown") && !name.equals("olive")) name = "dark " + name;
+        if (v < 0.65f && !name.equals("brown") && !name.equals("olive") && !name.equals("yellow")) name = "dark " + name;
+        else if (v < 0.83f && name.equals("yellow")) name = "dark yellow";
         return name;
     }
 
@@ -68,7 +69,15 @@ final class GridGuides {
 
     static String colour(int[] pal, int index) {
         if (pal == null || index < 0 || index >= pal.length) return "colour " + (index + 1);
-        return colorName(pal[index]);
+        String name = colorName(pal[index]);
+        // Guarantee distinct names within a palette even if a future/custom palette has close shades.
+        int limit = Math.min(pal.length, 8);
+        int dupIndex = -1;
+        for (int i = 0; i < limit; i++) {
+            if (i != index && colorName(pal[i]).equals(name)) { dupIndex = i; break; }
+        }
+        if (dupIndex >= 0) return name + " " + (index + 1);
+        return name;
     }
 
     static String pos(int r, int c) { return "row " + (r + 1) + ", column " + (c + 1); }
@@ -80,7 +89,7 @@ final class GridGuides {
             if (after != null) UI.postDelayed(() -> {
                 String t = after.get();
                 if (t != null) g.say(t);
-            }, 220);
+            }, 120);
         };
     }
 
@@ -120,14 +129,17 @@ final class GridGuides {
             int sad = 0;
             for (int r = r0; r <= r1; r++) for (int c = c0; c <= c1; c++) {
                 int i = r * cols + c;
+                if (i < cells.length && Ref.b(cells[i], "h0")) sad++;
+            }
+            s.info("left", sad + " sad left", rect(0, Math.max(175, top - 80), width(g), 60));
+            for (int r = r0; r <= r1; r++) for (int c = c0; c <= c1; c++) {
+                int i = r * cols + c;
                 if (i >= cells.length) continue;
                 boolean isSad = Ref.b(cells[i], "h0");
-                if (isSad) sad++;
                 RectF rect = rect(left + c * w, top + r * h, w, h);
                 Screens.Item it = s.actionButton("cell" + i, isSad ? "Sad" : "happy", rect, tapThenSay(s, this, rect, null));
                 it.state = pos(r - r0, c - c0);
             }
-            s.info("left", sad + " sad left", rect(0, top - 80, width(g), 60));
         }
     }
 
@@ -137,40 +149,76 @@ final class GridGuides {
     // ---------------------------------------------------------------------------------------------
     static final class PouSounds extends Guide {
         static final String[] NAMES = {"Red", "Green", "Blue", "Yellow"};
+        static final String[] CORNERS = {"top left", "top right", "bottom left", "bottom right"};
         private boolean wasPlaying;
-        private int lastIndex = -1;
+        private int spokenCount;
+        private int lastLevel;
+        private int turnToken;
 
         @Override String hint() {
             return "Listen: each colour is spoken as the game plays it. When it says your turn, double tap the colours in the same order. "
                     + "Red is top left, green top right, blue bottom left, yellow bottom right.";
         }
         @Override boolean direct() { return false; }
-        @Override void reset(Object g) { wasPlaying = false; lastIndex = -1; }
+        @Override void reset(Object g) { wasPlaying = false; spokenCount = 0; lastLevel = 0; turnToken++; }
+        @Override void stop() { turnToken++; }
 
         @Override void frame(Object g) {
             boolean playing = Ref.b(g, "S0");
             int idx = Ref.i(g, "R0", 0);
-            Object seq = Ref.get(g, "Q0");
-            if (playing && idx != lastIndex && idx > 0 && seq instanceof List) {
-                try {
-                    Object v = ((List<?>) seq).get(idx - 1);
-                    if (v instanceof Integer && (Integer) v >= 0 && (Integer) v < 4) say(NAMES[(Integer) v]);
-                } catch (Throwable ignored) {}
+            int level = GameGuides.counter(Ref.get(g, "P0"));
+            Object seqObj = Ref.get(g, "Q0");
+            List<?> seq = seqObj instanceof List ? (List<?>) seqObj : null;
+            if (playing && !wasPlaying) {
+                spokenCount = 0;
+                turnToken++;
+                if (lastLevel > 0 && level > lastLevel) say("Level " + level);
             }
-            if (wasPlaying && !playing && seq instanceof List) say("Your turn. " + ((List<?>) seq).size() + " colours.");
-            lastIndex = idx;
+            if (seq != null) {
+                int size = seq.size();
+                if (playing) {
+                    // Speak every colour played so far (R0 advances after each F0 call).
+                    while (spokenCount < idx && spokenCount < size) {
+                        speakColor(seq.get(spokenCount++));
+                    }
+                } else if (wasPlaying) {
+                    // dn2.D0 adds the new random colour, plays it, and immediately sets S0=false, R0=0
+                    // in the same tick. Speak any remaining colour(s) including that final new one,
+                    // then announce "Your turn" after a short delay so it doesn't cut off the colour.
+                    while (spokenCount < size) {
+                        speakColor(seq.get(spokenCount++));
+                    }
+                    final int tok = ++turnToken;
+                    final int n = size;
+                    UI.postDelayed(() -> {
+                        if (tok == turnToken && !Ref.b(g, "S0") && Access.roundRunning(g)) {
+                            say("Your turn. " + n + " colours.");
+                        }
+                    }, 650);
+                }
+            }
+            lastLevel = level;
             wasPlaying = playing;
+        }
+
+        private void speakColor(Object v) {
+            if (v instanceof Integer && (Integer) v >= 0 && (Integer) v < 4) say(NAMES[(Integer) v]);
         }
 
         @Override void items(Object g, Screens s) {
             Object[] pous = arr(g, "X0");
             float halfW = width(g) / 4, halfH = 258;
             boolean playing = Ref.b(g, "S0");
+            int idx = Ref.i(g, "R0", 0);
+            Object seqObj = Ref.get(g, "Q0");
+            int size = seqObj instanceof List ? ((List<?>) seqObj).size() : 0;
+            String status = playing ? "Listen" : size > 0 ? "Your turn, " + (idx + 1) + " of " + size : "Your turn";
+            s.info("status", status, rect(0, 175, width(g), 60));
             for (int i = 0; i < pous.length && i < 4; i++) {
                 float x = Ref.f(pous[i], "d", 0), y = Ref.f(pous[i], "e", 0);
                 RectF r = new RectF(x - halfW, y - halfH, x + halfW, y + halfH);
                 Screens.Item it = s.tapButton("pad" + i, NAMES[i], r);
-                if (playing) it.state = "listen";
+                it.state = playing ? "listen, " + CORNERS[i] : CORNERS[i];
             }
         }
     }
@@ -229,12 +277,14 @@ final class GridGuides {
     static final class MatchTap extends Guide {
         final RisingTime time = new RisingTime();
         @Override String hint() {
-            return "Each Pou is labelled with its colour and the size of its group of touching same-coloured Pous. "
-                    + "Double tap any Pou in a group of 3 or more. Smaller groups cost time.";
+            return "Matching groups of 3 or more same-coloured Pous are listed first, largest first: double tap one to clear it. "
+                    + "The full grid is below. Tapping a group smaller than 3 costs time.";
         }
         @Override boolean direct() { return false; }
         @Override void reset(Object g) { time.reset(); }
         @Override void frame(Object g) { time.check(this, g, "R0", true); }
+
+        static final class GroupInfo { int cell, row, col, colour, size; boolean coin; }
 
         @Override void items(Object g, Screens s) {
             Object[] cells = arr(g, "r1");
@@ -242,16 +292,80 @@ final class GridGuides {
             float left = Ref.f(g, "e1", 0), top = Ref.f(g, "g1", 0), w = Ref.f(g, "n1", 180), h = Ref.f(g, "o1", 162);
             int[] pal = palette(g);
             int[] colours = new int[rows * cols];
-            for (int i = 0; i < colours.length; i++) colours[i] = i < cells.length ? Ref.i(cells[i], "X", -1) : -1;
+            boolean[] coins = new boolean[rows * cols];
+            for (int i = 0; i < colours.length; i++) {
+                colours[i] = i < cells.length ? Ref.i(cells[i], "X", -1) : -1;
+                coins[i] = i < cells.length && Ref.b(cells[i], "c0");
+            }
             int[] group = groups(colours, rows, cols);
+            List<GroupInfo> playable = findPlayableGroups(colours, coins, rows, cols);
+            float barY = Math.max(175, top - 110);
+            int shownGroups = Math.min(playable.size(), 8);
+            float slotW = shownGroups > 0 ? width(g) / shownGroups : width(g);
+            for (int k = 0; k < shownGroups; k++) {
+                GroupInfo gi = playable.get(k);
+                final RectF tapRect = rect(left + gi.col * w, top + gi.row * h, w, h);
+                String label = colour(pal, gi.colour) + ", group of " + gi.size + (gi.coin ? ", coin" : "");
+                Screens.Item it = s.actionButton("grp" + k + "_" + gi.cell, label,
+                        rect(k * slotW, barY, slotW, 95), tapGroup(g, s, tapRect));
+                it.state = pos(gi.row, gi.col);
+            }
             for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) {
                 int i = r * cols + c;
                 if (colours[i] < 0) continue;
                 RectF rect = rect(left + c * w, top + r * h, w, h);
-                String label = colour(pal, colours[i]) + (group[i] >= 3 ? ", group of " + group[i] : "");
-                Screens.Item it = s.actionButton("cell" + i, label, rect, tapThenSay(s, this, rect, null));
+                String label = colour(pal, colours[i])
+                        + (group[i] >= 3 ? ", group of " + group[i] : "")
+                        + (coins[i] ? ", coin" : "");
+                Screens.Item it = s.actionButton("cell" + i, label, rect, tapGroup(g, s, rect));
                 it.state = pos(r, c);
             }
+        }
+
+        private Runnable tapGroup(Object g, Screens s, RectF rect) {
+            return () -> {
+                final int before = score(g);
+                Touch.tap(s.view(), rect.centerX(), rect.centerY());
+                UI.postDelayed(() -> {
+                    int delta = score(g) - before;
+                    if (delta > 0) say("Cleared " + delta + (Ref.b(g, "E1") ? ", frenzy" : ""));
+                    else say("Too small, time lost");
+                }, 120);
+            };
+        }
+
+        static List<GroupInfo> findPlayableGroups(int[] col, boolean[] coins, int rows, int cols) {
+            boolean[] seen = new boolean[col.length];
+            int[] stack = new int[col.length];
+            List<GroupInfo> out = new ArrayList<>();
+            for (int i = 0; i < col.length; i++) {
+                if (seen[i] || col[i] < 0) continue;
+                int sp = 0;
+                stack[sp++] = i;
+                seen[i] = true;
+                int size = 0;
+                boolean coin = false;
+                while (sp > 0) {
+                    int k = stack[--sp];
+                    size++;
+                    if (coins != null && coins[k]) coin = true;
+                    int r = k / cols, c = k % cols;
+                    int[] nb = {r > 0 ? k - cols : -1, r < rows - 1 ? k + cols : -1, c > 0 ? k - 1 : -1, c < cols - 1 ? k + 1 : -1};
+                    for (int n : nb) if (n >= 0 && !seen[n] && col[n] == col[k]) { seen[n] = true; stack[sp++] = n; }
+                }
+                if (size >= 3) {
+                    GroupInfo gi = new GroupInfo();
+                    gi.cell = i;
+                    gi.row = i / cols;
+                    gi.col = i % cols;
+                    gi.colour = col[i];
+                    gi.size = size;
+                    gi.coin = coin;
+                    out.add(gi);
+                }
+            }
+            out.sort((a, b) -> b.size != a.size ? b.size - a.size : (b.coin == a.coin ? a.cell - b.cell : (b.coin ? 1 : -1)));
+            return out;
         }
 
         static int[] groups(int[] col, int rows, int cols) {
@@ -286,34 +400,82 @@ final class GridGuides {
     // ---------------------------------------------------------------------------------------------
     static final class ColorTap extends Guide {
         final RisingTime time = new RisingTime();
+        private int lastPuzzle = -1;
+
         @Override String hint() {
             return "Make all Pous the same colour. Double tapping a Pou switches it between the two colours. "
-                    + "The first item says how many of each colour there are: flip the smaller group.";
+                    + "The first item says how many of each colour there are, smaller group first: flip the smaller group.";
         }
         @Override boolean direct() { return false; }
-        @Override void reset(Object g) { time.reset(); }
-        @Override void frame(Object g) { time.check(this, g, "R0", true); }
+        @Override void reset(Object g) { time.reset(); lastPuzzle = -1; }
+
+        static int[] counts(Object g) {
+            Object[] cells = arr(g, "t1");
+            int cols = Ref.i(g, "a1", 6);
+            int r0 = Ref.i(g, "c1", 0), r1 = Ref.i(g, "e1", 5), c0 = Ref.i(g, "d1", 0), c1 = Ref.i(g, "f1", 5);
+            int a = Ref.i(g, "x1", 0), b = Ref.i(g, "y1", 1), na = 0, nb = 0;
+            for (int r = r0; r <= r1; r++) for (int c = c0; c <= c1; c++) {
+                int i = r * cols + c;
+                if (i >= cells.length) continue;
+                int x = Ref.i(cells[i], "X", -1);
+                if (x == a) na++; else if (x == b) nb++;
+            }
+            return new int[]{a, na, b, nb, r1 - r0 + 1, c1 - c0 + 1};
+        }
+
+        static String summary(Object g) {
+            int[] pal = palette(g);
+            int[] ct = counts(g);
+            int a = ct[0], na = ct[1], b = ct[2], nb = ct[3];
+            // Put the smaller group first so the player immediately hears which colour to flip.
+            if (nb < na) { int ta = a; a = b; b = ta; int tn = na; na = nb; nb = tn; }
+            return na + " " + colour(pal, a) + ", " + nb + " " + colour(pal, b);
+        }
+
+        @Override void frame(Object g) {
+            time.check(this, g, "R0", true);
+            if (Ref.b(g, "u1")) return; // new board not generated yet
+            int puzzle = GameGuides.counter(Ref.get(g, "w1"));
+            if (puzzle > 0 && puzzle != lastPuzzle) {
+                boolean solved = lastPuzzle > 0;
+                lastPuzzle = puzzle;
+                String sum = summary(g);
+                say(solved ? "Solved! " + sum : sum);
+            }
+        }
 
         @Override void items(Object g, Screens s) {
+            if (Ref.b(g, "u1")) return;
             Object[] cells = arr(g, "t1");
             int cols = Ref.i(g, "a1", 6);
             int r0 = Ref.i(g, "c1", 0), r1 = Ref.i(g, "e1", 5), c0 = Ref.i(g, "d1", 0), c1 = Ref.i(g, "f1", 5);
             float left = Ref.f(g, "g1", 0), top = Ref.f(g, "i1", 0), w = Ref.f(g, "p1", 180), h = Ref.f(g, "q1", 180);
             int[] pal = palette(g);
-            int a = Ref.i(g, "x1", 0), b = Ref.i(g, "y1", 1), na = 0, nb = 0;
-            List<Runnable> later = new ArrayList<>();
+            int[] ct = counts(g);
+            int a = ct[0], na = ct[1], b = ct[2], nb = ct[3];
+            if (nb < na) { int ta = a; a = b; b = ta; int tn = na; na = nb; nb = tn; }
+            Screens.Item count = s.info("count", na + " " + colour(pal, a) + ", " + nb + " " + colour(pal, b),
+                    rect(0, Math.max(175, top - 80), width(g), 60));
+            if (count != null) count.state = ct[4] + " by " + ct[5];
             for (int r = r0; r <= r1; r++) for (int c = c0; c <= c1; c++) {
                 final int i = r * cols + c;
                 if (i >= cells.length) continue;
                 int x = Ref.i(cells[i], "X", -1);
-                if (x == a) na++; else nb++;
                 final RectF rect = rect(left + c * w, top + r * h, w, h);
                 final Object cell = cells[i];
-                Screens.Item it = s.actionButton("cell" + i, colour(pal, x), rect,
-                        tapThenSay(s, this, rect, () -> colour(pal, Ref.i(cell, "X", -1))));
+                Screens.Item it = s.actionButton("cell" + i, colour(pal, x), rect, () -> {
+                    final int beforePuzzle = GameGuides.counter(Ref.get(g, "w1"));
+                    Touch.tap(s.view(), rect.centerX(), rect.centerY());
+                    UI.postDelayed(() -> {
+                        if (Ref.b(g, "u1") || GameGuides.counter(Ref.get(g, "w1")) != beforePuzzle) return;
+                        int[] now = counts(g);
+                        int minLeft = Math.min(now[1], now[3]);
+                        String newCol = colour(palette(g), Ref.i(cell, "X", -1));
+                        say(minLeft > 0 ? newCol + ", " + minLeft + " left" : newCol);
+                    }, 120);
+                });
                 it.state = pos(r - r0, c - c0);
             }
-            s.info("count", na + " " + colour(pal, a) + ", " + nb + " " + colour(pal, b), rect(0, top - 80, width(g), 60));
         }
     }
 

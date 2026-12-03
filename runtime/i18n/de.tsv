@@ -536,3 +536,36 @@ wifi on	WLAN an
 wigs	Frisuren
 windows	Fenster
 zazzle	zazzle
+light orange	hellorange
+{0} light orange	{0} hellorange
+top left	oben links
+top right	oben rechts
+bottom left	unten links
+bottom right	unten rechts
+Solved	Gelöst
+{0} by {1}	{0} mal {1}
+{0} left	noch {0}
+Cleared {0}	{0} entfernt
+frenzy	Rausch
+Too small, time lost	Zu klein, Zeit verloren
+Slide row {0} left {1}	Reihe {0} um {1} nach links schieben
+Slide row {0} right {1}	Reihe {0} um {1} nach rechts schieben
+Slide column {0} up {1}	Spalte {0} um {1} nach oben schieben
+Slide column {0} down {1}	Spalte {0} um {1} nach unten schieben
+matches {0}	passt {0}
+Matched	Treffer
+No match	Kein Treffer
+No matching moves	Keine passenden Züge
+Start on a Pou or line	Auf einem Pou oder einer Linie starten
+Can't start here	Hier kann man nicht starten
+Reached {0} Pou	{0} Pou erreicht
+Choose Draw line	Linie zeichnen wählen
+Connected	Verbunden
+{0} of {1} connected	{0} von {1} verbunden
+{0} empty	{0} leer
+Loop closed	Schleife geschlossen
+Choose Connect	Verbinden wählen
+Loop	Schleife
+clears all {0} {1}	entfernt alle {0} {1}
+Chain of {0} {1}	Kette aus {0} {1}
+smaller group first	kleinere Gruppe zuerst

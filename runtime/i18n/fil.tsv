@@ -536,3 +536,36 @@ wifi on	bukas ang wifi
 wigs	buhok
 windows	bintana
 zazzle	zazzle
+light orange	mapusyaw na kahel
+{0} light orange	{0} mapusyaw na kahel
+top left	itaas kaliwa
+top right	itaas kanan
+bottom left	ibaba kaliwa
+bottom right	ibaba kanan
+Solved	Nasagot
+{0} by {1}	{0} sa {1}
+{0} left	{0} natitira
+Cleared {0}	Naalis ang {0}
+frenzy	frenzy
+Too small, time lost	Masyadong maliit, nabawasan ang oras
+Slide row {0} left {1}	I-slide ang hilera {0} pakaliwa ng {1}
+Slide row {0} right {1}	I-slide ang hilera {0} pakanan ng {1}
+Slide column {0} up {1}	I-slide ang hanay {0} pataas ng {1}
+Slide column {0} down {1}	I-slide ang hanay {0} pababa ng {1}
+matches {0}	tumutugma sa {0}
+Matched	Tumugma
+No match	Walang tugma
+No matching moves	Walang tugmang galaw
+Start on a Pou or line	Magsimula sa Pou o linya
+Can't start here	Hindi maaaring magsimula rito
+Reached {0} Pou	Naabot ang {0} Pou
+Choose Draw line	Piliin ang Gumuhit ng linya
+Connected	Konektado
+{0} of {1} connected	{0} sa {1} konektado
+{0} empty	{0} bakante
+Loop closed	Sarado ang loop
+Choose Connect	Piliin ang Ikonekta
+Loop	Loop
+clears all {0} {1}	aalisin lahat ng {0} {1}
+Chain of {0} {1}	Kadena ng {0} {1}
+smaller group first	mas maliit na grupo muna

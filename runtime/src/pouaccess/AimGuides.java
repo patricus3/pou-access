@@ -35,25 +35,29 @@ final class AimGuides {
     // Shots are simulated like the game to list where each angle lands.
     // ---------------------------------------------------------------------------------------------
     static final class PouPopper extends Guide {
-        private int lastBall = -2;
+        private int lastBall = -2, lastNext = -2, lastState = -1;
 
         @Override String hint() {
             return "Shoot Pous to make groups of 3 or more of the same colour. The list shows every place your Pou can land, "
                     + "best first, with how many would pop. Double tap one to shoot there. The current and next colour are spoken after each shot.";
         }
         @Override boolean direct() { return false; }
-        @Override void reset(Object g) { lastBall = -2; }
+        @Override void reset(Object g) { lastBall = -2; lastNext = -2; lastState = -1; }
 
         @Override void frame(Object g) {
+            int state = Ref.i(g, "N0", 0);
             int ball = Ref.i(Ref.get(g, "o1"), "X", -1);
-            if (Ref.i(g, "N0", 0) == 0 && ball != lastBall) {
+            int next = Ref.i(Ref.get(g, "p1"), "X", -1);
+            if (state == 0 && ball >= 0 && (lastState != 0 || ball != lastBall || next != lastNext)) {
                 lastBall = ball;
+                lastNext = next;
                 int[] pal = GridGuides.palette(g);
-                say("Shooting " + GridGuides.colour(pal, ball) + ", next " + GridGuides.colour(pal, Ref.i(Ref.get(g, "p1"), "X", -1)));
+                say("Shooting " + GridGuides.colour(pal, ball) + ", next " + GridGuides.colour(pal, next));
             }
+            lastState = state;
         }
 
-        static final class Landing { int row, col, pops, colour; float angle; int count; float angleSum; }
+        static final class Landing { int row, col, pops, group, colour; float angle; int count; float angleSum; }
 
         @Override void items(Object g, Screens s) {
             if (Ref.i(g, "N0", 0) != 0) return;
@@ -82,18 +86,19 @@ final class AimGuides {
                 l.angle = l.angleSum / l.count;
                 int[] tmp = grid.clone();
                 tmp[l.row * cols + l.col] = ball;
-                l.pops = GridGuides.MatchTap.groups(tmp, rows, cols)[l.row * cols + l.col];
-                if (l.pops < 3) l.pops = 0;
+                l.group = GridGuides.MatchTap.groups(tmp, rows, cols)[l.row * cols + l.col];
+                l.pops = l.group >= 3 ? l.group : 0;
             }
-            Collections.sort(list, (x, y) -> y.pops != x.pops ? y.pops - x.pops : x.row - y.row);
+            Collections.sort(list, (x, y) -> y.pops != x.pops ? y.pops - x.pops : (y.group != x.group ? y.group - x.group : x.row - y.row));
             int[] pal = GridGuides.palette(g);
             String colour = GridGuides.colour(pal, ball);
             s.info("ball", "Shooting " + colour + ", next " + GridGuides.colour(pal, Ref.i(Ref.get(g, "p1"), "X", -1)),
-                    Guide.rect(0, sy0 + scale * (gridH + rowH * 0.2f), width(g) / 2, 80));
+                    Guide.rect(0, Math.min(height(g) - 100, sy0 + scale * (gridH + rowH * 0.2f)), width(g) / 2, 80));
             int n = 0;
             for (Landing l : list) {
                 final float deg = l.angle;
-                String label = (l.pops > 0 ? "Pops " + l.pops + ", " : "") + "row " + (l.row + 1) + ", column " + (l.col + 1)
+                String prefix = l.pops > 0 ? "Pops " + l.pops + ", " : (l.group == 2 ? "group of 2, " : "");
+                String label = prefix + "row " + (l.row + 1) + ", column " + (l.col + 1)
                         + (Math.abs(deg + 90) > 55 ? ", off the wall" : "");
                 RectF r = Guide.rect(sx0 + scale * l.col * colW, sy0 + scale * l.row * rowH, scale * colW, scale * rowH);
                 s.actionButton("shot" + l.row + "_" + l.col, label, r, () -> {
@@ -148,24 +153,30 @@ final class AimGuides {
     // aimed at where they will be when the ball arrives.
     // ---------------------------------------------------------------------------------------------
     static final class StarPopper extends Guide {
-        private int lastBall = -2;
+        private int lastBall = -2, lastNext = -2, lastState = -1;
 
         @Override String hint() {
             return "Shoot Pous at the spinning star to make groups of 3 or more of the same colour; clear everything around the black core. "
-                    + "The list shows balls of your colour you can hit, by direction and group size. Double tap one to shoot at it. "
+                    + "The list shows balls of your colour you can hit, best first, by group size and direction. Double tap one to shoot at it. "
                     + "Don't let the star reach your launcher.";
         }
         @Override boolean direct() { return false; }
-        @Override void reset(Object g) { lastBall = -2; }
+        @Override void reset(Object g) { lastBall = -2; lastNext = -2; lastState = -1; }
 
         @Override void frame(Object g) {
+            int state = Ref.i(g, "N0", 0);
             int ball = Ref.i(Ref.get(g, "t1"), "X", -1);
-            if (Ref.i(g, "N0", 0) == 0 && ball != lastBall) {
+            int next = Ref.i(Ref.get(g, "u1"), "X", -1);
+            if (state == 0 && ball >= 0 && (lastState != 0 || ball != lastBall || next != lastNext)) {
                 lastBall = ball;
+                lastNext = next;
                 int[] pal = GridGuides.palette(g);
-                say("Shooting " + GridGuides.colour(pal, ball) + ", next " + GridGuides.colour(pal, Ref.i(Ref.get(g, "u1"), "X", -1)));
+                say("Shooting " + GridGuides.colour(pal, ball) + ", next " + GridGuides.colour(pal, next));
             }
+            lastState = state;
         }
+
+        static final class StarTarget { int idx, group; float ax, ay, dist; double dir; }
 
         @Override void items(Object g, Screens s) {
             if (Ref.i(g, "N0", 0) != 0) return;
@@ -177,10 +188,13 @@ final class AimGuides {
             float angle = Ref.f(g, "i1", 0), spin = Ref.f(g, "j1", 0);
             float sx0 = Ref.f(g, "p1", 0), scale = Ref.f(g, "k1", 1), sy0 = Ref.f(g, "r1", 0);
             int ball = Ref.i(Ref.get(g, "t1"), "X", -1);
+            int next = Ref.i(Ref.get(g, "u1"), "X", -1);
             int[] col = new int[rows * cols];
             for (int i = 0; i < col.length; i++) col[i] = Ref.b(cells[i], "b0") ? Ref.i(cells[i], "X", -1) : -1;
             int[] pal = GridGuides.palette(g);
-            int n = 0;
+            s.info("ball", "Shooting " + GridGuides.colour(pal, ball) + ", next " + GridGuides.colour(pal, next),
+                    Guide.rect(0, Math.max(175, sy0), width(g), 70));
+            List<StarTarget> targets = new ArrayList<>();
             for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) {
                 int i = r * cols + c;
                 if (col[i] != ball || ball < 0 || !hasFreeNeighbour(col, rows, cols, r, c)) continue;
@@ -195,23 +209,33 @@ final class AimGuides {
                     frames = (float) Math.hypot(tx - lx, ty - ly) / 22.5f;
                 }
                 if (ty >= ly - 10) continue;
-                double dir = Math.toDegrees(Math.atan2(tx - lx, ly - ty)); // 0 = straight up, + = right
-                int group = sameGroup(col, rows, cols, r, c);
-                String label = (group >= 2 ? "Group of " + group + ", " : "") + clock(dir) + ", " + Math.round(Math.hypot(tx - lx, ty - ly) / a1) + " away";
-                final float ax = tx, ay = ty;
-                RectF rr = Guide.rect(sx0 + scale * (tx - a1 / 2), sy0 + scale * (ty - a1 / 2), scale * a1, scale * a1);
-                s.actionButton("t" + i, label, rr, () -> {
+                StarTarget st = new StarTarget();
+                st.idx = i;
+                st.ax = tx;
+                st.ay = ty;
+                st.dist = (float) Math.hypot(tx - lx, ty - ly);
+                st.dir = Math.toDegrees(Math.atan2(tx - lx, ly - ty)); // 0 = straight up, + = right
+                st.group = sameGroup(col, rows, cols, r, c);
+                targets.add(st);
+            }
+            Collections.sort(targets, (x, y) -> y.group != x.group ? y.group - x.group : Float.compare(x.dist, y.dist));
+            int n = 0;
+            for (StarTarget st : targets) {
+                String label = (st.group >= 2 ? "Group of " + st.group + ", " : "") + clock(st.dir) + ", " + Math.round(st.dist / a1) + " away";
+                final float ax = st.ax, ay = st.ay;
+                RectF rr = Guide.rect(sx0 + scale * (st.ax - a1 / 2), sy0 + scale * (st.ay - a1 / 2), scale * a1, scale * a1);
+                s.actionButton("t" + st.idx, label, rr, () -> {
                     float px = ax, py = Math.min(ay, Ref.f(g, "e1", 1080) - 2);
                     Touch.press(s.view(), sx0 + scale * px, sy0 + scale * py, 70);
                 });
-                if (++n >= 30) return;
+                if (++n >= 30) break;
             }
-            if (n == 0) s.info("none", "No " + GridGuides.colour(pal, ball) + " balls on the star. Shoot anywhere: aim buttons below",
-                    Guide.rect(0, sy0, width(g), 80));
             if (n == 0) {
+                s.info("none", "No " + GridGuides.colour(pal, ball) + " balls on the star. Shoot anywhere: aim buttons below",
+                        Guide.rect(0, Math.max(250, sy0 + 80), width(g), 80));
                 for (int d = -60; d <= 60; d += 30) {
                     final double a = Math.toRadians(d - 90);
-                    s.actionButton("aim" + d, "Shoot " + clock(d), Guide.rect(width(g) / 2 + d * 6 - 60, sy0 + 100, 120, 120), () ->
+                    s.actionButton("aim" + d, "Shoot " + clock(d), Guide.rect(width(g) / 2 + d * 6 - 60, Math.max(340, sy0 + 170), 120, 120), () ->
                             Touch.press(s.view(), sx0 + scale * (lx + 300 * (float) Math.cos(a)), sy0 + scale * (ly + 300 * (float) Math.sin(a)), 70));
                 }
             }

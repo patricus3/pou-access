@@ -536,3 +536,36 @@ wifi on	와이파이 켜짐
 wigs	가발
 windows	창문
 zazzle	zazzle
+light orange	연한 주황
+{0} light orange	연한 주황 {0}
+top left	왼쪽 위
+top right	오른쪽 위
+bottom left	왼쪽 아래
+bottom right	오른쪽 아래
+Solved	해결됨
+{0} by {1}	{0} 곱하기 {1}
+{0} left	{0}개 남음
+Cleared {0}	{0}개 제거됨
+frenzy	피버
+Too small, time lost	너무 적음, 시간 감소
+Slide row {0} left {1}	{0}행 왼쪽으로 {1}칸 밀기
+Slide row {0} right {1}	{0}행 오른쪽으로 {1}칸 밀기
+Slide column {0} up {1}	{0}열 위로 {1}칸 밀기
+Slide column {0} down {1}	{0}열 아래로 {1}칸 밀기
+matches {0}	{0}개 일치
+Matched	일치
+No match	일치 없음
+No matching moves	일치하는 수 없음
+Start on a Pou or line	포우나 선에서 시작하세요
+Can't start here	여기서 시작할 수 없습니다
+Reached {0} Pou	{0} 포우에 도착
+Choose Draw line	선 그리기를 선택하세요
+Connected	연결됨
+{0} of {1} connected	{1}개 중 {0}개 연결됨
+{0} empty	빈칸 {0}개
+Loop closed	고리 완성
+Choose Connect	연결을 선택하세요
+Loop	고리
+clears all {0} {1}	{1} {0}개 모두 제거
+Chain of {0} {1}	{1} {0}개 연결
+smaller group first	적은 색 먼저

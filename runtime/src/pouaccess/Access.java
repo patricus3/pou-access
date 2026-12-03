@@ -210,6 +210,11 @@ final class Access {
         }
     }
 
+    void refreshSoon(long delayMs) {
+        if (host == null) return;
+        ui.postDelayed(() -> nextRefresh = 0, delayMs);
+    }
+
     void say(String text) {
         if (host == null || text == null || text.isEmpty()) return;
         ui.post(() -> {
@@ -364,8 +369,18 @@ final class Access {
             info.setParent(host);
             info.setPackageName(host.getContext().getPackageName());
             info.setClassName(it.action != null ? "android.widget.Button" : "android.widget.TextView");
-            info.setText(T.tr(it.label));
-            if (it.state != null) info.setStateDescription(T.tr(it.state));
+            String label = T.tr(it.label);
+            if (it.state != null) {
+                String state = T.tr(it.state);
+                if (android.os.Build.VERSION.SDK_INT >= 30) {
+                    info.setText(label);
+                    info.setStateDescription(state);
+                } else {
+                    info.setText(label + ", " + state);
+                }
+            } else {
+                info.setText(label);
+            }
             info.setHeading(it.heading);
             info.setEnabled(true);
             info.setImportantForAccessibility(true);

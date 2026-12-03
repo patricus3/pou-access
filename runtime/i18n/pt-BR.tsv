@@ -536,3 +536,36 @@ wifi on	wifi ligado
 wigs	perucas
 windows	janelas
 zazzle	zazzle
+light orange	laranja claro
+{0} light orange	{0} laranja claro
+top left	superior esquerdo
+top right	superior direito
+bottom left	inferior esquerdo
+bottom right	inferior direito
+Solved	Resolvido
+{0} by {1}	{0} por {1}
+{0} left	faltam {0}
+Cleared {0}	{0} removidos
+frenzy	frenesi
+Too small, time lost	Muito pequeno, perdeu tempo
+Slide row {0} left {1}	Deslizar linha {0} à esquerda {1}
+Slide row {0} right {1}	Deslizar linha {0} à direita {1}
+Slide column {0} up {1}	Deslizar coluna {0} para cima {1}
+Slide column {0} down {1}	Deslizar coluna {0} para baixo {1}
+matches {0}	combina {0}
+Matched	Combinado
+No match	Sem combinação
+No matching moves	Sem movimentos válidos
+Start on a Pou or line	Comece em um Pou ou linha
+Can't start here	Não dá para começar aqui
+Reached {0} Pou	Chegou ao Pou {0}
+Choose Draw line	Escolha Desenhar linha
+Connected	Conectado
+{0} of {1} connected	{0} de {1} conectados
+{0} empty	{0} vazios
+Loop closed	Ciclo fechado
+Choose Connect	Escolha Conectar
+Loop	Ciclo
+clears all {0} {1}	remove todos os {0} {1}
+Chain of {0} {1}	Sequência de {0} {1}
+smaller group first	grupo menor primeiro

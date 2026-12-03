@@ -536,3 +536,36 @@ wifi on	wifi activé
 wigs	perruques
 windows	fenêtres
 zazzle	zazzle
+light orange	orange clair
+{0} light orange	{0} orange clair
+top left	en haut à gauche
+top right	en haut à droite
+bottom left	en bas à gauche
+bottom right	en bas à droite
+Solved	Résolu
+{0} by {1}	{0} par {1}
+{0} left	{0} restants
+Cleared {0}	{0} éliminés
+frenzy	frénésie
+Too small, time lost	Trop petit, temps perdu
+Slide row {0} left {1}	Glisser la ligne {0} à gauche de {1}
+Slide row {0} right {1}	Glisser la ligne {0} à droite de {1}
+Slide column {0} up {1}	Glisser la colonne {0} en haut de {1}
+Slide column {0} down {1}	Glisser la colonne {0} en bas de {1}
+matches {0}	aligne {0}
+Matched	Aligné
+No match	Aucun alignement
+No matching moves	Aucun coup possible
+Start on a Pou or line	Commencez sur un Pou ou une ligne
+Can't start here	Impossible de commencer ici
+Reached {0} Pou	Pou {0} atteint
+Choose Draw line	Choisissez Tracer la ligne
+Connected	Connecté
+{0} of {1} connected	{0} sur {1} connectés
+{0} empty	{0} vides
+Loop closed	Boucle fermée
+Choose Connect	Choisissez Connecter
+Loop	Boucle
+clears all {0} {1}	efface tous les {0} {1}
+Chain of {0} {1}	Chaîne de {0} {1}
+smaller group first	plus petit groupe d'abord

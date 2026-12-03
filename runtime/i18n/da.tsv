@@ -536,3 +536,36 @@ wifi on	wifi til
 wigs	parykker
 windows	vinduer
 zazzle	zazzle
+light orange	lyseorange
+{0} light orange	{0} lyseorange
+top left	øverst til venstre
+top right	øverst til højre
+bottom left	nederst til venstre
+bottom right	nederst til højre
+Solved	Løst
+{0} by {1}	{0} gange {1}
+{0} left	{0} tilbage
+Cleared {0}	Fjernet {0}
+frenzy	vanvid
+Too small, time lost	For lille, mistet tid
+Slide row {0} left {1}	Skub række {0} til venstre {1}
+Slide row {0} right {1}	Skub række {0} til højre {1}
+Slide column {0} up {1}	Skub kolonne {0} op {1}
+Slide column {0} down {1}	Skub kolonne {0} ned {1}
+matches {0}	matcher {0}
+Matched	Matchet
+No match	Intet match
+No matching moves	Ingen matchende træk
+Start on a Pou or line	Start på en Pou eller linje
+Can't start here	Kan ikke starte her
+Reached {0} Pou	Nåede {0} Pou
+Choose Draw line	Vælg Tegn linje
+Connected	Forbundet
+{0} of {1} connected	{0} af {1} forbundet
+{0} empty	{0} tomme
+Loop closed	Løkke lukket
+Choose Connect	Vælg Forbind
+Loop	Løkke
+clears all {0} {1}	fjerner alle {0} {1}
+Chain of {0} {1}	Kæde af {0} {1}
+smaller group first	mindste gruppe først

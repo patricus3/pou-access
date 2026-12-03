@@ -536,3 +536,36 @@ wifi on	wifi activat
 wigs	perruques
 windows	finestres
 zazzle	zazzle
+light orange	taronja clar
+{0} light orange	{0} taronja clar
+top left	dalt a l'esquerra
+top right	dalt a la dreta
+bottom left	baix a l'esquerra
+bottom right	baix a la dreta
+Solved	Resolt
+{0} by {1}	{0} per {1}
+{0} left	en queden {0}
+Cleared {0}	Eliminats {0}
+frenzy	frenesí
+Too small, time lost	Massa petit, temps perdut
+Slide row {0} left {1}	Llisca la fila {0} a l'esquerra {1}
+Slide row {0} right {1}	Llisca la fila {0} a la dreta {1}
+Slide column {0} up {1}	Llisca la columna {0} amunt {1}
+Slide column {0} down {1}	Llisca la columna {0} avall {1}
+matches {0}	combina {0}
+Matched	Combinat
+No match	Sense combinació
+No matching moves	Cap moviment vàlid
+Start on a Pou or line	Comença en un Pou o una línia
+Can't start here	No es pot començar aquí
+Reached {0} Pou	Has arribat al Pou {0}
+Choose Draw line	Tria Dibuixar línia
+Connected	Connectat
+{0} of {1} connected	{0} de {1} connectats
+{0} empty	{0} buides
+Loop closed	Bucle tancat
+Choose Connect	Tria Connectar
+Loop	Bucle
+clears all {0} {1}	elimina tots els {0} {1}
+Chain of {0} {1}	Cadena de {0} {1}
+smaller group first	grup més petit primer

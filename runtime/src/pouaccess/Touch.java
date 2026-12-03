@@ -34,7 +34,10 @@ final class Touch {
         long down = SystemClock.uptimeMillis();
         busyUntil = down + 120;
         send(v, down, MotionEvent.ACTION_DOWN, vx, vy);
-        UI.postDelayed(() -> send(v, down, MotionEvent.ACTION_UP, vx, vy), 40);
+        UI.postDelayed(() -> {
+            send(v, down, MotionEvent.ACTION_UP, vx, vy);
+            Access.get().refreshSoon(45);
+        }, 40);
     }
 
     /**
@@ -42,6 +45,11 @@ final class Touch {
      * held for about three ticks so none is skipped.
      */
     static void path(View v, float[][] points) {
+        path(v, points, null);
+    }
+
+    /** Like path(v, points), and runs onDone shortly after release once the game has processed it. */
+    static void path(View v, float[][] points, Runnable onDone) {
         if (v == null || points.length == 0) return;
         long down = SystemClock.uptimeMillis();
         send(v, down, MotionEvent.ACTION_DOWN, points[0][0], points[0][1]);
@@ -52,7 +60,11 @@ final class Touch {
             t += 50;
         }
         float[] last = points[points.length - 1];
-        UI.postDelayed(() -> send(v, down, MotionEvent.ACTION_UP, last[0], last[1]), t + 20);
+        UI.postDelayed(() -> {
+            send(v, down, MotionEvent.ACTION_UP, last[0], last[1]);
+            Access.get().refreshSoon(45);
+            if (onDone != null) UI.postDelayed(onDone, 70);
+        }, t + 20);
         busyUntil = SystemClock.uptimeMillis() + t + 80;
     }
 
@@ -62,7 +74,10 @@ final class Touch {
         long down = SystemClock.uptimeMillis();
         send(v, down, MotionEvent.ACTION_DOWN, x, y);
         UI.postDelayed(() -> send(v, down, MotionEvent.ACTION_MOVE, x + dx, y + dy), 40);
-        UI.postDelayed(() -> send(v, down, MotionEvent.ACTION_UP, x + dx, y + dy), 160);
+        UI.postDelayed(() -> {
+            send(v, down, MotionEvent.ACTION_UP, x + dx, y + dy);
+            Access.get().refreshSoon(45);
+        }, 160);
         busyUntil = down + 220;
     }
 
@@ -71,7 +86,10 @@ final class Touch {
         if (v == null) return;
         long down = SystemClock.uptimeMillis();
         send(v, down, MotionEvent.ACTION_DOWN, x, y);
-        UI.postDelayed(() -> send(v, down, MotionEvent.ACTION_UP, x, y), holdMs);
+        UI.postDelayed(() -> {
+            send(v, down, MotionEvent.ACTION_UP, x, y);
+            Access.get().refreshSoon(45);
+        }, holdMs);
         busyUntil = down + holdMs + 50;
     }
 

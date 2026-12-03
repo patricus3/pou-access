@@ -536,3 +536,36 @@ wifi on	واي فاي مفتوح
 wigs	شعر مستعار
 windows	نوافذ
 zazzle	zazzle
+light orange	برتقالي فاتح
+{0} light orange	{0} برتقالي فاتح
+top left	أعلى اليسار
+top right	أعلى اليمين
+bottom left	أسفل اليسار
+bottom right	أسفل اليمين
+Solved	تم الحل
+{0} by {1}	{0} في {1}
+{0} left	بقي {0}
+Cleared {0}	تم مسح {0}
+frenzy	جنون
+Too small, time lost	صغير جدا، خسرت وقتا
+Slide row {0} left {1}	اسحب الصف {0} لليسار {1}
+Slide row {0} right {1}	اسحب الصف {0} لليمين {1}
+Slide column {0} up {1}	اسحب العمود {0} للأعلى {1}
+Slide column {0} down {1}	اسحب العمود {0} للأسفل {1}
+matches {0}	يطابق {0}
+Matched	متطابق
+No match	لا يوجد تطابق
+No matching moves	لا توجد حركات مطابقة
+Start on a Pou or line	ابدأ من بو أو خط
+Can't start here	لا يمكن البدء هنا
+Reached {0} Pou	وصلت إلى بو {0}
+Choose Draw line	اختر ارسم خطا
+Connected	متصل
+{0} of {1} connected	{0} من {1} متصل
+{0} empty	{0} فارغ
+Loop closed	أغلقت الحلقة
+Choose Connect	اختر توصيل
+Loop	حلقة
+clears all {0} {1}	يمسح كل {0} {1}
+Chain of {0} {1}	سلسلة من {0} {1}
+smaller group first	المجموعة الأصغر أولا

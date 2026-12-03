@@ -536,3 +536,36 @@ wifi on	wifi pornit
 wigs	peruci
 windows	ferestre
 zazzle	zazzle
+light orange	portocaliu deschis
+{0} light orange	{0} portocaliu deschis
+top left	stânga sus
+top right	dreapta sus
+bottom left	stânga jos
+bottom right	dreapta jos
+Solved	Rezolvat
+{0} by {1}	{0} pe {1}
+{0} left	rămân {0}
+Cleared {0}	Eliminate {0}
+frenzy	frenezie
+Too small, time lost	Prea mic, timp pierdut
+Slide row {0} left {1}	Glisează rândul {0} la stânga {1}
+Slide row {0} right {1}	Glisează rândul {0} la dreapta {1}
+Slide column {0} up {1}	Glisează coloana {0} în sus {1}
+Slide column {0} down {1}	Glisează coloana {0} în jos {1}
+matches {0}	potrivește {0}
+Matched	Potrivit
+No match	Nicio potrivire
+No matching moves	Nicio mutare validă
+Start on a Pou or line	Începe pe un Pou sau o linie
+Can't start here	Nu poți începe aici
+Reached {0} Pou	Ai ajuns la Pou {0}
+Choose Draw line	Alege Trasează linia
+Connected	Conectat
+{0} of {1} connected	{0} din {1} conectate
+{0} empty	{0} goale
+Loop closed	Buclă închisă
+Choose Connect	Alege Conectează
+Loop	Buclă
+clears all {0} {1}	elimină toate cele {0} {1}
+Chain of {0} {1}	Lanț de {0} {1}
+smaller group first	grupul mai mic primul

@@ -536,3 +536,36 @@ wifi on	wifi aan
 wigs	pruiken
 windows	ramen
 zazzle	zazzle
+light orange	lichtoranje
+{0} light orange	{0} lichtoranje
+top left	linksboven
+top right	rechtsboven
+bottom left	linksonder
+bottom right	rechtsonder
+Solved	Opgelost
+{0} by {1}	{0} bij {1}
+{0} left	nog {0}
+Cleared {0}	{0} verwijderd
+frenzy	frenzy
+Too small, time lost	Te klein, tijd verloren
+Slide row {0} left {1}	Schuif rij {0} {1} naar links
+Slide row {0} right {1}	Schuif rij {0} {1} naar rechts
+Slide column {0} up {1}	Schuif kolom {0} {1} omhoog
+Slide column {0} down {1}	Schuif kolom {0} {1} omlaag
+matches {0}	matcht {0}
+Matched	Gematcht
+No match	Geen match
+No matching moves	Geen geldige zetten
+Start on a Pou or line	Begin op een Pou of lijn
+Can't start here	Kan hier niet beginnen
+Reached {0} Pou	{0} Pou bereikt
+Choose Draw line	Kies Lijn tekenen
+Connected	Verbonden
+{0} of {1} connected	{0} van {1} verbonden
+{0} empty	{0} leeg
+Loop closed	Lus gesloten
+Choose Connect	Kies Verbinden
+Loop	Lus
+clears all {0} {1}	verwijdert alle {0} {1}
+Chain of {0} {1}	Keten van {0} {1}
+smaller group first	kleinere groep eerst

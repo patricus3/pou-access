@@ -536,3 +536,36 @@ wifi on	Wi-Fiオン
 wigs	かつら
 windows	窓
 zazzle	zazzle
+light orange	明るいオレンジ
+{0} light orange	明るいオレンジ {0}
+top left	左上
+top right	右上
+bottom left	左下
+bottom right	右下
+Solved	クリア
+{0} by {1}	{0}かける{1}
+{0} left	残り{0}
+Cleared {0}	{0}個消去
+frenzy	フレンジー
+Too small, time lost	少なすぎます、時間減少
+Slide row {0} left {1}	{0}行目を左に{1}動かす
+Slide row {0} right {1}	{0}行目を右に{1}動かす
+Slide column {0} up {1}	{0}列目を上に{1}動かす
+Slide column {0} down {1}	{0}列目を下に{1}動かす
+matches {0}	{0}個マッチ
+Matched	マッチ
+No match	マッチなし
+No matching moves	動かせる手なし
+Start on a Pou or line	Pouか線から始めてください
+Can't start here	ここからは始められません
+Reached {0} Pou	{0}のPouに到達
+Choose Draw line	線を引くを選んでください
+Connected	接続済み
+{0} of {1} connected	{1}組中{0}組接続
+{0} empty	空き{0}
+Loop closed	ループ完成
+Choose Connect	つなぐを選んでください
+Loop	ループ
+clears all {0} {1}	{1}を全部({0}個)消去
+Chain of {0} {1}	{1}の{0}連鎖
+smaller group first	少ない方が先
