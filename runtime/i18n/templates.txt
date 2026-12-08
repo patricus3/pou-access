@@ -579,3 +579,18 @@ Loops and best chains are listed at the top: double tap one to connect it
 You can also build your own path by double tapping touching Pous of the same colour below, then choosing Connect
 Closing a loop clears every Pou of that colour
 The list shows balls of your colour you can hit, best first, by group size and direction
+matches {0} {1}
+Picked {0}
+Previous area: {0}
+Next area: {0}
+Previous: {0}
+Next: {0}
+Go inside
+Walk
+Cloud
+Drive
+Skate
+Phone
+Double tap to water flowers
+Flowers are watered
+Go to sleep

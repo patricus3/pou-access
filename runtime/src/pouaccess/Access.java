@@ -468,8 +468,9 @@ final class Access {
         Screens.Item it = byId.get(id);
         if (it != null) {
             e.setClassName(it.action != null ? "android.widget.Button" : "android.widget.TextView");
-            e.getText().add(T.tr(it.label));
-            if (it.state != null) e.setContentDescription(null);
+            String text = T.tr(it.label);
+            if (it.state != null) text += ", " + T.tr(it.state);
+            e.getText().add(text);
         }
         parent.requestSendAccessibilityEvent(host, e);
     }

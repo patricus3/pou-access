@@ -35,6 +35,7 @@ final class Screens {
     }
 
     static final String[] ROOM_NAMES = {"", "Kitchen", "Bathroom", "Lab", "Game Room", "Bedroom", "Hall"};
+    static final String[] OUTSIDE_NAMES = {"", "House", "Pet", "Garden", "Playground", "Garage"};
 
     private final View view;
     final List<Item> items = new ArrayList<>();
@@ -66,6 +67,8 @@ final class Screens {
         }
         if (Ref.is(screen, "fz2")) {
             buildRoom(screen);
+        } else if (Ref.is(screen, "ig2")) {
+            buildOutside(screen);
         } else if (Ref.is(screen, "q51")) {
             buildGame(screen);
         } else {
@@ -624,21 +627,104 @@ final class Screens {
 
     View view() { return view; }
 
+    static String outsideName(int area) {
+        Object n = Ref.scall("ig2", "j0", area);
+        if (n instanceof String && !((String) n).isEmpty()) return (String) n;
+        return area > 0 && area < OUTSIDE_NAMES.length ? OUTSIDE_NAMES[area] : "Outside";
+    }
+
+    private static String textOr(Object obj, String field, String fallback) {
+        String t = text(Ref.get(obj, field));
+        return t != null ? t : fallback;
+    }
+
+    private void buildOutside(Object s) {
+        int area = Ref.i(s, "l0", 1);
+        int sub = Ref.i(s, "s0", 0);
+        room = area * 10 + sub;
+        String name = outsideName(area);
+        if (area == 4) title = name + ", " + (sub == 1 ? "Goal" : "Pool");
+        else if (area == 5) title = name + ", " + (sub == 3 ? "Car" : "Skateboard");
+        else title = name;
+
+        RectF top = new RectF(vw() * 0.3f, 0, vw() * 0.7f, 200);
+        Object rt = Ref.get(s, "z0");
+        RectF rr = rt == null ? top : new RectF(Ref.f(rt, "b", 540) - 220, Ref.f(rt, "c", 150) - 80, Ref.f(rt, "b", 540) + 220, Ref.f(rt, "c", 150) + 15);
+        Item h = textItem("room", title, rr);
+        if (h != null) h.heading = true;
+
+        Object pou = Ref.get(s, "G0");
+        Object stats = Ref.get(s, "j");
+        float px = Ref.f(pou, "d", vw() * 0.8f), py = Ref.f(pou, "e", vh() * 0.7f);
+
+        switch (area) {
+            case 1:
+                button("door", textOr(s, "Y0", "Go inside"), Ref.get(s, "X0"));
+                break;
+            case 2:
+                button("walk", textOr(s, "N2", "Walk"), Ref.get(s, "M2"));
+                break;
+            case 3: {
+                Item cloud = button("cloud", textOr(s, "e1", "Cloud"), Ref.get(s, "d1"));
+                if (cloud != null) {
+                    boolean needsWater = Ref.b(stats, "B");
+                    boolean dirty = Ref.b(stats, "t");
+                    cloud.state = needsWater ? "Double tap to water flowers"
+                            : (dirty ? "Double tap to wash Pou" : "Flowers are watered");
+                    final RectF cr = cloud.r;
+                    final float rainY = Math.max(220, Ref.f(s, "l1", vh() * 0.6f) - 120);
+                    final float w = vw();
+                    cloud.action = () -> {
+                        float[][] path = dirty && !needsWater
+                                ? new float[][]{{cr.centerX(), cr.centerY()}, {px, rainY}, {px - 80, rainY}, {px + 80, rainY}}
+                                : new float[][]{{cr.centerX(), cr.centerY()}, {w * 0.15f, rainY}, {w * 0.4f, rainY}, {w * 0.6f, rainY}, {w * 0.25f, rainY}, {w * 0.5f, rainY}};
+                        Touch.drag(view, path, 220, 800);
+                    };
+                }
+                break;
+            }
+            case 4:
+                if (Ref.b(s, "m1")) {
+                    try { YardGames.items(s, this); } catch (Throwable e) { android.util.Log.w(Init.TAG, "yard", e); }
+                } else {
+                    button("sleep", textOr(s, "E2", "Go to sleep"), Ref.get(s, "X0"));
+                }
+                if (Ref.b(s, "r0")) {
+                    String other = sub == 1 ? "Pool" : "Goal";
+                    button("prevsub", "Previous: " + other, Ref.get(s, "F0"));
+                    button("nextsub", "Next: " + other, Ref.get(s, "E0"));
+                }
+                break;
+            case 5:
+                button("go", textOr(s, "K2", sub == 3 ? "Drive" : "Skate"), Ref.get(s, "J2"));
+                if (Ref.b(s, "r0")) {
+                    String other = sub == 3 ? "Skateboard" : "Car";
+                    button("prevsub", "Previous: " + other, Ref.get(s, "F0"));
+                    button("nextsub", "Next: " + other, Ref.get(s, "E0"));
+                }
+                break;
+            default:
+                break;
+        }
+
+        if (area != 4 || !Ref.b(s, "m1")) {
+            Item p = new Item("pou", "Pou", new RectF(px - 180, py - 180, px + 180, py + 180));
+            p.state = mood(stats);
+            tapItem(p);
+            items.add(p);
+        }
+
+        button("phone", textOr(s, "T0", "Phone"), Ref.get(s, "S0"));
+        button("shop", textOr(s, "V0", "Shop"), Ref.get(s, "U0"));
+        int prev = area <= 1 ? 5 : area - 1, next = area >= 5 ? 1 : area + 1;
+        button("prevarea", "Previous area: " + outsideName(prev), Ref.get(s, "D0"));
+        button("nextarea", "Next area: " + outsideName(next), Ref.get(s, "C0"));
+        button("camera", "Camera", Ref.get(s, "A0"));
+        button("help", "Help", Ref.get(s, "B0"));
+    }
+
     private void buildGeneric(Object s) {
-        if (Ref.is(s, "ig2")) {
-            Object area = Ref.call(s, "j0", Ref.i(s, "l0", 0));
-            title = area instanceof String ? (String) area : "Outside";
-        } else {
-            title = "";
-        }
-        if (!title.isEmpty()) textItem("gtitle", title, new RectF(vw() * 0.3f, 0, vw() * 0.7f, 120)).heading = true;
-        if (YardGames.active(s)) {
-            int mode = Ref.i(s, "s0", 0);
-            title = mode == 1 ? "Goal" : mode == 2 ? "Pool" : title;
-            try { YardGames.items(s, this); } catch (Throwable e) { android.util.Log.w(Init.TAG, "yard", e); }
-        }
-        Set<String> skip = new HashSet<>();
-        if (YardGames.active(s)) { skip.add("W1"); skip.add("z2"); skip.add("j2"); skip.add("k2"); }
-        scanWidgets(s, "v54", "s:", null, skip);
+        title = "";
+        scanWidgets(s, "v54", "s:", null, new HashSet<>());
     }
 }

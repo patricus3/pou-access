@@ -20,8 +20,8 @@ import subprocess
 import sys
 import zipfile
 
-APP_VERSION = '0.1.2'
-VERSION_CODE = 3  # raise with every release
+APP_VERSION = '0.1.3'
+VERSION_CODE = 4  # raise with every release
 MIN_SDK, TARGET_SDK = 29, 34
 
 HERE = os.path.dirname(os.path.abspath(__file__))

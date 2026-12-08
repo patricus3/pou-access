@@ -135,9 +135,9 @@ final class DragGuides {
                 String l = label(g, i);
                 if (l == null) continue;
                 RectF r = gr.cell(i / gr.cols, i % gr.cols);
-                Screens.Item it = s.actionButton("cell" + i, l, r, () -> pick(g, idx));
+                Screens.Item it = s.actionButton("cell" + i, l + ", " + GridGuides.pos(i / gr.cols, i % gr.cols), r, () -> pick(g, idx));
                 int p = path.indexOf(i);
-                it.state = (p >= 0 ? "picked " + (p + 1) + ", " : "") + GridGuides.pos(i / gr.cols, i % gr.cols);
+                if (p >= 0) it.state = "picked " + (p + 1);
             }
         }
     }
@@ -155,17 +155,20 @@ final class DragGuides {
             final int line; // row or col index
             final int shift; // positive = right/down, negative = left/up
             final int matched;
+            final int colour; // primary matched colour index, or -1
             final boolean coin;
-            SlideMove(boolean isRow, int line, int shift, int matched, boolean coin) {
-                this.isRow = isRow; this.line = line; this.shift = shift; this.matched = matched; this.coin = coin;
+            SlideMove(boolean isRow, int line, int shift, int matched, int colour, boolean coin) {
+                this.isRow = isRow; this.line = line; this.shift = shift; this.matched = matched; this.colour = colour; this.coin = coin;
             }
-            String label() {
+            String label(int[] pal) {
                 String dir = isRow ? (shift > 0 ? "right" : "left") : (shift > 0 ? "down" : "up");
                 int steps = Math.abs(shift);
                 String base = isRow
                         ? ("Slide row " + (line + 1) + " " + dir + (steps > 1 ? " " + steps : ""))
                         : ("Slide column " + (line + 1) + " " + dir + (steps > 1 ? " " + steps : ""));
-                if (matched > 0) base += ", matches " + matched;
+                if (matched > 0) {
+                    base += colour >= 0 ? (", matches " + matched + " " + GridGuides.colour(pal, colour)) : (", matches " + matched);
+                }
                 if (coin) base += ", coin";
                 return base;
             }
@@ -218,18 +221,20 @@ final class DragGuides {
             int[] shifted = simulateShift(col, rows, cols, isRow, line, shift);
             int[] groups = GridGuides.MatchTap.groups(shifted, rows, cols);
             int matched = 0;
+            int bestCol = -1, bestGroup = 0;
             boolean coin = false;
             boolean[] sCoins = null;
             for (int i = 0; i < groups.length; i++) {
                 if (groups[i] >= 3) {
                     matched++;
+                    if (groups[i] > bestGroup) { bestGroup = groups[i]; bestCol = shifted[i]; }
                     if (!coin) {
                         if (sCoins == null) sCoins = simulateCoins(coins, rows, cols, isRow, line, shift);
                         if (sCoins[i]) coin = true;
                     }
                 }
             }
-            return new SlideMove(isRow, line, shift, matched, coin);
+            return new SlideMove(isRow, line, shift, matched, bestCol, coin);
         }
 
         static List<SlideMove> findMoves(int[] col, boolean[] coins, int rows, int cols) {
@@ -293,7 +298,7 @@ final class DragGuides {
                 float q = width(g) / Math.max(1, selMoves.size());
                 for (int k = 0; k < selMoves.size(); k++) {
                     final SlideMove m = selMoves.get(k);
-                    s.actionButton("sel_" + (m.isRow ? "r" : "c") + m.line + "_" + m.shift, m.label(),
+                    s.actionButton("sel_" + (m.isRow ? "r" : "c") + m.line + "_" + m.shift, m.label(pal),
                             Guide.rect(k * q, barY, q, 100),
                             () -> slide(g, s, gr, m.isRow ? m.line : 0, m.isRow ? 0 : m.line, m.isRow ? 0 : m.shift, m.isRow ? m.shift : 0));
                 }
@@ -305,7 +310,7 @@ final class DragGuides {
                     float q = width(g) / show;
                     for (int k = 0; k < show; k++) {
                         final SlideMove m = bestMoves.get(k);
-                        s.actionButton("mv" + k + "_" + (m.isRow ? "r" : "c") + m.line + "_" + m.shift, m.label(),
+                        s.actionButton("mv" + k + "_" + (m.isRow ? "r" : "c") + m.line + "_" + m.shift, m.label(pal),
                                 Guide.rect(k * q, barY, q, 100),
                                 () -> slide(g, s, gr, m.isRow ? m.line : 0, m.isRow ? 0 : m.line, m.isRow ? 0 : m.shift, m.isRow ? m.shift : 0));
                     }
@@ -322,20 +327,23 @@ final class DragGuides {
             for (int i = 0; i < col.length; i++) {
                 if (col[i] < 0) continue;
                 final int idx = i;
-                RectF r = gr.cell(i / gr.cols, i % gr.cols);
-                String label = GridGuides.colour(pal, col[i])
+                final int cr = i / gr.cols, cc = i % gr.cols;
+                final String cName = GridGuides.colour(pal, col[i]);
+                RectF r = gr.cell(cr, cc);
+                String label = cName
                         + (group[i] >= 2 ? ", group of " + group[i] : "")
-                        + (coins[i] ? ", coin" : "");
+                        + (coins[i] ? ", coin" : "")
+                        + ", " + GridGuides.pos(cr, cc);
                 Screens.Item it = s.actionButton("cell" + i, label, r, () -> {
                     if (selected == idx) {
                         selected = -1;
                         say("Cleared");
                     } else {
                         selected = idx;
-                        say("Picked. Slide buttons are at the top");
+                        say("Picked " + cName + ", " + GridGuides.pos(cr, cc) + ". Slide buttons are at the top");
                     }
                 });
-                it.state = (i == selected ? "picked, " : "") + GridGuides.pos(i / gr.cols, i % gr.cols);
+                if (i == selected) it.state = "picked";
             }
         }
 
@@ -814,9 +822,9 @@ final class DragGuides {
             for (int i = 0; i < cells.length && i < gr.rows * gr.cols; i++) {
                 final Object cell = cells[i];
                 final RectF r = gr.cell(i / gr.cols, i % gr.cols);
-                Screens.Item it = s.actionButton("cell" + i, describe(cell), r, GridGuides.tapThenSay(s, this, r,
+                Screens.Item it = s.actionButton("cell" + i, describe(cell) + ", " + GridGuides.pos(i / gr.cols, i % gr.cols), r, GridGuides.tapThenSay(s, this, r,
                         () -> Ref.get(g, "K1") == cell ? "Selected" : null));
-                it.state = (cell == selected ? "selected, " : "") + GridGuides.pos(i / gr.cols, i % gr.cols);
+                if (cell == selected) it.state = "selected";
             }
         }
     }

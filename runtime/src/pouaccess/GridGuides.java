@@ -137,8 +137,7 @@ final class GridGuides {
                 if (i >= cells.length) continue;
                 boolean isSad = Ref.b(cells[i], "h0");
                 RectF rect = rect(left + c * w, top + r * h, w, h);
-                Screens.Item it = s.actionButton("cell" + i, isSad ? "Sad" : "happy", rect, tapThenSay(s, this, rect, null));
-                it.state = pos(r - r0, c - c0);
+                Screens.Item it = s.actionButton("cell" + i, (isSad ? "Sad" : "happy") + ", " + pos(r - r0, c - c0), rect, tapThenSay(s, this, rect, null));
             }
         }
     }
@@ -217,8 +216,8 @@ final class GridGuides {
             for (int i = 0; i < pous.length && i < 4; i++) {
                 float x = Ref.f(pous[i], "d", 0), y = Ref.f(pous[i], "e", 0);
                 RectF r = new RectF(x - halfW, y - halfH, x + halfW, y + halfH);
-                Screens.Item it = s.tapButton("pad" + i, NAMES[i], r);
-                it.state = playing ? "listen, " + CORNERS[i] : CORNERS[i];
+                Screens.Item it = s.tapButton("pad" + i, NAMES[i] + ", " + CORNERS[i], r);
+                if (playing) it.state = "listen";
             }
         }
     }
@@ -305,10 +304,9 @@ final class GridGuides {
             for (int k = 0; k < shownGroups; k++) {
                 GroupInfo gi = playable.get(k);
                 final RectF tapRect = rect(left + gi.col * w, top + gi.row * h, w, h);
-                String label = colour(pal, gi.colour) + ", group of " + gi.size + (gi.coin ? ", coin" : "");
-                Screens.Item it = s.actionButton("grp" + k + "_" + gi.cell, label,
+                String label = colour(pal, gi.colour) + ", group of " + gi.size + (gi.coin ? ", coin" : "") + ", " + pos(gi.row, gi.col);
+                s.actionButton("grp" + k + "_" + gi.cell, label,
                         rect(k * slotW, barY, slotW, 95), tapGroup(g, s, tapRect));
-                it.state = pos(gi.row, gi.col);
             }
             for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) {
                 int i = r * cols + c;
@@ -316,9 +314,9 @@ final class GridGuides {
                 RectF rect = rect(left + c * w, top + r * h, w, h);
                 String label = colour(pal, colours[i])
                         + (group[i] >= 3 ? ", group of " + group[i] : "")
-                        + (coins[i] ? ", coin" : "");
-                Screens.Item it = s.actionButton("cell" + i, label, rect, tapGroup(g, s, rect));
-                it.state = pos(r, c);
+                        + (coins[i] ? ", coin" : "")
+                        + ", " + pos(r, c);
+                s.actionButton("cell" + i, label, rect, tapGroup(g, s, rect));
             }
         }
 
@@ -463,7 +461,7 @@ final class GridGuides {
                 int x = Ref.i(cells[i], "X", -1);
                 final RectF rect = rect(left + c * w, top + r * h, w, h);
                 final Object cell = cells[i];
-                Screens.Item it = s.actionButton("cell" + i, colour(pal, x), rect, () -> {
+                s.actionButton("cell" + i, colour(pal, x) + ", " + pos(r - r0, c - c0), rect, () -> {
                     final int beforePuzzle = GameGuides.counter(Ref.get(g, "w1"));
                     Touch.tap(s.view(), rect.centerX(), rect.centerY());
                     UI.postDelayed(() -> {
@@ -474,7 +472,6 @@ final class GridGuides {
                         say(minLeft > 0 ? newCol + ", " + minLeft + " left" : newCol);
                     }, 120);
                 });
-                it.state = pos(r - r0, c - c0);
             }
         }
     }
@@ -525,9 +522,8 @@ final class GridGuides {
                 final Object card = cells[i];
                 final RectF rect = rect(left + c * w, top + r * h, w, h);
                 String label = Ref.b(card, "T") ? "Matched " + food(card) : Ref.b(card, "O") ? food(card) : "Hidden";
-                Screens.Item it = s.actionButton("card" + i, label, rect,
+                s.actionButton("card" + i, label + ", " + pos(r - r0, c - c0), rect,
                         tapThenSay(s, this, rect, () -> Ref.b(card, "O") ? food(card) : null));
-                it.state = pos(r - r0, c - c0);
             }
         }
     }
@@ -576,8 +572,8 @@ final class GridGuides {
                 final Object cell = cells[i];
                 int r = i / 9, c = i % 9;
                 final RectF rect = rect(left + c * cw, top + r * ch, cw, ch);
-                Screens.Item it = s.actionButton("c" + i, describe(cell), rect, tapThenSay(s, this, rect, () -> describe(cell)));
-                it.state = pos(r, c) + ", block " + (r / 3 * 3 + c / 3 + 1);
+                s.actionButton("c" + i, describe(cell) + ", " + pos(r, c) + ", block " + (r / 3 * 3 + c / 3 + 1), rect,
+                        tapThenSay(s, this, rect, () -> describe(cell)));
             }
         }
     }

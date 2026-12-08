@@ -569,3 +569,18 @@ Loop	ループ
 clears all {0} {1}	{1}を全部({0}個)消去
 Chain of {0} {1}	{1}の{0}連鎖
 smaller group first	少ない方が先
+matches {0} {1}	{1}を{0}個マッチ
+Picked {0}	{0}を選択
+Previous area: {0}	前のエリア: {0}
+Next area: {0}	次のエリア: {0}
+Previous: {0}	前へ: {0}
+Next: {0}	次へ: {0}
+Go inside	家に入る
+Walk	散歩
+Cloud	雲
+Drive	ドライブ
+Skate	スケート
+Phone	電話
+Double tap to water flowers	ダブルタップで花に水をやる
+Flowers are watered	花に水をやりました
+Go to sleep	寝る
